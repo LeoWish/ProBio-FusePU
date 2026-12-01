@@ -1,0 +1,427 @@
+ID,EvidenceProxyLabel,Score_NotBiologicalProbability,PredictedEvidenceLabel,Species_Taxon,Strain_Class
+AE_DSM_19450,0,0.6749372390519305,1,Adlercreutzia equolifaciens,literature_evidenced
+AO_DSM_19147,1,0.44385898569968185,0,Alistipes onderdonkii,literature_evidenced
+AK_DSM_12361,1,0.6931845080106598,1,Apilactobacillus kunkeei,literature_evidenced
+BP_MHSD3,1,0.8753827629578504,1,Bacillus paranthracis,literature_evidenced
+BS_SDG14,1,0.8639539473709287,1,Bacillus safensis,literature_evidenced
+BS_1,1,0.4760821670548481,1,Bacillus subtilis,literature_evidenced
+BS_CU1,0,0.6187077686146569,1,Bacillus subtilis,literature_evidenced
+BS_MENO2,1,0.5392354785090455,1,Bacillus subtilis,literature_evidenced
+BS_PS-196,1,0.7317921358329271,1,Bacillus subtilis,literature_evidenced
+BS_PS-218,1,0.7115835740167503,1,Bacillus subtilis,literature_evidenced
+BS_S2,1,0.5463906911388599,1,Bacillus subtilis,literature_evidenced
+BS_SRCM117323,1,0.5804457817837241,1,Bacillus subtilis,literature_evidenced
+BV_504,1,0.9106253336896125,1,Bacillus velezensis,literature_evidenced
+BV_FS26,1,0.9323458824972275,1,Bacillus velezensis,literature_evidenced
+BV_MV11,1,0.8974617768773929,1,Bacillus velezensis,literature_evidenced
+BT_DSM_2079,1,0.5775131596376047,1,Bacteroides thetaiotaomicron,literature_evidenced
+BA_IM386,1,0.7000065766328052,1,Bifidobacterium animalis,literature_evidenced
+BA_Bl-04_ATCC_SD5219,1,0.4784411805690846,1,Bifidobacterium animalis subsp. lactis,literature_evidenced
+BA_DSM_10140,1,0.31865791742431937,0,Bifidobacterium animalis subsp. lactis,literature_evidenced
+BB_791_Genome_sequencing_and_assembly,1,0.2076817828849473,0,Bifidobacterium bifidum,literature_evidenced
+BB_BGN4,1,0.34798247102865343,0,Bifidobacterium bifidum,literature_evidenced
+BB_S17,1,0.3467853465540943,0,Bifidobacterium bifidum,literature_evidenced
+BB_YIT_10347,1,0.2470892732965351,0,Bifidobacterium bifidum,literature_evidenced
+BB_DSM_20456,1,0.6002709067494528,1,Bifidobacterium bifidum ATCC 29521 = JCM 1255 =,literature_evidenced
+BB_LMC520,1,0.18281431302019677,0,Bifidobacterium breve,literature_evidenced
+BB_LMG_13208,1,0.32262016240026314,0,Bifidobacterium breve,literature_evidenced
+BB_UCC2003,1,0.22656483718638953,0,Bifidobacterium breve,literature_evidenced
+BL_20088,1,0.09047324659524644,0,Bifidobacterium longum,literature_evidenced
+BL_44B,1,0.20061632501599602,0,Bifidobacterium longum,literature_evidenced
+BL_B2,1,0.2434684638182994,0,Bifidobacterium longum,literature_evidenced
+BL_B5,1,0.14492991404621555,0,Bifidobacterium longum,literature_evidenced
+BL_JCM_7050,1,0.27315159710412257,0,Bifidobacterium longum,literature_evidenced
+BL_NCC2705,1,0.409815947612425,0,Bifidobacterium longum,literature_evidenced
+BL_CECT_7210,1,0.2813578761368535,0,Bifidobacterium longum subsp. infantis,literature_evidenced
+BL_PCB133,1,0.5010403257871969,1,Bifidobacterium longum subsp. longum,literature_evidenced
+BP_JCLA3,1,0.12401803568558856,0,Bifidobacterium pseudocatenulatum,literature_evidenced
+BP_LMG_10505,1,0.15426992557402666,0,Bifidobacterium pseudocatenulatum,literature_evidenced
+BP_JCM_1200,1,0.11281648274086242,0,Bifidobacterium pseudocatenulatum DSM 20438 = JCM 1200 = LMG 10505,literature_evidenced
+BT_DSM_20209,0,0.17156552795571128,0,Bifidobacterium thermophilum,literature_evidenced
+CC_C33,1,0.5996982539768311,1,Candidatus Cetobacterium colombiensis,literature_evidenced
+CS_ATCC_15579,1,0.6424642954707127,1,Clostridium sporogenes,literature_evidenced
+CA_C779,1,0.9253435491185485,1,Corynebacterium accolens,literature_evidenced
+CA_ICIS99,1,0.8747381799684162,1,Corynebacterium amycolatum,literature_evidenced
+CI_B5-R-101,1,0.8302540453879776,1,Corynebacterium intestinale,literature_evidenced
+ED_A8-1,1,0.9557811970195048,1,Enterococcus durans,literature_evidenced
+EF_C21,1,0.8944049898924941,1,Enterococcus faecalis,literature_evidenced
+EF_S613,1,0.8538974431439653,1,Enterococcus faecalis,literature_evidenced
+EF_NT04,1,0.9736075220073707,1,Enterococcus faecium,literature_evidenced
+EF_S10,1,0.9678470004492382,1,Enterococcus faecium,literature_evidenced
+EF_S38,1,0.9805591907906281,1,Enterococcus faecium,literature_evidenced
+EF_S6,1,0.9727445442392435,1,Enterococcus faecium,literature_evidenced
+EF_ST80,1,0.9721133678551406,1,Enterococcus faecium,literature_evidenced
+EM_CRL_1656,1,0.9395333945874966,1,Enterococcus mundtii,literature_evidenced
+EC_582,1,0.8997541005733345,1,Escherichia coli,literature_evidenced
+EC_ATCC_11303,1,0.8628984834098852,1,Escherichia coli,literature_evidenced
+EC_B44,0,0.8638345639582965,1,Escherichia coli,literature_evidenced
+EC_B771,1,0.9203485246779836,1,Escherichia coli,literature_evidenced
+EC_C25,1,0.8184452070787627,1,Escherichia coli,literature_evidenced
+EC_C45,1,0.8912785390316278,1,Escherichia coli,literature_evidenced
+EC_C51,1,0.911004396011191,1,Escherichia coli,literature_evidenced
+EC_ECOR12,1,0.906417152204165,1,Escherichia coli,literature_evidenced
+EC_Nissle_1917,1,0.83151169473431,1,Escherichia coli,literature_evidenced
+FP_CNCM-I4543,0,0.08409261844010257,0,Faecalibacterium prausnitzii,literature_evidenced
+FP_CNCM-I4546,0,0.10690327616410726,0,Faecalibacterium prausnitzii,literature_evidenced
+FP_L2_6,0,0.19054123359964792,0,Faecalibacterium prausnitzii,literature_evidenced
+LC_FBL8,1,0.4312398651907307,0,Lacticaseibacillus casei,literature_evidenced
+LC_N,1,0.45599543216103494,0,Lacticaseibacillus casei,literature_evidenced
+LC_JCM_1134,1,0.22247788527753457,0,Lacticaseibacillus casei DSM 20011 = JCM 1134 = ATCC 393,literature_evidenced
+LP_2306,1,0.29452961651079956,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_ABK,1,0.4537500526861632,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_BL23,0,0.21714729899274793,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_CNCM_I-1572,1,0.2775211309799821,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_EPS_DA-BACS,1,0.3681310559147001,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_INF_448,1,0.43920211792867414,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_LPC37,1,0.3443766725670765,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_MA2,1,0.3575993986638624,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_MA3,1,0.35008957937382856,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_NFFJ04,1,0.25678801155478764,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_NSMJ15,1,0.32195851700547795,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_S-NB,1,0.3667273937059603,0,Lacticaseibacillus paracasei,literature_evidenced
+LP_ZFM54,1,0.2934851961438596,0,Lacticaseibacillus paracasei,literature_evidenced
+LR_C1,1,0.5405968041587553,1,Lacticaseibacillus rhamnosus,literature_evidenced
+LR_L156.4,1,0.5399440374920118,1,Lacticaseibacillus rhamnosus,literature_evidenced
+LR_L34,1,0.6898823845558537,1,Lacticaseibacillus rhamnosus,literature_evidenced
+LR_LRH25,1,0.5278382211097165,1,Lacticaseibacillus rhamnosus,literature_evidenced
+LR_P3,1,0.7184445783945288,1,Lacticaseibacillus rhamnosus,literature_evidenced
+LR_Probio-M9,1,0.4640937021302015,0,Lacticaseibacillus rhamnosus,literature_evidenced
+LR_SD11,1,0.4423120148159861,0,Lacticaseibacillus rhamnosus,literature_evidenced
+LR_VHProbi_M14,1,0.6190158187978078,1,Lacticaseibacillus rhamnosus,literature_evidenced
+LR_X253,1,0.33391906564114265,0,Lacticaseibacillus rhamnosus,literature_evidenced
+LP_9D3,1,0.7274509481780874,1,Lactiplantibacillus pentosus,literature_evidenced
+LP_KCA1,1,0.7037905411709667,1,Lactiplantibacillus pentosus,literature_evidenced
+LP_ZFM94,1,0.7377388365888505,1,Lactiplantibacillus pentosus,literature_evidenced
+LP_299v,1,0.6364355594677101,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_A3-2,1,0.6206825316957132,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_AS-6,1,0.562377858405852,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_CIF17A2,1,0.8079611078107434,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_CIF17AN8,1,0.8577937138237806,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_CIRM-BIA1111,1,0.7098204378627673,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_CIRM-BIA2107,1,0.6291441405710675,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_CIRM-BIA653,1,0.7338847718859458,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_CIRM-BIA_2115,1,0.7151320659311458,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_D444,1,0.48070782922085853,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_Ep-M17,1,0.7964939053188945,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_HOM3204,1,0.6481271966988154,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_IS-10506,1,0.6893967637325198,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_JSA22,1,0.507815061057332,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_K25,1,0.5550949296691142,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_KC28,1,0.5983033997183197,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_KC3,1,0.590465362259061,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_KCCP11226,1,0.46921470406623467,0,Lactiplantibacillus plantarum,literature_evidenced
+LP_KU15149,1,0.5258263203149236,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_L12,1,0.6466853926483507,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_L125,1,0.6146188104061304,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_LP1812,1,0.6365107676764505,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_LP23,1,0.5581342890001804,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_LP91,1,0.5095026507320761,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_LR-31,1,0.7135308606506486,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_LRCC5314,1,0.6273830977029498,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_Lp24,1,0.49285623631160125,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_Lp48,0,0.5385341238423613,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_Lp51,1,0.6198801686689608,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_Lp998,1,0.5936412382004849,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_MGEL20154,1,0.805408913474622,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_MK48,1,0.7591719128660598,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_MK55,1,0.5899156996920046,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_NBRC_15891,1,0.696596483863946,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_ST-III,1,0.5107955755859269,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_Y44,1,0.5813656016072317,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_YW11,1,0.4920451658820283,1,Lactiplantibacillus plantarum,literature_evidenced
+LP_Dad-13,1,0.5697056582880449,1,Lactiplantibacillus plantarum subsp. plantarum,literature_evidenced
+LP_G1,1,0.6363669881482109,1,Lactiplantibacillus plantarum subsp. plantarum,literature_evidenced
+LP_Mut-7,1,0.6135584084066816,1,Lactiplantibacillus plantarum subsp. plantarum,literature_evidenced
+LA_ATCC_43121,0,0.47169832402117967,1,Lactobacillus acidophilus,literature_evidenced
+LA_ATCC_4796,0,0.2305881918702322,0,Lactobacillus acidophilus,literature_evidenced
+LA_JCM-1132,1,0.22960680825627827,0,Lactobacillus acidophilus,literature_evidenced
+LC_ATCC_33820,1,0.5883846999817206,1,Lactobacillus crispatus,literature_evidenced
+LD_MK13-1,1,0.8461186420196231,1,Lactobacillus delbrueckii,literature_evidenced
+LD_VG_2,1,0.8975728357213462,1,Lactobacillus delbrueckii,literature_evidenced
+LD_ATCC_11842,1,0.5232046472344425,1,Lactobacillus delbrueckii subsp. bulgaricus ATCC 11842 = JCM 1002,literature_evidenced
+LG_BC12,1,0.4984575989424631,1,Lactobacillus gasseri,literature_evidenced
+LG_JCM_1131,1,0.29976437452547117,0,Lactobacillus gasseri,literature_evidenced
+LG_LM1065,1,0.4436572691930352,0,Lactobacillus gasseri,literature_evidenced
+LG_ATCC_33323,1,0.45742412619184813,0,Lactobacillus gasseri ATCC 33323 = JCM 1131,literature_evidenced
+LH_CIRM-BIA1641,1,0.4068308620357437,0,Lactobacillus helveticus,literature_evidenced
+LH_CIRM-BIA679,1,0.37520895399206383,0,Lactobacillus helveticus,literature_evidenced
+LH_CIRM-BIA98,1,0.38843173316215435,0,Lactobacillus helveticus,literature_evidenced
+LH_KLDS1.8701,1,0.2641137839010813,0,Lactobacillus helveticus,literature_evidenced
+LJ_ATCC_25258,0,0.4682560156280394,0,Lactobacillus jensenii,literature_evidenced
+LJ_CIRM-BIA651,0,0.632144081216395,1,Lactobacillus johnsonii,literature_evidenced
+LJ_NCC_533,1,0.7440658223365948,1,Lactobacillus johnsonii,literature_evidenced
+LP_JCM_5343,1,0.6037661646929399,1,Lactobacillus paragasseri,literature_evidenced
+LP_K7,1,0.5600987644623768,1,Lactobacillus paragasseri,literature_evidenced
+LL_IBB109,1,0.18976900044731193,0,Lactococcus lactis,literature_evidenced
+LL_Lac3,1,0.2799455348193192,0,Lactococcus lactis,literature_evidenced
+LL_JCM_5805,1,0.2834363361994083,0,Lactococcus lactis subsp. lactis,literature_evidenced
+LC_KG_12-1,1,0.6450258571475587,1,Latilactobacillus curvatus,literature_evidenced
+LS_HEM_224,1,0.7539653632957586,1,Latilactobacillus sakei,literature_evidenced
+LS_JCM_1157,1,0.888938064039143,1,Latilactobacillus sakei,literature_evidenced
+LS_LZ217,1,0.7345922840471055,1,Latilactobacillus sakei,literature_evidenced
+LM_ATCC_8293,0,0.7805002649219839,1,Leuconostoc mesenteroides subsp. mesenteroides,literature_evidenced
+LB_KB290,1,0.26880595064615465,0,Levilactobacillus brevis,literature_evidenced
+LB_NSMJ23,1,0.23301892649137462,0,Levilactobacillus brevis,literature_evidenced
+LS_CCUG47826,1,0.9942915661309669,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FCQNA25M6,1,0.9947451327080252,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FFIG60,1,0.9914677256226156,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FFIG79,1,0.9881194292873716,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FGSYC47M10,1,0.9894848793838885,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FJLHD14M6,1,0.9881068373150155,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FJLHD16M3,1,0.994235858788642,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FJLHD18M1,1,0.9915291610674033,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FJLHD25M7,1,0.9871312290129386,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FJLHD2M8,1,0.9883700883132739,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FJLHD4M1,1,0.9927401663274741,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FJLHD9M1,1,0.9935132105365339,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FZJTZ13M4,0,0.9876120635950393,1,Ligilactobacillus salivarius,literature_evidenced
+LS_FZJTZ1M1,1,0.9872926085920127,1,Ligilactobacillus salivarius,literature_evidenced
+LS_JCM_1230,1,0.9908334588836578,1,Ligilactobacillus salivarius,literature_evidenced
+LS_NCIMB_702343,1,0.9854073667638128,1,Ligilactobacillus salivarius,literature_evidenced
+LS_S39,1,0.9869462780177118,1,Ligilactobacillus salivarius,literature_evidenced
+LS_S92,1,0.9903497312208364,1,Ligilactobacillus salivarius,literature_evidenced
+LS_S99,1,0.9931966305651944,1,Ligilactobacillus salivarius,literature_evidenced
+LS_ZK-88,1,0.9862783886198687,1,Ligilactobacillus salivarius,literature_evidenced
+LF_3872,1,0.12636748166014267,0,Limosilactobacillus fermentum,literature_evidenced
+LF_AGA52,1,0.3242972588337296,0,Limosilactobacillus fermentum,literature_evidenced
+LF_ATCC_23271,1,0.24049320833078583,0,Limosilactobacillus fermentum,literature_evidenced
+LF_DM072,1,0.28860294271235787,0,Limosilactobacillus fermentum,literature_evidenced
+LF_DSM_20052,1,0.5533475025208547,1,Limosilactobacillus fermentum,literature_evidenced
+LF_L1,1,0.2667952497754519,0,Limosilactobacillus fermentum,literature_evidenced
+LF_M4,1,0.20793877391148302,0,Limosilactobacillus fermentum,literature_evidenced
+LF_PCC,1,0.1345388846056043,0,Limosilactobacillus fermentum,literature_evidenced
+LF_S13,1,0.5536297922617548,1,Limosilactobacillus fermentum,literature_evidenced
+LF_SD7,1,0.3145691242872619,0,Limosilactobacillus fermentum,literature_evidenced
+LF_UBLF-31,1,0.26759444066822097,0,Limosilactobacillus fermentum,literature_evidenced
+LF_UCO-979C,1,0.20614617416343425,0,Limosilactobacillus fermentum,literature_evidenced
+LM_F1,1,0.8198851086910174,1,Limosilactobacillus mucosae,literature_evidenced
+LM_F146,1,0.8020849886534067,1,Limosilactobacillus mucosae,literature_evidenced
+LM_F17,1,0.802900264307691,1,Limosilactobacillus mucosae,literature_evidenced
+LM_F20,1,0.8379915016906481,1,Limosilactobacillus mucosae,literature_evidenced
+LM_F4,1,0.8089017481375272,1,Limosilactobacillus mucosae,literature_evidenced
+LM_F45,0,0.7637603862300446,1,Limosilactobacillus mucosae,literature_evidenced
+LR_ATCC_PTA_4659,1,0.5571808846377507,1,Limosilactobacillus reuteri,literature_evidenced
+LR_CF48-3A,1,0.38298004861573726,0,Limosilactobacillus reuteri,literature_evidenced
+LR_DS0384,1,0.24155740068349926,0,Limosilactobacillus reuteri,literature_evidenced
+LR_EFEL6901,1,0.5053245609654844,1,Limosilactobacillus reuteri,literature_evidenced
+LR_L8,1,0.4627208786482826,0,Limosilactobacillus reuteri,literature_evidenced
+LR_LR19,1,0.5687899880983869,1,Limosilactobacillus reuteri,literature_evidenced
+LR_LR6_2,1,0.6100065271809286,1,Limosilactobacillus reuteri,literature_evidenced
+LR_RC-14,1,0.33064285524972936,0,Limosilactobacillus reuteri,literature_evidenced
+LR_RGW1,1,0.4566215776618578,0,Limosilactobacillus reuteri,literature_evidenced
+LR_JCM_1112,1,0.4959097320347539,1,Limosilactobacillus reuteri subsp. reuteri,literature_evidenced
+LV_BC17,1,0.30994213359832906,0,Limosilactobacillus vaginalis,literature_evidenced
+LC_CECT_5711,1,0.6780169348069074,1,Loigolactobacillus coryniformis,literature_evidenced
+PP_ATCC_842,1,0.6455144921391746,1,Paenibacillus polymyxa,literature_evidenced
+PA_F7,1,0.9523515965635142,1,Pediococcus acidilactici,literature_evidenced
+PA_I32,1,0.9361157101383547,1,Pediococcus acidilactici,literature_evidenced
+PA_IRZ12B,1,0.9525906785968082,1,Pediococcus acidilactici,literature_evidenced
+PL_FS10,0,0.9273147931988612,1,Pediococcus lolii,literature_evidenced
+PP_I44,1,0.8333344669038865,1,Pediococcus pentosaceus,literature_evidenced
+PD_YGMCC0564,1,0.5912985521941471,1,Phocaeicola dorei,literature_evidenced
+PF_CIRM-BIA134,1,0.874066557331205,1,Propionibacterium freudenreichii,literature_evidenced
+PF_CIRM-BIA141,1,0.8200982914283508,1,Propionibacterium freudenreichii,literature_evidenced
+PF_CIRM-BIA515,1,0.8222700180082767,1,Propionibacterium freudenreichii,literature_evidenced
+PF_CIRM-BIA527,1,0.9090357676549417,1,Propionibacterium freudenreichii,literature_evidenced
+PA_5,1,0.933462461651507,1,Pseudomonas aeruginosa,literature_evidenced
+SG_FCW1,1,0.8212663665483333,1,Staphylococcus gallinarum,literature_evidenced
+SM_19AS,1,0.8840798976830053,1,Streptococcus macedonicus,literature_evidenced
+SM_ACA-DC_198,1,0.850177952083692,1,Streptococcus macedonicus,literature_evidenced
+SO_89a,1,0.7394999554483533,1,Streptococcus oralis,literature_evidenced
+SS_AMBR024,1,0.7896975423006738,1,Streptococcus salivarius,literature_evidenced
+SS_K12,1,0.7465515272013962,1,Streptococcus salivarius,literature_evidenced
+SS_LAB813,1,0.6409199174276958,1,Streptococcus salivarius,literature_evidenced
+SS_M18,1,0.6835620983317863,1,Streptococcus salivarius,literature_evidenced
+ST_1F8CT,0,0.5351897607399927,1,Streptococcus thermophilus,literature_evidenced
+ST_ATCC_19258,1,0.5687489597532384,1,Streptococcus thermophilus,literature_evidenced
+ST_B-2,0,0.685347282094047,1,Streptococcus thermophilus,literature_evidenced
+ST_CIRM-BIA36,1,0.37129177475190495,0,Streptococcus thermophilus,literature_evidenced
+ST_CIRM-BIA_772,1,0.5780136029617798,1,Streptococcus thermophilus,literature_evidenced
+ST_KLDS_3.1003,1,0.29397890120676645,0,Streptococcus thermophilus,literature_evidenced
+ST_ST4,1,0.6835698009736014,1,Streptococcus thermophilus,literature_evidenced
+ST_st6,1,0.7371614299447196,1,Streptococcus thermophilus,literature_evidenced
+WC_SP19,1,0.9600096399440605,1,Weissella cibaria,literature_evidenced
+WU_B18NM42,1,0.7743353989835563,1,Weissella uvarum,literature_evidenced
+XI_DSM_16336,1,0.6977029741631203,1,Xenorhabdus innexii,literature_evidenced
+XS_DSM_16338,1,0.6414998418065055,1,Xenorhabdus szentirmaii,literature_evidenced
+BS_168G,0,0.41459610589278156,0,Bacillus subtilis subsp. subtilis,presumed_negative_pool
+BS_3NA,0,0.299542267329753,0,Bacillus subtilis subsp. subtilis,presumed_negative_pool
+BS_SRCM101392,0,0.5747960920532349,1,Bacillus subtilis subsp. subtilis,presumed_negative_pool
+BS_SRCM101444,0,0.2892030908237838,0,Bacillus subtilis subsp. subtilis,presumed_negative_pool
+BS_delta6,0,0.44414336901080387,0,Bacillus subtilis subsp. subtilis,presumed_negative_pool
+BS_AG1839,0,0.3587040389077823,0,Bacillus subtilis subsp. subtilis str.,presumed_negative_pool
+BS_BAB-1,0,0.532714703521435,1,Bacillus subtilis subsp. subtilis str.,presumed_negative_pool
+BS_BSP1,0,0.5345741761910643,1,Bacillus subtilis subsp. subtilis str.,presumed_negative_pool
+BS_JH642,0,0.4658156209528994,0,Bacillus subtilis subsp. subtilis str.,presumed_negative_pool
+BS_JH642_substr._AG174,0,0.34354397693422,0,Bacillus subtilis subsp. subtilis str.,presumed_negative_pool
+BS_RO-NN-1,0,0.5575648794713619,1,Bacillus subtilis subsp. subtilis str.,presumed_negative_pool
+BF_NCTC_9343,0,0.8034852854285438,1,Bacteroides fragilis,presumed_negative_pool
+BA_22L,0,0.15032237866805814,0,Bifidobacterium adolescentis,presumed_negative_pool
+BA_DSM_20087,0,0.21419624707803817,0,Bifidobacterium adolescentis,presumed_negative_pool
+BA_HD17T2H,0,0.16770741045230148,0,Bifidobacterium adolescentis,presumed_negative_pool
+BA_ATCC_27674,0,0.41913467699636253,0,Bifidobacterium animalis subsp. lactis,presumed_negative_pool
+BA_Bl12,0,0.3261134844507999,0,Bifidobacterium animalis subsp. lactis,presumed_negative_pool
+BA_CECT_8145_2,0,0.2984969992441787,0,Bifidobacterium animalis subsp. lactis,presumed_negative_pool
+BB_CNCM_I-4319,0,0.4397235496753337,0,Bifidobacterium bifidum,presumed_negative_pool
+BB_VA07-1AN,0,0.36670212074031516,0,Bifidobacterium bifidum,presumed_negative_pool
+BB_2L,0,0.2107109933685951,0,Bifidobacterium breve,presumed_negative_pool
+BB_DSM_32583,0,0.24671845076822663,0,Bifidobacterium breve,presumed_negative_pool
+BB_JKL2022,0,0.2040733120695654,0,Bifidobacterium breve,presumed_negative_pool
+BB_NCFB_2258,0,0.1881973322768947,0,Bifidobacterium breve,presumed_negative_pool
+BB_NRBB57,0,0.16810396899860863,0,Bifidobacterium breve,presumed_negative_pool
+BB_UBBR-01,0,0.1432134962484457,0,Bifidobacterium breve,presumed_negative_pool
+BD_ATCC_27679,0,0.12050093765035848,0,Bifidobacterium dentium,presumed_negative_pool
+BI_B8762,0,0.20916589745145492,0,Bifidobacterium infantis,presumed_negative_pool
+BL_CECT_7347,0,0.2666583343657756,0,Bifidobacterium longum,presumed_negative_pool
+BL_LTBL16,0,0.34084224476724473,0,Bifidobacterium longum,presumed_negative_pool
+BL_BIB1401272845b,0,0.09174372334340154,0,Bifidobacterium longum subsp. infantis,presumed_negative_pool
+BL_BINF,0,0.27943825700240565,0,Bifidobacterium longum subsp. infantis,presumed_negative_pool
+BL_Bi-26,0,0.08740824440790113,0,Bifidobacterium longum subsp. infantis,presumed_negative_pool
+BL_JCM_7007,0,0.1393139461227183,0,Bifidobacterium longum subsp. infantis,presumed_negative_pool
+BL_NLS,0,0.07440948214083862,0,Bifidobacterium longum subsp. infantis,presumed_negative_pool
+BL_PI_002,0,0.10543272121192113,0,Bifidobacterium longum subsp. infantis,presumed_negative_pool
+BL_PI_009,0,0.07594366222734682,0,Bifidobacterium longum subsp. infantis,presumed_negative_pool
+BL_UBBI-01,0,0.08702691280136494,0,Bifidobacterium longum subsp. infantis,presumed_negative_pool
+BL_7,0,0.3138850354131735,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BL_9,0,0.2285051888696679,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BL_AH1206,0,0.2584002594950988,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BL_BBMN68,0,0.2499591080345089,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BL_BCBL-583,0,0.3315724161521647,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BL_CCUG30698,0,0.24992410487659586,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BL_CECT7894,0,0.28795032408551186,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BL_D2957,0,0.362056679885835,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BL_DLBL_09,0,0.18298515013058295,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BL_DS9_3,0,0.17231320289301266,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BL_JDM301,0,0.1755602336084842,0,Bifidobacterium longum subsp. longum,presumed_negative_pool
+BP_Bif4,0,0.16045357189557433,0,Bifidobacterium pseudocatenulatum,presumed_negative_pool
+BP_CECT_7765,0,0.14863982887008984,0,Bifidobacterium pseudocatenulatum,presumed_negative_pool
+BP_MM0196,0,0.12611708114462725,0,Bifidobacterium pseudocatenulatum,presumed_negative_pool
+HC_HM-08,0,0.2669209824562672,0,Heyndrickxia coagulans,presumed_negative_pool
+HC_ATCC_7050,0,0.44266069298840865,0,Heyndrickxia coagulans DSM 1 =,presumed_negative_pool
+LC_12A,0,0.4479896230155748,0,Lacticaseibacillus casei,presumed_negative_pool
+LC_HUL_5,0,0.17755446256949128,0,Lacticaseibacillus casei,presumed_negative_pool
+LP_DTA93,0,0.36099829061305644,0,Lacticaseibacillus paracasei,presumed_negative_pool
+LP_DUP_13076,0,0.31803645355680915,0,Lacticaseibacillus paracasei,presumed_negative_pool
+LP_W56,0,0.19402788189158793,0,Lacticaseibacillus paracasei,presumed_negative_pool
+LP_K114,0,0.29154448099109237,0,Lacticaseibacillus paracasei subsp. paracasei,presumed_negative_pool
+LP_NBRC_15889,0,0.3616126987667188,0,Lacticaseibacillus paracasei subsp. paracasei,presumed_negative_pool
+LR_AMBV-0825,0,0.5236190667762428,1,Lacticaseibacillus rhamnosus,presumed_negative_pool
+LR_AMC143,0,0.4839055592459369,1,Lacticaseibacillus rhamnosus,presumed_negative_pool
+LR_B1,0,0.5620294657405254,1,Lacticaseibacillus rhamnosus,presumed_negative_pool
+LR_SCT-10-10-60,0,0.36846070730082076,0,Lacticaseibacillus rhamnosus,presumed_negative_pool
+LR_TOM.283,0,0.6048166581618678,1,Lacticaseibacillus rhamnosus,presumed_negative_pool
+LR_hsryfm_1301,0,0.670109800817952,1,Lacticaseibacillus rhamnosus,presumed_negative_pool
+LR_extra-SRR8581397.1_1677803355,0,0.41529963084349647,0,Lacticaseibacillus rhamnosus DSM 20021 = JCM 1136 = NBRC 3425,presumed_negative_pool
+LP_13A,0,0.770171913103069,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_A3-1,0,0.7529994585529294,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_CMPG5300,0,0.4160292659695062,0,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_D27,0,0.49649672241924453,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_FI11576,0,0.5213341959045565,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_FLPL05,0,0.4631851033082798,0,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_GUANKE,0,0.6480882488964184,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_GX17,0,0.40921801600819235,0,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_IMAU10124,0,0.5386349193902482,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_J26,0,0.30019601192103007,0,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_KCTC_33133,0,0.4192547046668034,0,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_LLY-606,0,0.6253499737722568,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_LMT1-48,0,0.62716308447868,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_LZ227,0,0.3609448267241424,0,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_NCU116,0,0.5291783969730718,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_NF92,0,0.5519808005141532,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_WJL,0,0.5017268515811238,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_X7022,0,0.5681170598089598,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_YW32,0,0.6415222895861545,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_s_Lactobacillus_fermentum_222_and,0,0.5447847213270857,1,Lactiplantibacillus plantarum,presumed_negative_pool
+LP_CGMCC_1.557,0,0.5077238472648374,1,Lactiplantibacillus plantarum subsp. plantarum,presumed_negative_pool
+LA_ATCC_9224,0,0.392793145455397,0,Lactobacillus acidophilus,presumed_negative_pool
+LA_CCFM137,0,0.235256753724433,0,Lactobacillus acidophilus,presumed_negative_pool
+LA_CIRM-BIA_445,0,0.2842182463452004,0,Lactobacillus acidophilus,presumed_negative_pool
+LA_DS1_1A,0,0.2663474565049884,0,Lactobacillus acidophilus,presumed_negative_pool
+LA_FGSYC48L79,0,0.27359374643864204,0,Lactobacillus acidophilus,presumed_negative_pool
+LA_FSI4,0,0.47948756187996716,1,Lactobacillus acidophilus,presumed_negative_pool
+LA_PNW3,0,0.2623282103728734,0,Lactobacillus acidophilus,presumed_negative_pool
+LD_2038,0,0.5214026635827191,1,Lactobacillus delbrueckii subsp. bulgaricus,presumed_negative_pool
+LD_ND02,0,0.7984113438671085,1,Lactobacillus delbrueckii subsp. bulgaricus,presumed_negative_pool
+LD_PR06,0,0.897292519332031,1,Lactobacillus delbrueckii subsp. lactis,presumed_negative_pool
+LG_AMBV-0026,0,0.45071461564361803,0,Lactobacillus gasseri,presumed_negative_pool
+LG_UMB6827,0,0.42476792745533654,0,Lactobacillus gasseri,presumed_negative_pool
+LH_CNRZ32,0,0.24632739588669655,0,Lactobacillus helveticus,presumed_negative_pool
+LH_DPC_4571,0,0.21576551108564573,0,Lactobacillus helveticus,presumed_negative_pool
+LH_H10,0,0.4464240940031288,0,Lactobacillus helveticus,presumed_negative_pool
+LH_NK,0,0.2978812014387811,0,Lactobacillus helveticus,presumed_negative_pool
+LJ_MGBC111065,0,0.6927445492033624,1,Lactobacillus johnsonii,presumed_negative_pool
+LJ_MGBC146582,0,0.6931249736219849,1,Lactobacillus johnsonii,presumed_negative_pool
+LC_JM1,0,0.18633150605135798,0,Lactococcus cremoris,presumed_negative_pool
+LC_JM4,0,0.1602550150978686,0,Lactococcus cremoris,presumed_negative_pool
+LC_IBB477,0,0.12476506811969668,0,Lactococcus cremoris subsp. cremoris,presumed_negative_pool
+LC_KW2,0,0.239273366068965,0,Lactococcus cremoris subsp. cremoris,presumed_negative_pool
+LC_MG1363,0,0.09079472960805461,0,Lactococcus cremoris subsp. cremoris,presumed_negative_pool
+LC_SK11,0,0.10716849498710301,0,Lactococcus cremoris subsp. cremoris,presumed_negative_pool
+LL_AOP14_B2_coeur_bin_3,0,0.30192096900828236,0,Lactococcus lactis,presumed_negative_pool
+LL_NCK401,0,0.19616306753621998,0,Lactococcus lactis,presumed_negative_pool
+LL_UW_AWMP_STREP1_12,0,0.38204709020089533,0,Lactococcus lactis,presumed_negative_pool
+LL_275_Genome_sequencing_and_assembly,0,0.15900379428943973,0,Lactococcus lactis subsp. lactis,presumed_negative_pool
+LL_E124,0,0.20490010053887864,0,Lactococcus lactis subsp. lactis,presumed_negative_pool
+LL_IL1403_2,0,0.4620117438117687,0,Lactococcus lactis subsp. lactis,presumed_negative_pool
+LL_KLDS_4.0325,0,0.1837397678181698,0,Lactococcus lactis subsp. lactis,presumed_negative_pool
+LL_UC11,0,0.17589561832712924,0,Lactococcus lactis subsp. lactis,presumed_negative_pool
+LL_UC77,0,0.1326997186701308,0,Lactococcus lactis subsp. lactis,presumed_negative_pool
+LB_12991,0,0.21158275360620077,0,Levilactobacillus brevis,presumed_negative_pool
+LB_3M004,0,0.19784525355054866,0,Levilactobacillus brevis,presumed_negative_pool
+LB_7.2.13,0,0.19418598053919883,0,Levilactobacillus brevis,presumed_negative_pool
+LB_A189,0,0.254195352487385,0,Levilactobacillus brevis,presumed_negative_pool
+LB_BSO_464,0,0.20224082053433273,0,Levilactobacillus brevis,presumed_negative_pool
+LB_G101,0,0.22342767312863415,0,Levilactobacillus brevis,presumed_negative_pool
+LB_SF9B,0,0.2381287714076633,0,Levilactobacillus brevis,presumed_negative_pool
+LB_SPC-SNU_70-2,0,0.2525969823030886,0,Levilactobacillus brevis,presumed_negative_pool
+LB_TR052,0,0.22355374759452512,0,Levilactobacillus brevis,presumed_negative_pool
+LB_UCCLB521,0,0.3077626290060236,0,Levilactobacillus brevis,presumed_negative_pool
+LB_WIKIM12,0,0.2365789313867941,0,Levilactobacillus brevis,presumed_negative_pool
+LF_279,0,0.2827844753015485,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_39,0,0.20876312937293365,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_790,0,0.21404312323127295,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_AGR1487,0,0.2959282755244498,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_F-6,0,0.2065817616623404,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_FTDC_8312,0,0.1454617799895199,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_LAC_FRN-92,0,0.2374163497861116,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_MTCC_25067,0,0.17592042814075193,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_NCC2970,0,0.33274265307120526,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_NKN-51,0,0.33367857419312763,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_RC4,0,0.28932064524322765,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_YLF016,0,0.19300149337612138,0,Limosilactobacillus fermentum,presumed_negative_pool
+LF_s_Lactobacillus_fermentum_222_and,0,0.471185863605337,1,Limosilactobacillus fermentum,presumed_negative_pool
+LR_100-93,0,0.2972087289916382,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_121_Genome_sequencing_and_assembly,0,0.2833120918048935,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_BIO7251,0,0.23080037509794438,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_Byun-re-01,0,0.26121104515726734,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_CML393,0,0.447749962416973,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_LLR2,0,0.27805184376573033,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_LR5A,0,0.2040346532204806,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_LTH5448,0,0.304507518059723,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_MGBC101705,0,0.28003408377623806,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_MGBC104153,0,0.3574395895515654,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_MGBC111503,0,0.35523726898102354,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_MV4-1a,0,0.3723939614059357,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_TD1,0,0.3557454130937851,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_YSJL-12,0,0.40661454494151705,0,Limosilactobacillus reuteri,presumed_negative_pool
+LR_BG-R46,0,0.22226806252265624,0,Limosilactobacillus reuteri subsp. kinnaridis,presumed_negative_pool
+PS_JDR-2,0,0.6556027196375757,1,Paenibacillus sp.,presumed_negative_pool
+PA_ATCC_8042,0,0.9546947866164609,1,Pediococcus acidilactici,presumed_negative_pool
+ST_05-34,0,0.6576145976613913,1,Streptococcus thermophilus,presumed_negative_pool
+ST_APC151,0,0.2916293351800835,0,Streptococcus thermophilus,presumed_negative_pool
+ST_C106,0,0.4504742716056621,0,Streptococcus thermophilus,presumed_negative_pool
+ST_CIRM-BIA_2102,0,0.4059449186749452,0,Streptococcus thermophilus,presumed_negative_pool
+ST_CNRZ385,0,0.29874606148321736,0,Streptococcus thermophilus,presumed_negative_pool
+ST_IMAU20198,0,0.3429431836704002,0,Streptococcus thermophilus,presumed_negative_pool
+ST_IMAU20479,0,0.3949527509530558,0,Streptococcus thermophilus,presumed_negative_pool
+ST_IMAU20506,0,0.4218522715347842,0,Streptococcus thermophilus,presumed_negative_pool
+ST_IMAU20556,0,0.346881527060093,0,Streptococcus thermophilus,presumed_negative_pool
+ST_IMAU20559,0,0.35074977186164213,0,Streptococcus thermophilus,presumed_negative_pool
+ST_LMG_18311,0,0.19212020475602612,0,Streptococcus thermophilus,presumed_negative_pool
+ST_MGB33_2,0,0.4066268103296496,0,Streptococcus thermophilus,presumed_negative_pool
+ST_MN-BM-A01,0,0.2929845200464519,0,Streptococcus thermophilus,presumed_negative_pool
+ST_MN-BM-A02,0,0.2282631876506296,0,Streptococcus thermophilus,presumed_negative_pool
+ST_MN-ZLW-002,0,0.3250042391268138,0,Streptococcus thermophilus,presumed_negative_pool
+ST_SMQ-301,0,0.4659935010137685,0,Streptococcus thermophilus,presumed_negative_pool
+ST_STMM3,0,0.7130047209038883,1,Streptococcus thermophilus,presumed_negative_pool
+WK_KACC_15510,0,0.790667714570839,1,Weissella koreensis,presumed_negative_pool

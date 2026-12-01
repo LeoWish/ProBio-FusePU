@@ -1,0 +1,23 @@
+{
+  "ROC-AUC": 0.7788495575221239,
+  "PR-AUC": 0.8081670830462728,
+  "Accuracy": 0.7230046948356808,
+  "Precision": 0.7621359223300971,
+  "Recall": 0.6946902654867256,
+  "F1": 0.7268518518518519,
+  "Specificity": 0.755,
+  "MCC": 0.44909451746783136,
+  "TP": 157,
+  "FP": 49,
+  "TN": 151,
+  "FN": 69,
+  "EightGoalsStrict": false,
+  "Model": "ProBio-FusePU",
+  "Recipe": "KmerQuartet_Cost115__SG",
+  "Threshold": 0.4710957705974579,
+  "DevelopmentN": 426,
+  "PositiveN": 226,
+  "UnlabeledN": 200,
+  "DataStatus": "REUSED_DEVELOPMENT_NOT_INDEPENDENT",
+  "Calibration": "identity"
+}

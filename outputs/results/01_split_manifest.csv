@@ -1,0 +1,1423 @@
+ID,Species_Taxon,Assembly_Accession,Genome_Source,Strain_Class,Split,LeakageGroup,EvidenceProxyLabel
+AT_DSM_20276,Acidipropionibacterium thoenii,GCF_000423445.1,ncbi_download,literature_evidenced,train,0,1
+AE_DSM_19450,Adlercreutzia equolifaciens,GCF_000478885.1,ncbi_download,literature_evidenced,development_test,1,0
+AM_ATCC_BAA-835,Akkermansia muciniphila,GCA_000020225.1,local_rar,literature_evidenced,train,2,1
+AM_DSM_22959,Akkermansia muciniphila,GCF_008000975.1,ncbi_download,literature_evidenced,train,3,1
+AO_DSM_19147,Alistipes onderdonkii,GCF_025145285.1,ncbi_download,literature_evidenced,development_test,4,1
+AK_DSM_12361,Apilactobacillus kunkeei,GCF_019575995.1,ncbi_download,literature_evidenced,development_test,5,1
+BA_BA11,Bacillus amyloliquefaciens,GCF_024539575.1,ncbi_download,literature_evidenced,train,6,1
+BA_BA40,Bacillus amyloliquefaciens,GCF_024539565.1,ncbi_download,literature_evidenced,train,7,1
+BA_TL106,Bacillus amyloliquefaciens,GCF_023920185.1,ncbi_download,literature_evidenced,train,8,1
+BA_DSM_7,Bacillus amyloliquefaciens DSM 7 = ATCC 23350,GCA_000196735.1,local_rar,literature_evidenced,train,9,0
+BC_CH,Bacillus cereus,GCF_016774535.1,ncbi_download,literature_evidenced,train,10,1
+BG_MGMM1,Bacillus glycinifermentans,GCF_023022945.1,ncbi_download,literature_evidenced,train,11,0
+BL_DSM_13,Bacillus licheniformis,GCF_022630555.1,ncbi_download,literature_evidenced,train,12,1
+BL_MTCC_2514,Bacillus licheniformis,GCF_004526275.1,ncbi_download,literature_evidenced,train,13,1
+BP_MHSD3,Bacillus paranthracis,GCF_013133865.1,ncbi_download,literature_evidenced,development_test,14,1
+BS_C3,Bacillus safensis,GCF_019599585.1,ncbi_download,literature_evidenced,train,15,1
+BS_SDG14,Bacillus safensis,GCF_016119035.1,ncbi_download,literature_evidenced,development_test,16,1
+BS_1,Bacillus subtilis,GCF_027497435.1,ncbi_download,literature_evidenced,development_test,17,1
+BS_10,Bacillus subtilis,GCF_029537415.1,ncbi_download,literature_evidenced,train,18,1
+BS_CH311,Bacillus subtilis,GCF_012030395.1,ncbi_download,literature_evidenced,train,19,1
+BS_CU1,Bacillus subtilis,GCF_002093785.1,ncbi_download,literature_evidenced,development_test,20,0
+BS_HMNig-2,Bacillus subtilis,GCF_009497815.1,ncbi_download,literature_evidenced,train,21,1
+BS_HU_Biol-II,Bacillus subtilis,GCF_002925885.1,ncbi_download,literature_evidenced,train,22,1
+BS_KATMIRA1933,Bacillus subtilis,GCF_000691185.1,ncbi_download,literature_evidenced,train,23,1
+BS_MENO2,Bacillus subtilis,GCF_009497795.1,ncbi_download,literature_evidenced,development_test,24,1
+BS_PS-18,Bacillus subtilis,GCF_018122435.1,ncbi_download,literature_evidenced,train,25,1
+BS_PS-196,Bacillus subtilis,GCF_018122465.1,ncbi_download,literature_evidenced,development_test,26,1
+BS_PS-209,Bacillus subtilis,GCF_019583555.1,ncbi_download,literature_evidenced,train,27,1
+BS_PS-216,Bacillus subtilis,GCF_018122445.1,ncbi_download,literature_evidenced,train,28,1
+BS_PS-218,Bacillus subtilis,GCF_018122455.1,ncbi_download,literature_evidenced,development_test,29,1
+BS_PY79,Bacillus subtilis,GCF_000497485.1,ncbi_download,literature_evidenced,train,30,1
+BS_S2,Bacillus subtilis,GCF_013867545.1,ncbi_download,literature_evidenced,development_test,31,1
+BS_S3B,Bacillus subtilis,GCF_012029855.1,ncbi_download,literature_evidenced,train,32,1
+BS_SRCM117323,Bacillus subtilis,GCF_025245215.1,ncbi_download,literature_evidenced,development_test,33,1
+BS_168,Bacillus subtilis subsp. subtilis str.,GCA_000009045.1,local_rar,literature_evidenced,train,34,1
+BV_504,Bacillus velezensis,GCF_022385235.1,ncbi_download,literature_evidenced,development_test,35,1
+BV_AMB-y1,Bacillus velezensis,GCF_013369475.1,ncbi_download,literature_evidenced,train,36,1
+BV_BV5,Bacillus velezensis,GCF_024539585.1,ncbi_download,literature_evidenced,train,37,1
+BV_BVM7,Bacillus velezensis,GCF_028736915.1,ncbi_download,literature_evidenced,train,38,0
+BV_FS26,Bacillus velezensis,GCF_028477045.1,ncbi_download,literature_evidenced,development_test,39,1
+BV_JT3-1,Bacillus velezensis,GCF_003612755.1,ncbi_download,literature_evidenced,train,40,1
+BV_K1,Bacillus velezensis,GCF_009996865.1,ncbi_download,literature_evidenced,train,41,1
+BV_LOH112,Bacillus velezensis,GCF_022313395.1,ncbi_download,literature_evidenced,train,42,1
+BV_MV11,Bacillus velezensis,GCF_030767245.1,ncbi_download,literature_evidenced,development_test,43,1
+BV_MV4,Bacillus velezensis,GCF_030263995.1,ncbi_download,literature_evidenced,train,44,1
+BV_V4,Bacillus velezensis,GCF_001692115.1,ncbi_download,literature_evidenced,train,45,1
+BV_ZBG17,Bacillus velezensis,GCF_016019865.1,ncbi_download,literature_evidenced,train,46,1
+BF_ATCC_25285,Bacteroides fragilis,GCF_001997325.1,ncbi_download,literature_evidenced,train,47,1
+BO_V975,Bacteroides ovatus,GCF_900095495.1,ncbi_download,literature_evidenced,train,48,0
+BT_DSM_2079,Bacteroides thetaiotaomicron,GCF_014131755.1,ncbi_download,literature_evidenced,development_test,49,1
+BA_ATCC_15703,Bifidobacterium adolescentis,GCA_000010425.1,local_rar,literature_evidenced,train,50,1
+BA_DSM_20083,Bifidobacterium adolescentis,GCF_054962495.1,local_rar,literature_evidenced,train,51,1
+BA_JCM_15918,Bifidobacterium adolescentis,GCA_000741415.1,local_rar,literature_evidenced,train,52,1
+BA_LMG_10502,Bifidobacterium adolescentis,GCF_028743295.1,ncbi_download,literature_evidenced,train,53,0
+BA_CUL34,Bifidobacterium animalis,GCF_025506255.1,ncbi_download,literature_evidenced,train,54,1
+BA_DSM_15954,Bifidobacterium animalis,GCF_021018785.1,ncbi_download,literature_evidenced,train,55,1
+BA_HY8002,Bifidobacterium animalis,GCF_023704215.1,ncbi_download,literature_evidenced,train,56,1
+BA_IM386,Bifidobacterium animalis,GCF_001039715.1,ncbi_download,literature_evidenced,development_test,57,1
+BA_Probio-M8,Bifidobacterium animalis,GCA_011770105.1,local_rar,literature_evidenced,train,58,1
+BA_ZK-77,Bifidobacterium animalis,GCF_030511705.1,ncbi_download,literature_evidenced,train,59,1
+BA_ATCC_25527,Bifidobacterium animalis subsp. animalis,GCA_000260715.1,local_rar,literature_evidenced,train,60,1
+BA_ATCC_27536,Bifidobacterium animalis subsp. lactis,GCA_001263975.1,local_rar,literature_evidenced,train,61,1
+BA_ATCC_27673,Bifidobacterium animalis subsp. lactis,GCA_000471945.1,local_rar,literature_evidenced,train,62,1
+BA_B420,Bifidobacterium animalis subsp. lactis,GCA_000277325.1,local_rar,literature_evidenced,train,63,0
+BA_BB-12,Bifidobacterium animalis subsp. lactis,GCA_000025245.2,local_rar,literature_evidenced,train,64,1
+BA_BF052,Bifidobacterium animalis subsp. lactis,GCA_000818055.1,local_rar,literature_evidenced,train,65,1
+BA_BLC1,Bifidobacterium animalis subsp. lactis,GCA_000224965.2,local_rar,literature_evidenced,train,66,1
+BA_Bi-07,Bifidobacterium animalis subsp. lactis,GCA_000277345.1,local_rar,literature_evidenced,train,67,1
+BA_Bl-04_ATCC_SD5219,Bifidobacterium animalis subsp. lactis,GCA_000022705.1,local_rar,literature_evidenced,development_test,68,1
+BA_DSM_10140,Bifidobacterium animalis subsp. lactis,GCA_000022965.1,local_rar,literature_evidenced,development_test,69,1
+BA_HN019,Bifidobacterium animalis subsp. lactis,GCA_003606305.1,local_rar,literature_evidenced,train,70,1
+BB_791_Genome_sequencing_and_assembly,Bifidobacterium bifidum,GCA_022014355.1,local_rar,literature_evidenced,development_test,71,1
+BB_A8,Bifidobacterium bifidum,GCA_001020245.1,local_rar,literature_evidenced,train,72,1
+BB_BGN4,Bifidobacterium bifidum,GCA_000265095.1,local_rar,literature_evidenced,development_test,73,1
+BB_EPS_DA-LAIM,Bifidobacterium bifidum,GCA_026162505.1,local_rar,literature_evidenced,train,74,1
+BB_LMG_11041,Bifidobacterium bifidum,GCA_000741085.1,local_rar,literature_evidenced,train,75,1
+BB_LMG_13195,Bifidobacterium bifidum,GCA_001020415.1,local_rar,literature_evidenced,train,76,1
+BB_S17,Bifidobacterium bifidum,GCA_000164965.1,local_rar,literature_evidenced,development_test,77,1
+BB_UBBB-55,Bifidobacterium bifidum,GCA_016307165.1,local_rar,literature_evidenced,train,78,1
+BB_YIT_10347,Bifidobacterium bifidum,GCA_020892075.1,local_rar,literature_evidenced,development_test,79,1
+BB_DSM_20456,Bifidobacterium bifidum ATCC 29521 = JCM 1255 =,GCA_000771485.1,local_rar,literature_evidenced,development_test,80,1
+BB_ATCC_29521,Bifidobacterium bifidum ATCC 29521 = JCM 1255 = DSM 20456,GCA_000466525.1,local_rar,literature_evidenced,train,81,1
+BB_JCM_1255,Bifidobacterium bifidum ATCC 29521 = JCM 1255 = DSM 20456,GCA_001025135.1,local_rar,literature_evidenced,train,82,1
+BB_1101A,Bifidobacterium breve,GCF_024760465.1,ncbi_download,literature_evidenced,train,83,1
+BB_BR03,Bifidobacterium breve,GCA_004319685.1,local_rar,literature_evidenced,train,84,1
+BB_LMC520,Bifidobacterium breve,GCA_001990225.1,local_rar,literature_evidenced,development_test,85,1
+BB_LMG_13208,Bifidobacterium breve,GCF_000741125.1,ncbi_download,literature_evidenced,development_test,86,1
+BB_M16-V,Bifidobacterium breve,GCA_036281515.1,local_rar,literature_evidenced,train,87,1
+BB_UCC2003,Bifidobacterium breve,GCA_000220135.1,local_rar,literature_evidenced,development_test,88,1
+BB_JCM_1192,Bifidobacterium breve DSM 20213 =,GCA_001025175.1,local_rar,literature_evidenced,train,89,1
+BB_DSM_20213,Bifidobacterium breve DSM 20213 = JCM 1192,GCA_000158015.1,local_rar,literature_evidenced,train,90,1
+BC_LMG_11043,Bifidobacterium catenulatum,GCF_000741565.1,ncbi_download,literature_evidenced,train,91,1
+BL_20088,Bifidobacterium longum,GCF_000771105.1,ncbi_download,literature_evidenced,development_test,92,1
+BL_35624,Bifidobacterium longum,GCA_001719085.1,local_rar,literature_evidenced,train,93,1
+BL_44B,Bifidobacterium longum,GCF_000261265.1,ncbi_download,literature_evidenced,development_test,94,1
+BL_51A,Bifidobacterium longum,GCA_004936435.1,local_rar,literature_evidenced,train,95,1
+BL_B2,Bifidobacterium longum,GCF_022644005.1,ncbi_download,literature_evidenced,development_test,96,1
+BL_B5,Bifidobacterium longum,GCF_022643745.1,ncbi_download,literature_evidenced,development_test,97,1
+BL_BB-02,Bifidobacterium longum,GCF_023205855.1,ncbi_download,literature_evidenced,train,98,1
+BL_CCUG_52486,Bifidobacterium longum,GCF_000155415.1,ncbi_download,literature_evidenced,train,99,1
+BL_DSM_20219,Bifidobacterium longum,GCA_900104835.1,local_rar,literature_evidenced,train,100,0
+BL_E18,Bifidobacterium longum,GCA_000497735.1,local_rar,literature_evidenced,train,101,1
+BL_JCM_7050,Bifidobacterium longum,GCF_017357345.1,ncbi_download,literature_evidenced,development_test,102,1
+BL_K15,Bifidobacterium longum,GCF_017743175.1,ncbi_download,literature_evidenced,train,103,1
+BL_K5,Bifidobacterium longum,GCA_017743155.1,local_rar,literature_evidenced,train,104,1
+BL_LBUX23,Bifidobacterium longum,GCF_028201535.1,ncbi_download,literature_evidenced,train,105,1
+BL_NCC2705,Bifidobacterium longum,GCA_000007525.1,local_rar,literature_evidenced,development_test,106,1
+BL_CECT_7210,Bifidobacterium longum subsp. infantis,GCA_001051015.2,local_rar,literature_evidenced,development_test,107,1
+BL_ATCC_15697,Bifidobacterium longum subsp. infantis ATCC 15697 = JCM 1222 = DSM 20088,GCA_000020425.1,local_rar,literature_evidenced,train,108,1
+BL_F2,Bifidobacterium longum subsp. longum,GCA_028898865.1,local_rar,literature_evidenced,train,109,1
+BL_GT15,Bifidobacterium longum subsp. longum,GCA_000772485.1,local_rar,literature_evidenced,train,110,1
+BL_JCM_1217,Bifidobacterium longum subsp. longum,GCA_000196555.1,local_rar,literature_evidenced,train,111,1
+BL_KABP-042,Bifidobacterium longum subsp. longum,GCA_024349265.1,local_rar,literature_evidenced,train,112,1
+BL_KCTC_3128,Bifidobacterium longum subsp. longum,GCA_017132775.1,local_rar,literature_evidenced,train,113,1
+BL_LMG_13197,Bifidobacterium longum subsp. longum,GCA_000741245.1,local_rar,literature_evidenced,train,114,1
+BL_NCIMB8809,Bifidobacterium longum subsp. longum,GCA_001446255.1,local_rar,literature_evidenced,train,115,1
+BL_PCB133,Bifidobacterium longum subsp. longum,GCA_020072545.1,local_rar,literature_evidenced,development_test,116,1
+BL_W11,Bifidobacterium longum subsp. longum,GCA_001940535.1,local_rar,literature_evidenced,train,117,1
+BP_JCLA3,Bifidobacterium pseudocatenulatum,GCA_021484885.1,local_rar,literature_evidenced,development_test,118,1
+BP_LMG_10505,Bifidobacterium pseudocatenulatum,GCF_000741685.1,ncbi_download,literature_evidenced,development_test,119,1
+BP_JCM_1200,Bifidobacterium pseudocatenulatum DSM 20438 = JCM 1200 = LMG 10505,GCA_001025215.1,local_rar,literature_evidenced,development_test,120,1
+BP_UMB-MBP-01,Bifidobacterium pseudolongum,GCA_002282915.1,local_rar,literature_evidenced,train,121,1
+BP_ATCC_25526,Bifidobacterium pseudolongum subsp. pseudolongum,GCA_022691205.1,local_rar,literature_evidenced,train,122,1
+BT_DSM_20209,Bifidobacterium thermophilum,GCA_028539275.1,ncbi_download,literature_evidenced,development_test,123,0
+BT_RBL67,Bifidobacterium thermophilum,GCA_000347695.1,local_rar,literature_evidenced,train,124,0
+CC_C33,Candidatus Cetobacterium colombiensis,GCF_033962415.1,ncbi_download,literature_evidenced,development_test,125,1
+CS_ATCC_15579,Clostridium sporogenes,GCF_000155085.1,ncbi_download,literature_evidenced,development_test,126,1
+CT_L319,Clostridium tyrobutyricum,GCF_014170115.1,ncbi_download,literature_evidenced,train,127,1
+CA_C779,Corynebacterium accolens,GCF_022014575.1,ncbi_download,literature_evidenced,development_test,128,1
+CA_C781,Corynebacterium accolens,GCF_022014535.1,ncbi_download,literature_evidenced,train,129,1
+CA_C787,Corynebacterium accolens,GCF_022014555.1,ncbi_download,literature_evidenced,train,130,1
+CA_ICIS53,Corynebacterium amycolatum,GCF_001722255.1,ncbi_download,literature_evidenced,train,131,1
+CA_ICIS82,Corynebacterium amycolatum,GCF_034297315.1,ncbi_download,literature_evidenced,train,132,1
+CA_ICIS9,Corynebacterium amycolatum,GCF_001975925.1,ncbi_download,literature_evidenced,train,133,1
+CA_ICIS99,Corynebacterium amycolatum,GCF_020161895.1,ncbi_download,literature_evidenced,development_test,134,1
+CF_BL-R-1,Corynebacterium faecium,GCF_027257105.1,ncbi_download,literature_evidenced,train,135,1
+CI_B5-R-101,Corynebacterium intestinale,GCF_023574125.1,ncbi_download,literature_evidenced,development_test,136,1
+CM_ATCC_14266,Corynebacterium matruchotii,GCF_000175375.1,ncbi_download,literature_evidenced,train,137,1
+CS_TA-R-1,Corynebacterium stercoris,GCF_024160105.1,ncbi_download,literature_evidenced,train,138,1
+ED_A8-1,Enterococcus durans,GCF_022095895.1,ncbi_download,literature_evidenced,development_test,139,1
+ED_KLDS6.0930,Enterococcus durans,GCF_001267865.1,ncbi_download,literature_evidenced,train,140,1
+ED_KLDS6.0933,Enterococcus durans,GCF_001267395.1,ncbi_download,literature_evidenced,train,141,1
+ED_OSY-EGY,Enterococcus durans,GCF_004330425.1,ncbi_download,literature_evidenced,train,142,1
+EF_32,Enterococcus faecalis,GCF_000788255.1,ncbi_download,literature_evidenced,train,143,1
+EF_62,Enterococcus faecalis,GCF_000211255.2,ncbi_download,literature_evidenced,train,144,1
+EF_A11,Enterococcus faecalis,GCF_003711705.1,ncbi_download,literature_evidenced,train,145,1
+EF_A7,Enterococcus faecalis,GCF_011009825.1,ncbi_download,literature_evidenced,train,146,1
+EF_ATCC_19433,Enterococcus faecalis,GCF_000392875.1,ncbi_download,literature_evidenced,train,147,0
+EF_ATCC_29212,Enterococcus faecalis,GCF_000742975.1,ncbi_download,literature_evidenced,train,148,0
+EF_ATCC_700802,Enterococcus faecalis,GCF_022406515.1,ncbi_download,literature_evidenced,train,149,0
+EF_C21,Enterococcus faecalis,GCF_015221395.1,ncbi_download,literature_evidenced,development_test,150,1
+EF_C34,Enterococcus faecalis,GCF_009735255.1,ncbi_download,literature_evidenced,train,151,1
+EF_CECT_7121,Enterococcus faecalis,GCF_004306085.1,ncbi_download,literature_evidenced,train,152,1
+EF_DD14,Enterococcus faecalis,GCF_002140075.1,ncbi_download,literature_evidenced,train,153,1
+EF_ES1,Enterococcus faecalis,GCF_011193375.1,ncbi_download,literature_evidenced,train,154,1
+EF_ES11,Enterococcus faecalis,GCF_033814155.1,ncbi_download,literature_evidenced,train,155,0
+EF_ES13,Enterococcus faecalis,GCF_009659905.1,ncbi_download,literature_evidenced,train,156,1
+EF_OG1RF,Enterococcus faecalis,GCF_000172575.2,ncbi_download,literature_evidenced,train,157,1
+EF_R30,Enterococcus faecalis,GCF_006541705.1,ncbi_download,literature_evidenced,train,158,1
+EF_S613,Enterococcus faecalis,GCF_000163795.1,ncbi_download,literature_evidenced,development_test,159,1
+EF_Symbioflor-1,Enterococcus faecalis,GCF_000317915.1,ncbi_download,literature_evidenced,train,160,1
+EF_V583,Enterococcus faecalis,GCF_000007785.1,ncbi_download,literature_evidenced,train,161,1
+EF_s8,Enterococcus faecalis,GCF_031737335.1,ncbi_download,literature_evidenced,train,162,1
+EF_AT1E22,Enterococcus faecium,GCF_900166945.1,ncbi_download,literature_evidenced,train,163,1
+EF_C1,Enterococcus faecium,GCA_018311895.1,ncbi_download,literature_evidenced,train,164,1
+EF_C4,Enterococcus faecium,GCA_018311855.1,ncbi_download,literature_evidenced,train,165,1
+EF_E297,Enterococcus faecium,GCA_015397425.1,ncbi_download,literature_evidenced,train,166,1
+EF_EF3,Enterococcus faecium,GCF_016917925.1,ncbi_download,literature_evidenced,train,167,1
+EF_M3K31,Enterococcus faecium,GCF_001039515.1,ncbi_download,literature_evidenced,train,168,1
+EF_NM213,Enterococcus faecium,GCF_005166365.1,ncbi_download,literature_evidenced,train,169,1
+EF_NT04,Enterococcus faecium,GCF_015071015.1,ncbi_download,literature_evidenced,development_test,170,1
+EF_S10,Enterococcus faecium,GCF_031925205.1,ncbi_download,literature_evidenced,development_test,171,1
+EF_S38,Enterococcus faecium,GCF_035783565.1,ncbi_download,literature_evidenced,development_test,172,1
+EF_S6,Enterococcus faecium,GCF_018499785.1,ncbi_download,literature_evidenced,development_test,173,1
+EF_ST80,Enterococcus faecium,GCA_015402545.1,ncbi_download,literature_evidenced,development_test,174,1
+EF_WEFA23,Enterococcus faecium,GCF_002850515.1,ncbi_download,literature_evidenced,train,175,1
+EH_INF_E1,Enterococcus hirae,GCF_000699565.1,ncbi_download,literature_evidenced,train,176,1
+EH_Pom4,Enterococcus hirae,GCF_030851225.1,ncbi_download,literature_evidenced,train,177,1
+EL_JDM1,Enterococcus lactis,GCF_019203145.1,ncbi_download,literature_evidenced,train,178,1
+EM_CRL_1656,Enterococcus mundtii,GCF_000233395.1,ncbi_download,literature_evidenced,development_test,179,1
+EM_NK1516,Enterococcus mundtii,GCF_022048965.1,ncbi_download,literature_evidenced,train,180,1
+EC_2282,Escherichia coli,GCF_024755565.1,ncbi_download,literature_evidenced,train,181,1
+EC_582,Escherichia coli,GCF_029536655.1,ncbi_download,literature_evidenced,development_test,182,1
+EC_83,Escherichia coli,GCF_028436645.1,ncbi_download,literature_evidenced,train,183,1
+EC_ATCC_11303,Escherichia coli,GCF_034424725.1,ncbi_download,literature_evidenced,development_test,184,1
+EC_ATCC_25922,Escherichia coli,GCF_017357505.1,ncbi_download,literature_evidenced,train,185,0
+EC_ATCC_35150,Escherichia coli,GCF_013168075.1,ncbi_download,literature_evidenced,train,186,1
+EC_B1172,Escherichia coli,GCF_029536615.1,ncbi_download,literature_evidenced,train,187,1
+EC_B44,Escherichia coli,GCF_001561375.1,ncbi_download,literature_evidenced,development_test,188,0
+EC_B771,Escherichia coli,GCF_029536675.1,ncbi_download,literature_evidenced,development_test,189,1
+EC_BL21,Escherichia coli,GCF_000833145.1,ncbi_download,literature_evidenced,train,190,1
+EC_C18,Escherichia coli,GCF_013607255.1,ncbi_download,literature_evidenced,train,191,1
+EC_C23,Escherichia coli,GCF_013607045.1,ncbi_download,literature_evidenced,train,192,1
+EC_C25,Escherichia coli,GCF_030285605.1,ncbi_download,literature_evidenced,development_test,193,1
+EC_C32,Escherichia coli,GCF_031193845.1,ncbi_download,literature_evidenced,train,194,1
+EC_C41,Escherichia coli,GCF_030285485.1,ncbi_download,literature_evidenced,train,195,1
+EC_C45,Escherichia coli,GCF_024733095.1,ncbi_download,literature_evidenced,development_test,196,1
+EC_C48,Escherichia coli,GCF_013606925.1,ncbi_download,literature_evidenced,train,197,1
+EC_C49,Escherichia coli,GCF_012978105.1,ncbi_download,literature_evidenced,train,198,1
+EC_C51,Escherichia coli,GCF_030285565.1,ncbi_download,literature_evidenced,development_test,199,1
+EC_C56,Escherichia coli,GCF_024733265.1,ncbi_download,literature_evidenced,train,200,1
+EC_C61,Escherichia coli,GCF_035819175.1,ncbi_download,literature_evidenced,train,201,1
+EC_CEC15,Escherichia coli,GCF_030501455.2,ncbi_download,literature_evidenced,train,202,1
+EC_Ch1,Escherichia coli,GCF_030285585.1,ncbi_download,literature_evidenced,train,203,1
+EC_DH5a,Escherichia coli,GCF_022221385.1,ncbi_download,literature_evidenced,train,204,0
+EC_ECOR12,Escherichia coli,GCF_002190355.1,ncbi_download,literature_evidenced,development_test,205,1
+EC_H10407,Escherichia coli,GCF_000210475.1,ncbi_download,literature_evidenced,train,206,1
+EC_H22,Escherichia coli,GCF_029536635.1,ncbi_download,literature_evidenced,train,207,0
+EC_HB101,Escherichia coli,GCF_026228125.1,ncbi_download,literature_evidenced,train,208,1
+EC_K4,Escherichia coli,GCF_031703925.1,ncbi_download,literature_evidenced,train,209,1
+EC_M-17,Escherichia coli,GCA_016757655.1,local_rar,literature_evidenced,train,210,1
+EC_Nissle_1917,Escherichia coli,GCA_021559835.1,local_rar,literature_evidenced,development_test,211,1
+EC_Q12,Escherichia coli,GCF_026612555.1,ncbi_download,literature_evidenced,train,212,1
+EC_Q5,Escherichia coli,GCF_030285505.1,ncbi_download,literature_evidenced,train,213,1
+EC_TG1,Escherichia coli,GCF_030316195.1,ncbi_download,literature_evidenced,train,214,1
+EC_K-12_substr._MG1655,Escherichia coli str.,GCA_000005845.2,local_rar,literature_evidenced,train,215,0
+FP_CNCM-I4540,Faecalibacterium prausnitzii,GCF_002549755.1,ncbi_download,literature_evidenced,train,216,0
+FP_CNCM-I4541,Faecalibacterium prausnitzii,GCF_002549775.1,ncbi_download,literature_evidenced,train,217,0
+FP_CNCM-I4542,Faecalibacterium prausnitzii,GCF_002549895.2,ncbi_download,literature_evidenced,train,218,0
+FP_CNCM-I4543,Faecalibacterium prausnitzii,GCF_002549855.1,ncbi_download,literature_evidenced,development_test,219,0
+FP_CNCM-I4544,Faecalibacterium prausnitzii,GCF_002549905.1,ncbi_download,literature_evidenced,train,220,0
+FP_CNCM-I4546,Faecalibacterium prausnitzii,GCF_002549935.1,ncbi_download,literature_evidenced,development_test,221,0
+FP_CNCM-I4573,Faecalibacterium prausnitzii,GCF_002549945.1,ncbi_download,literature_evidenced,train,222,0
+FP_CNCM-I4574,Faecalibacterium prausnitzii,GCF_002549985.1,ncbi_download,literature_evidenced,train,223,0
+FP_CNCM-I4575,Faecalibacterium prausnitzii,GCF_002549975.1,ncbi_download,literature_evidenced,train,224,0
+FP_CNCM-I4644,Faecalibacterium prausnitzii,GCF_002550015.1,ncbi_download,literature_evidenced,train,225,0
+FP_L2_6,Faecalibacterium prausnitzii,GCF_000210735.1,ncbi_download,literature_evidenced,development_test,226,0
+FP_M21_2,Faecalibacterium prausnitzii,GCF_000154385.1,ncbi_download,literature_evidenced,train,227,0
+FS_DSM_20451,Fructilactobacillus sanfranciscensis,GCF_001436035.1,ncbi_download,literature_evidenced,train,228,0
+HC_CGI314,Heyndrickxia coagulans,GCF_012910695.1,ncbi_download,literature_evidenced,train,229,1
+HC_JBI-YZ6.3,Heyndrickxia coagulans,GCF_025309535.1,ncbi_download,literature_evidenced,train,230,1
+HC_LMG_S-31876,Heyndrickxia coagulans,GCF_024656025.1,ncbi_download,literature_evidenced,train,231,1
+KP_L5,Klebsiella pneumoniae,GCF_021021015.1,ncbi_download,literature_evidenced,train,232,1
+KP_M2,Klebsiella pneumoniae,GCF_026197265.1,ncbi_download,literature_evidenced,train,233,1
+LC_108,Lacticaseibacillus casei,GCA_000736295.4,local_rar,literature_evidenced,train,997,1
+LC_AMBR2,Lacticaseibacillus casei,GCF_900185125.1,ncbi_download,literature_evidenced,train,235,1
+LC_FBL6,Lacticaseibacillus casei,GCF_018363095.1,ncbi_download,literature_evidenced,train,236,1
+LC_FBL8,Lacticaseibacillus casei,GCF_018363055.1,ncbi_download,literature_evidenced,development_test,237,1
+LC_N,Lacticaseibacillus casei,GCF_019107585.1,ncbi_download,literature_evidenced,development_test,238,1
+LC_ATCC_393,Lacticaseibacillus casei DSM 20011 = JCM 1134 =,GCA_000829055.1,local_rar,literature_evidenced,train,239,1
+LC_DSM_20011,Lacticaseibacillus casei DSM 20011 = JCM 1134 = ATCC 393,GCA_001433735.1,local_rar,literature_evidenced,train,240,1
+LC_JCM_1134,Lacticaseibacillus casei DSM 20011 = JCM 1134 = ATCC 393,GCA_000615205.1,local_rar,literature_evidenced,development_test,241,1
+LC_FBL7,Lacticaseibacillus chiayiensis,GCF_018363075.1,ncbi_download,literature_evidenced,train,242,1
+LP_2306,Lacticaseibacillus paracasei,GCF_016887785.1,ncbi_download,literature_evidenced,development_test,243,1
+LP_ABK,Lacticaseibacillus paracasei,GCF_018967025.1,ncbi_download,literature_evidenced,development_test,244,1
+LP_ATCC_27092,Lacticaseibacillus paracasei,GCA_023656965.1,local_rar,literature_evidenced,train,245,1
+LP_ATCC_334,Lacticaseibacillus paracasei,GCA_000014525.1,local_rar,literature_evidenced,train,246,1
+LP_BL23,Lacticaseibacillus paracasei,GCA_000026485.1,local_rar,literature_evidenced,development_test,247,0
+LP_CNCM_I-1572,Lacticaseibacillus paracasei,GCF_052064955.1,local_rar,literature_evidenced,development_test,248,1
+LP_DSM_4905,Lacticaseibacillus paracasei,GCF_028878315.1,ncbi_download,literature_evidenced,train,249,1
+LP_EPS_DA-BACS,Lacticaseibacillus paracasei,GCF_026162465.1,ncbi_download,literature_evidenced,development_test,250,1
+LP_INF-456,Lacticaseibacillus paracasei,GCF_004368495.1,ncbi_download,literature_evidenced,train,251,1
+LP_INF_448,Lacticaseibacillus paracasei,GCA_004368425.1,local_rar,literature_evidenced,development_test,252,1
+LP_KF1,Lacticaseibacillus paracasei,GCF_023470645.1,ncbi_download,literature_evidenced,train,253,1
+LP_L1,Lacticaseibacillus paracasei,GCA_025137495.1,local_rar,literature_evidenced,train,254,1
+LP_L9,Lacticaseibacillus paracasei,GCA_001244395.1,local_rar,literature_evidenced,train,255,1
+LP_LPC37,Lacticaseibacillus paracasei,GCA_012931965.1,local_rar,literature_evidenced,development_test,256,1
+LP_MA2,Lacticaseibacillus paracasei,GCF_018966985.1,ncbi_download,literature_evidenced,development_test,257,1
+LP_MA3,Lacticaseibacillus paracasei,GCF_023470655.1,ncbi_download,literature_evidenced,development_test,258,1
+LP_NFFJ04,Lacticaseibacillus paracasei,GCF_014905075.1,ncbi_download,literature_evidenced,development_test,259,1
+LP_NSMJ15,Lacticaseibacillus paracasei,GCF_014905015.1,ncbi_download,literature_evidenced,development_test,260,1
+LP_NTU_101,Lacticaseibacillus paracasei,GCF_002901165.2,ncbi_download,literature_evidenced,train,1031,1
+LP_S-NB,Lacticaseibacillus paracasei,GCF_016757695.1,ncbi_download,literature_evidenced,development_test,262,1
+LP_SP5,Lacticaseibacillus paracasei,GCA_023375875.1,local_rar,literature_evidenced,train,263,1
+LP_ZFM54,Lacticaseibacillus paracasei,GCA_003627255.1,local_rar,literature_evidenced,development_test,264,1
+LP_ATCC_25302,Lacticaseibacillus paracasei subsp. paracasei,GCA_004354655.1,local_rar,literature_evidenced,train,265,1
+LP_362.5013889,Lacticaseibacillus paracasei subsp. paracasei 8700:2,GCA_000155515.2,local_rar,literature_evidenced,train,266,1
+LR_1019,Lacticaseibacillus rhamnosus,GCF_016887865.1,ncbi_download,literature_evidenced,train,267,1
+LR_1473,Lacticaseibacillus rhamnosus,GCA_016887825.1,local_rar,literature_evidenced,train,268,1
+LR_BFE5264,Lacticaseibacillus rhamnosus,GCA_001988935.1,local_rar,literature_evidenced,train,269,1
+LR_C1,Lacticaseibacillus rhamnosus,GCF_051123815.1,local_rar,literature_evidenced,development_test,270,1
+LR_C44,Lacticaseibacillus rhamnosus,GCF_030237645.1,ncbi_download,literature_evidenced,train,271,1
+LR_CIRM-BIA1107,Lacticaseibacillus rhamnosus,GCF_025189265.1,ncbi_download,literature_evidenced,train,272,1
+LR_CIRM-BIA_774,Lacticaseibacillus rhamnosus,GCA_025189405.1,local_rar,literature_evidenced,train,273,0
+LR_CNCM-I-3698,Lacticaseibacillus rhamnosus,GCA_001005625.1,local_rar,literature_evidenced,train,274,1
+LR_CRL1505,Lacticaseibacillus rhamnosus,GCA_000414365.1,local_rar,literature_evidenced,train,275,1
+LR_E800,Lacticaseibacillus rhamnosus,GCA_000712495.1,local_rar,literature_evidenced,train,276,1
+LR_F,Lacticaseibacillus rhamnosus,GCA_018966895.1,local_rar,literature_evidenced,train,277,1
+LR_GG_ATCC_53103,Lacticaseibacillus rhamnosus,GCF_003353455.1,ncbi_download,literature_evidenced,train,278,0
+LR_GR-1,Lacticaseibacillus rhamnosus,GCA_024665595.1,local_rar,literature_evidenced,train,279,1
+LR_HN001,Lacticaseibacillus rhamnosus,GCA_000173255.3,local_rar,literature_evidenced,train,280,1
+LR_L156.4,Lacticaseibacillus rhamnosus,GCF_001991035.1,ncbi_download,literature_evidenced,development_test,281,1
+LR_L31,Lacticaseibacillus rhamnosus,GCF_000784405.1,ncbi_download,literature_evidenced,train,282,1
+LR_L34,Lacticaseibacillus rhamnosus,GCF_054720645.1,local_rar,literature_evidenced,development_test,283,1
+LR_L35,Lacticaseibacillus rhamnosus,GCF_000784395.1,ncbi_download,literature_evidenced,train,284,1
+LR_LAB3,Lacticaseibacillus rhamnosus,GCA_047445175.1,local_rar,literature_evidenced,train,285,1
+LR_LR6,Lacticaseibacillus rhamnosus,GCF_033977045.1,ncbi_download,literature_evidenced,train,286,1
+LR_LRB,Lacticaseibacillus rhamnosus,GCA_001721925.1,local_rar,literature_evidenced,train,287,1
+LR_LRH19,Lacticaseibacillus rhamnosus,GCF_001656685.1,ncbi_download,literature_evidenced,train,288,1
+LR_LRH25,Lacticaseibacillus rhamnosus,GCF_001656975.1,ncbi_download,literature_evidenced,development_test,289,1
+LR_LV108,Lacticaseibacillus rhamnosus,GCA_013167115.1,local_rar,literature_evidenced,train,290,1
+LR_Lc_705,Lacticaseibacillus rhamnosus,GCA_000026525.1,local_rar,literature_evidenced,train,291,1
+LR_NA_1-8,Lacticaseibacillus rhamnosus,GCF_030939245.1,ncbi_download,literature_evidenced,train,292,1
+LR_NRRL_B-442,Lacticaseibacillus rhamnosus,GCA_002849515.1,local_rar,literature_evidenced,train,293,0
+LR_P1,Lacticaseibacillus rhamnosus,GCA_002406795.1,local_rar,literature_evidenced,train,294,1
+LR_P3,Lacticaseibacillus rhamnosus,GCA_002406785.1,local_rar,literature_evidenced,development_test,295,1
+LR_PMC203,Lacticaseibacillus rhamnosus,GCF_020826335.1,ncbi_download,literature_evidenced,train,296,1
+LR_Probio-M9,Lacticaseibacillus rhamnosus,Lacticaseibacillus_rhamnosus_Probio-M9,local_rar,literature_evidenced,development_test,297,1
+LR_R0011,Lacticaseibacillus rhamnosus,GCA_000235785.2,local_rar,literature_evidenced,train,298,1
+LR_SD11,Lacticaseibacillus rhamnosus,GCA_036595825.1,local_rar,literature_evidenced,development_test,299,1
+LR_SD4,Lacticaseibacillus rhamnosus,GCA_036595865.1,local_rar,literature_evidenced,train,300,1
+LR_VHProbi_M14,Lacticaseibacillus rhamnosus,GCF_024610975.1,ncbi_download,literature_evidenced,development_test,301,1
+LR_X253,Lacticaseibacillus rhamnosus,GCA_018228745.1,local_rar,literature_evidenced,development_test,302,1
+LR_DSM_20021,Lacticaseibacillus rhamnosus DSM 20021 = JCM 1136 = NBRC 3425,GCA_001435405.1,local_rar,literature_evidenced,train,303,1
+LR_JL-1,Lacticaseibacillus rhamnosus GG,GCA_015238575.1,local_rar,literature_evidenced,train,304,1
+LP_9D3,Lactiplantibacillus pentosus,GCF_023823145.1,ncbi_download,literature_evidenced,development_test,305,1
+LP_KCA1,Lactiplantibacillus pentosus,GCF_000271445.1,ncbi_download,literature_evidenced,development_test,306,1
+LP_L33,Lactiplantibacillus pentosus,GCF_020181715.1,ncbi_download,literature_evidenced,train,307,1
+LP_MP-10,Lactiplantibacillus pentosus,GCF_900092635.1,ncbi_download,literature_evidenced,train,308,1
+LP_SLC13,Lactiplantibacillus pentosus,GCF_002211885.1,ncbi_download,literature_evidenced,train,309,1
+LP_ZFM94,Lactiplantibacillus pentosus,GCF_003627375.1,ncbi_download,literature_evidenced,development_test,310,1
+LP_12,Lactiplantibacillus plantarum,GCA_017301935.1,local_rar,literature_evidenced,train,311,0
+LP_12_3,Lactiplantibacillus plantarum,GCA_004028335.1,local_rar,literature_evidenced,train,312,1
+LP_299v,Lactiplantibacillus plantarum,GCA_001888735.1,local_rar,literature_evidenced,development_test,313,1
+LP_40C,Lactiplantibacillus plantarum,GCF_030504705.1,ncbi_download,literature_evidenced,train,314,1
+LP_49_Genome_sequencing_and_assembly,Lactiplantibacillus plantarum,GCA_003347445.1,local_rar,literature_evidenced,train,315,1
+LP_5月2日,Lactiplantibacillus plantarum,GCA_001278015.1,local_rar,literature_evidenced,train,316,1
+LP_8P-A3,Lactiplantibacillus plantarum,GCA_009762745.1,local_rar,literature_evidenced,train,317,1
+LP_A2-1,Lactiplantibacillus plantarum,GCF_004301235.1,ncbi_download,literature_evidenced,train,318,1
+LP_A3,Lactiplantibacillus plantarum,GCA_001888525.1,local_rar,literature_evidenced,train,319,1
+LP_A3-2,Lactiplantibacillus plantarum,GCF_004301325.1,ncbi_download,literature_evidenced,development_test,320,1
+LP_A4-1,Lactiplantibacillus plantarum,GCA_004301335.1,local_rar,literature_evidenced,train,321,1
+LP_AMBR9,Lactiplantibacillus plantarum,GCF_901830435.1,ncbi_download,literature_evidenced,train,322,0
+LP_AS-6,Lactiplantibacillus plantarum,GCF_003045725.1,ncbi_download,literature_evidenced,development_test,323,1
+LP_AS-8,Lactiplantibacillus plantarum,GCF_003045665.1,ncbi_download,literature_evidenced,train,324,1
+LP_AS-9,Lactiplantibacillus plantarum,GCF_003045705.1,ncbi_download,literature_evidenced,train,325,1
+LP_ATCC_8014,Lactiplantibacillus plantarum,GCA_002749655.1,local_rar,literature_evidenced,train,326,1
+LP_ATG-K2,Lactiplantibacillus plantarum,GCA_003597635.1,local_rar,literature_evidenced,train,327,1
+LP_ATG-K6,Lactiplantibacillus plantarum,GCF_003597595.1,ncbi_download,literature_evidenced,train,328,1
+LP_ATG-K8,Lactiplantibacillus plantarum,GCF_003597615.1,ncbi_download,literature_evidenced,train,329,1
+LP_B21,Lactiplantibacillus plantarum,GCA_000931425.2,local_rar,literature_evidenced,train,330,1
+LP_BFE_5092,Lactiplantibacillus plantarum,GCA_900078525.1,local_rar,literature_evidenced,train,331,1
+LP_C1,Lactiplantibacillus plantarum,GCF_008016925.1,ncbi_download,literature_evidenced,train,332,1
+LP_C2,Lactiplantibacillus plantarum,GCF_048009075.1,local_rar,literature_evidenced,train,333,1
+LP_C232,Lactiplantibacillus plantarum,GCF_030549385.1,ncbi_download,literature_evidenced,train,334,1
+LP_CCFM8610,Lactiplantibacillus plantarum,GCF_051391195.1,local_rar,literature_evidenced,train,335,1
+LP_CIF17A2,Lactiplantibacillus plantarum,GCF_001888575.1,ncbi_download,literature_evidenced,development_test,336,1
+LP_CIF17A4,Lactiplantibacillus plantarum,GCF_001888585.1,ncbi_download,literature_evidenced,train,337,1
+LP_CIF17A5,Lactiplantibacillus plantarum,GCF_001888595.1,ncbi_download,literature_evidenced,train,338,1
+LP_CIF17AN2,Lactiplantibacillus plantarum,GCA_001888645.1,local_rar,literature_evidenced,train,339,1
+LP_CIF17AN8,Lactiplantibacillus plantarum,GCF_001888675.1,ncbi_download,literature_evidenced,development_test,340,1
+LP_CIP104448,Lactiplantibacillus plantarum,GCA_000956195.1,local_rar,literature_evidenced,train,341,1
+LP_CIRM-BIA1111,Lactiplantibacillus plantarum,GCF_025190005.1,ncbi_download,literature_evidenced,development_test,342,1
+LP_CIRM-BIA2107,Lactiplantibacillus plantarum,GCF_025189815.1,ncbi_download,literature_evidenced,development_test,343,1
+LP_CIRM-BIA2180,Lactiplantibacillus plantarum,GCF_025190165.1,ncbi_download,literature_evidenced,train,344,1
+LP_CIRM-BIA2184,Lactiplantibacillus plantarum,GCF_025190145.1,ncbi_download,literature_evidenced,train,345,1
+LP_CIRM-BIA2185,Lactiplantibacillus plantarum,GCF_025190225.1,ncbi_download,literature_evidenced,train,346,1
+LP_CIRM-BIA653,Lactiplantibacillus plantarum,GCF_025189965.1,ncbi_download,literature_evidenced,development_test,347,1
+LP_CIRM-BIA_2115,Lactiplantibacillus plantarum,GCA_025189845.1,local_rar,literature_evidenced,development_test,348,1
+LP_CRL_1506,Lactiplantibacillus plantarum,GCA_001444495.1,local_rar,literature_evidenced,train,349,1
+LP_CRL_681,Lactiplantibacillus plantarum,GCA_003325775.1,local_rar,literature_evidenced,train,350,1
+LP_D13,Lactiplantibacillus plantarum,GCA_002532115.1,local_rar,literature_evidenced,train,351,1
+LP_D444,Lactiplantibacillus plantarum,GCF_023195495.1,ncbi_download,literature_evidenced,development_test,352,1
+LP_D6,Lactiplantibacillus plantarum,GCF_033792305.1,ncbi_download,literature_evidenced,train,353,0
+LP_DSM_20174,Lactiplantibacillus plantarum,GCA_014131735.1,local_rar,literature_evidenced,train,354,1
+LP_E932,Lactiplantibacillus plantarum,GCF_030575255.1,ncbi_download,literature_evidenced,train,355,1
+LP_Ep-M17,Lactiplantibacillus plantarum,GCA_032818175.1,local_rar,literature_evidenced,development_test,356,1
+LP_FCa3L,Lactiplantibacillus plantarum,GCF_023145715.1,ncbi_download,literature_evidenced,train,357,1
+LP_HC-2,Lactiplantibacillus plantarum,GCA_030463605.1,local_rar,literature_evidenced,train,358,1
+LP_HOM3204,Lactiplantibacillus plantarum,GCF_024396815.1,ncbi_download,literature_evidenced,development_test,359,1
+LP_IMAU20113,Lactiplantibacillus plantarum,GCA_021893925.1,ncbi_download,literature_evidenced,train,360,1
+LP_IS-10506,Lactiplantibacillus plantarum,GCA_032602185.1,local_rar,literature_evidenced,development_test,361,1
+LP_JCM_1149,Lactiplantibacillus plantarum,GCF_051712885.1,local_rar,literature_evidenced,train,362,0
+LP_JSA22,Lactiplantibacillus plantarum,GCA_001720285.1,local_rar,literature_evidenced,development_test,363,1
+LP_K1,Lactiplantibacillus plantarum,GCA_042160085.1,local_rar,literature_evidenced,train,364,1
+LP_K25,Lactiplantibacillus plantarum,GCA_003020005.1,local_rar,literature_evidenced,development_test,365,1
+LP_KC28,Lactiplantibacillus plantarum,GCA_002948215.1,local_rar,literature_evidenced,development_test,366,1
+LP_KC3,Lactiplantibacillus plantarum,GCA_002868755.1,local_rar,literature_evidenced,development_test,367,1
+LP_KCCP11226,Lactiplantibacillus plantarum,GCA_009720585.1,local_rar,literature_evidenced,development_test,368,1
+LP_KLDS1.0386,Lactiplantibacillus plantarum,GCF_017576965.1,ncbi_download,literature_evidenced,train,369,1
+LP_KLDS1.0391,Lactiplantibacillus plantarum,GCA_002028365.1,ncbi_download,literature_evidenced,train,370,1
+LP_KU15149,Lactiplantibacillus plantarum,GCF_049942745.1,local_rar,literature_evidenced,development_test,371,1
+LP_KUGBRC,Lactiplantibacillus plantarum,GCF_023369895.1,ncbi_download,literature_evidenced,train,372,1
+LP_L10,Lactiplantibacillus plantarum,GCA_009295775.1,local_rar,literature_evidenced,train,373,1
+LP_L12,Lactiplantibacillus plantarum,GCF_011421665.1,ncbi_download,literature_evidenced,development_test,374,1
+LP_L125,Lactiplantibacillus plantarum,GCF_020916405.1,ncbi_download,literature_evidenced,development_test,375,1
+LP_L14,Lactiplantibacillus plantarum,GCA_012070635.1,local_rar,literature_evidenced,train,376,1
+LP_L1_2,Lactiplantibacillus plantarum,GCA_025631195.1,local_rar,literature_evidenced,train,377,1
+LP_L3,Lactiplantibacillus plantarum,GCF_036353295.1,ncbi_download,literature_evidenced,train,378,1
+LP_LAB39,Lactiplantibacillus plantarum,GCA_047445195.1,local_rar,literature_evidenced,train,379,1
+LP_LM14-2,Lactiplantibacillus plantarum,GCF_023195585.1,ncbi_download,literature_evidenced,train,380,1
+LP_LOC1,Lactiplantibacillus plantarum,GCA_023168025.1,local_rar,literature_evidenced,train,381,1
+LP_LP01,Lactiplantibacillus plantarum,GCA_042691645.1,local_rar,literature_evidenced,train,382,1
+LP_LP03,Lactiplantibacillus plantarum,GCF_026127665.1,ncbi_download,literature_evidenced,train,383,1
+LP_LP1812,Lactiplantibacillus plantarum,GCA_030063125.1,local_rar,literature_evidenced,development_test,384,1
+LP_LP23,Lactiplantibacillus plantarum,GCA_026127565.1,local_rar,literature_evidenced,development_test,385,1
+LP_LP3,Lactiplantibacillus plantarum,GCA_002286275.1,local_rar,literature_evidenced,train,386,1
+LP_LP3-9,Lactiplantibacillus plantarum,GCA_043951895.1,local_rar,literature_evidenced,train,387,1
+LP_LP45,Lactiplantibacillus plantarum,GCA_047223445.1,local_rar,literature_evidenced,train,388,1
+LP_LP91,Lactiplantibacillus plantarum,GCA_000473935.1,local_rar,literature_evidenced,development_test,389,1
+LP_LR-31,Lactiplantibacillus plantarum,GCF_028994535.1,ncbi_download,literature_evidenced,development_test,390,1
+LP_LRCC5310,Lactiplantibacillus plantarum,GCA_019879165.1,local_rar,literature_evidenced,train,391,1
+LP_LRCC5314,Lactiplantibacillus plantarum,GCA_017742875.1,local_rar,literature_evidenced,development_test,392,1
+LP_LZ95,Lactiplantibacillus plantarum,GCA_001484005.1,local_rar,literature_evidenced,train,393,1
+LP_Lp-115,Lactiplantibacillus plantarum,GCF_052064905.1,local_rar,literature_evidenced,train,394,1
+LP_Lp-6,Lactiplantibacillus plantarum,GCA_024181705.1,local_rar,literature_evidenced,train,395,1
+LP_Lp2,Lactiplantibacillus plantarum,GCF_002109425.1,ncbi_download,literature_evidenced,train,396,1
+LP_Lp20,Lactiplantibacillus plantarum,GCA_036880975.1,local_rar,literature_evidenced,train,397,1
+LP_Lp24,Lactiplantibacillus plantarum,GCF_026127545.1,ncbi_download,literature_evidenced,development_test,398,1
+LP_Lp48,Lactiplantibacillus plantarum,GCF_026127805.1,ncbi_download,literature_evidenced,development_test,399,0
+LP_Lp51,Lactiplantibacillus plantarum,GCF_026127705.1,ncbi_download,literature_evidenced,development_test,400,1
+LP_Lp790,Lactiplantibacillus plantarum,GCF_900095045.1,ncbi_download,literature_evidenced,train,401,1
+LP_Lp813,Lactiplantibacillus plantarum,GCF_900095065.1,ncbi_download,literature_evidenced,train,402,1
+LP_Lp90,Lactiplantibacillus plantarum,GCA_000731855.1,local_rar,literature_evidenced,train,403,1
+LP_Lp998,Lactiplantibacillus plantarum,GCF_900095055.1,ncbi_download,literature_evidenced,development_test,404,1
+LP_MA2_2,Lactiplantibacillus plantarum,GCA_029854235.1,local_rar,literature_evidenced,train,405,1
+LP_MF1298,Lactiplantibacillus plantarum,GCA_001880185.2,local_rar,literature_evidenced,train,406,1
+LP_MGEL20154,Lactiplantibacillus plantarum,GCF_025402835.1,ncbi_download,literature_evidenced,development_test,407,1
+LP_MK48,Lactiplantibacillus plantarum,GCF_000615325.1,ncbi_download,literature_evidenced,development_test,408,1
+LP_MK55,Lactiplantibacillus plantarum,GCF_015689055.1,ncbi_download,literature_evidenced,development_test,409,1
+LP_NBRC_15891,Lactiplantibacillus plantarum,GCF_007989145.1,ncbi_download,literature_evidenced,development_test,410,1
+LP_P5,Lactiplantibacillus plantarum,GCA_011009755.1,local_rar,literature_evidenced,train,411,1
+LP_PFC-311,Lactiplantibacillus plantarum,GCA_003046075.1,local_rar,literature_evidenced,train,412,1
+LP_PMO08,Lactiplantibacillus plantarum,GCA_014840995.1,local_rar,literature_evidenced,train,413,1
+LP_POM1,Lactiplantibacillus plantarum,GCF_965286015.1,local_rar,literature_evidenced,train,414,1
+LP_S29,Lactiplantibacillus plantarum,GCA_054457255.1,local_rar,literature_evidenced,train,415,1
+LP_SF2A35B_b,Lactiplantibacillus plantarum,GCF_001469145.1,ncbi_download,literature_evidenced,train,416,1
+LP_SF9C,Lactiplantibacillus plantarum,GCA_009914805.1,local_rar,literature_evidenced,train,417,1
+LP_ST-III,Lactiplantibacillus plantarum,GCA_000148815.2,local_rar,literature_evidenced,development_test,418,1
+LP_TL2766,Lactiplantibacillus plantarum,GCF_001675425.1,ncbi_download,literature_evidenced,train,419,1
+LP_UBLP-40,Lactiplantibacillus plantarum,GCA_003692725.1,local_rar,literature_evidenced,train,420,1
+LP_WCFS1,Lactiplantibacillus plantarum,GCA_000203855.3,local_rar,literature_evidenced,train,421,1
+LP_WHE_92,Lactiplantibacillus plantarum,GCA_000604145.1,local_rar,literature_evidenced,train,422,1
+LP_Y42,Lactiplantibacillus plantarum,GCA_026240755.1,local_rar,literature_evidenced,train,423,1
+LP_Y44,Lactiplantibacillus plantarum,GCA_007833595.1,local_rar,literature_evidenced,development_test,424,1
+LP_YW11,Lactiplantibacillus plantarum,GCA_004028295.1,local_rar,literature_evidenced,development_test,425,1
+LP_ZS2058,Lactiplantibacillus plantarum,GCA_001296095.1,local_rar,literature_evidenced,train,426,1
+LP_cqf-43,Lactiplantibacillus plantarum,GCA_034333585.1,local_rar,literature_evidenced,train,427,1
+LP_16_Genome_sequencing,Lactiplantibacillus plantarum 16,GCA_000412205.1,local_rar,literature_evidenced,train,428,0
+LP_Dad-13,Lactiplantibacillus plantarum subsp. plantarum,GCA_023547165.1,local_rar,literature_evidenced,development_test,429,1
+LP_G1,Lactiplantibacillus plantarum subsp. plantarum,GCA_013256965.1,local_rar,literature_evidenced,development_test,430,1
+LP_Mut-7,Lactiplantibacillus plantarum subsp. plantarum,GCA_023111075.1,local_rar,literature_evidenced,development_test,431,1
+LP_NC8,Lactiplantibacillus plantarum subsp. plantarum,GCA_000247735.2,local_rar,literature_evidenced,train,432,1
+LP_ATCC_14917,Lactiplantibacillus plantarum subsp. plantarum ATCC 14917 = JCM 1149 = CGMCC 1.2437,GCA_000143745.1,local_rar,literature_evidenced,train,433,1
+LA_ATCC_43121,Lactobacillus acidophilus,GCF_030520045.1,ncbi_download,literature_evidenced,development_test,434,0
+LA_ATCC_4356,Lactobacillus acidophilus,GCA_034298135.1,local_rar,literature_evidenced,train,435,1
+LA_ATCC_4796,Lactobacillus acidophilus,GCA_000159715.1,local_rar,literature_evidenced,development_test,436,0
+LA_CICC6074,Lactobacillus acidophilus,GCA_032463485.1,local_rar,literature_evidenced,train,437,1
+LA_CIRM-BIA444,Lactobacillus acidophilus,GCF_025194645.1,ncbi_download,literature_evidenced,train,438,1
+LA_DSM_20079,Lactobacillus acidophilus,GCA_003047065.1,local_rar,literature_evidenced,train,439,1
+LA_HN017,Lactobacillus acidophilus,GCF_024397395.1,ncbi_download,literature_evidenced,train,440,1
+LA_JCM-1132,Lactobacillus acidophilus,GCF_051388555.1,local_rar,literature_evidenced,development_test,441,1
+LA_KLDS1.0901,Lactobacillus acidophilus,GCF_001868765.1,ncbi_download,literature_evidenced,train,442,1
+LA_LA1,Lactobacillus acidophilus,GCA_002286215.1,local_rar,literature_evidenced,train,443,1
+LA_La-14,Lactobacillus acidophilus,GCA_000389675.2,local_rar,literature_evidenced,train,444,1
+LA_La-5,Lactobacillus acidophilus,GCA_017009715.1,local_rar,literature_evidenced,train,445,1
+LA_NCFM,Lactobacillus acidophilus,GCA_039880475.1,local_rar,literature_evidenced,train,446,1
+LA_L6,Lactobacillus amylolyticus,GCA_002075105.1,local_rar,literature_evidenced,train,447,1
+LA_DSM_16698,Lactobacillus amylovorus,GCF_001437365.1,ncbi_download,literature_evidenced,train,448,1
+LA_DSM_20531,Lactobacillus amylovorus,GCF_002706375.1,ncbi_download,literature_evidenced,train,449,1
+LA_GRL_1112,Lactobacillus amylovorus,GCF_000182855.2,ncbi_download,literature_evidenced,train,450,1
+LC_2029,Lactobacillus crispatus,GCF_000466885.3,ncbi_download,literature_evidenced,train,451,1
+LC_ATCC_33820,Lactobacillus crispatus,GCF_018987235.1,ncbi_download,literature_evidenced,development_test,452,1
+LC_BC5,Lactobacillus crispatus,GCF_014654865.1,ncbi_download,literature_evidenced,train,453,1
+LC_CTV-05,Lactobacillus crispatus,GCA_000165885.1,local_rar,literature_evidenced,train,454,1
+LC_JV-V01,Lactobacillus crispatus,GCF_000160515.1,ncbi_download,literature_evidenced,train,455,1
+LC_NCK1350,Lactobacillus crispatus,GCF_007713895.1,ncbi_download,literature_evidenced,train,456,1
+LC_SJ-3C-US,Lactobacillus crispatus,GCF_000176975.2,ncbi_download,literature_evidenced,train,457,1
+LC_UBLCp01,Lactobacillus crispatus,GCF_019537355.1,ncbi_download,literature_evidenced,train,458,1
+LD_CIDCA_133,Lactobacillus delbrueckii,GCF_021091115.1,ncbi_download,literature_evidenced,train,459,1
+LD_CIRM-BIA1379,Lactobacillus delbrueckii,GCF_021133775.1,ncbi_download,literature_evidenced,train,460,1
+LD_CIRM-BIA207,Lactobacillus delbrueckii,GCF_025193555.1,ncbi_download,literature_evidenced,train,461,1
+LD_CIRM-BIA234,Lactobacillus delbrueckii,GCF_021134695.1,ncbi_download,literature_evidenced,train,462,1
+LD_CIRM-BIA657,Lactobacillus delbrueckii,GCF_021133935.1,ncbi_download,literature_evidenced,train,463,1
+LD_CIRM-BIA844,Lactobacillus delbrueckii,GCF_025193825.1,ncbi_download,literature_evidenced,train,464,1
+LD_CIRM-BIA905,Lactobacillus delbrueckii,GCF_021133875.1,ncbi_download,literature_evidenced,train,465,1
+LD_DSM_20072,Lactobacillus delbrueckii,GCF_002278095.1,ncbi_download,literature_evidenced,train,466,1
+LD_DSM_20081,Lactobacillus delbrueckii,GCF_001437195.1,ncbi_download,literature_evidenced,train,467,1
+LD_JCM_1002,Lactobacillus delbrueckii,GCF_001311275.1,ncbi_download,literature_evidenced,train,468,1
+LD_JCM_1012,Lactobacillus delbrueckii,GCF_000615095.1,ncbi_download,literature_evidenced,train,469,1
+LD_MK13-1,Lactobacillus delbrueckii,GCF_030939355.1,ncbi_download,literature_evidenced,development_test,470,1
+LD_S2,Lactobacillus delbrueckii,GCF_025960345.1,ncbi_download,literature_evidenced,train,471,1
+LD_VG_1,Lactobacillus delbrueckii,GCF_030939405.1,ncbi_download,literature_evidenced,train,472,1
+LD_VG_2,Lactobacillus delbrueckii,GCF_030939285.1,ncbi_download,literature_evidenced,development_test,473,1
+LD_ATCC_11842,Lactobacillus delbrueckii subsp. bulgaricus ATCC 11842 = JCM 1002,GCA_000056065.1,local_rar,literature_evidenced,development_test,474,1
+LG_BC12,Lactobacillus gasseri,GCF_014654855.1,ncbi_download,literature_evidenced,development_test,475,1
+LG_CECT_5714,Lactobacillus gasseri,GCA_019192945.1,local_rar,literature_evidenced,train,476,1
+LG_DSM_20243,Lactobacillus gasseri,GCF_029823575.1,ncbi_download,literature_evidenced,train,477,0
+LG_JCM_1025,Lactobacillus gasseri,GCF_003307315.1,ncbi_download,literature_evidenced,train,478,0
+LG_JCM_1131,Lactobacillus gasseri,GCF_000615125.1,ncbi_download,literature_evidenced,development_test,479,1
+LG_L5,Lactobacillus gasseri,GCF_022642475.1,ncbi_download,literature_evidenced,train,480,0
+LG_LM1065,Lactobacillus gasseri,GCF_028872155.1,ncbi_download,literature_evidenced,development_test,481,1
+LG_LM19,Lactobacillus gasseri,GCF_018728605.1,ncbi_download,literature_evidenced,train,482,1
+LG_TF08-1,Lactobacillus gasseri,GCF_003437055.1,ncbi_download,literature_evidenced,train,483,1
+LG_ATCC_33323,Lactobacillus gasseri ATCC 33323 = JCM 1131,GCA_000014425.1,local_rar,literature_evidenced,development_test,484,1
+LH_CIRM-BIA1641,Lactobacillus helveticus,GCF_025191435.1,ncbi_download,literature_evidenced,development_test,485,1
+LH_CIRM-BIA679,Lactobacillus helveticus,GCF_025191325.1,ncbi_download,literature_evidenced,development_test,486,1
+LH_CIRM-BIA98,Lactobacillus helveticus,GCF_025191335.1,ncbi_download,literature_evidenced,development_test,487,1
+LH_JCM_1120,Lactobacillus helveticus,GCF_015698225.1,ncbi_download,literature_evidenced,train,488,1
+LH_KLDS1.8701,Lactobacillus helveticus,GCA_000961015.1,local_rar,literature_evidenced,development_test,489,1
+LH_R0052,Lactobacillus helveticus,GCA_000165775.3,local_rar,literature_evidenced,train,490,1
+LI_AB-1,Lactobacillus iners,GCF_000177755.1,ncbi_download,literature_evidenced,train,491,1
+LJ_ATCC_25258,Lactobacillus jensenii,GCF_018094625.1,ncbi_download,literature_evidenced,development_test,492,0
+LJ_TL2937,Lactobacillus jensenii,GCF_001742045.1,ncbi_download,literature_evidenced,train,493,1
+LJ_ATCC_33200,Lactobacillus johnsonii,GCF_001433975.1,ncbi_download,literature_evidenced,train,494,0
+LJ_CIRM-BIA651,Lactobacillus johnsonii,GCF_025190905.1,ncbi_download,literature_evidenced,development_test,495,0
+LJ_IDCC_9203,Lactobacillus johnsonii,GCF_003428395.1,ncbi_download,literature_evidenced,train,496,1
+LJ_LBJ_456,Lactobacillus johnsonii,GCF_007876425.1,ncbi_download,literature_evidenced,train,497,1
+LJ_N6.2,Lactobacillus johnsonii,GCF_000498675.1,ncbi_download,literature_evidenced,train,498,1
+LJ_NCC_533,Lactobacillus johnsonii,GCA_000008065.1,local_rar,literature_evidenced,development_test,499,1
+LJ_UBLJ01,Lactobacillus johnsonii,GCF_019459625.1,ncbi_download,literature_evidenced,train,500,1
+LK_OSU-BDGOA1,Lactobacillus kefiranofaciens,GCF_029350585.1,ncbi_download,literature_evidenced,train,501,1
+LP_JCM_5343,Lactobacillus paragasseri,GCF_003584685.1,ncbi_download,literature_evidenced,development_test,502,1
+LP_K7,Lactobacillus paragasseri,GCF_000406345.2,ncbi_download,literature_evidenced,development_test,503,1
+LL_21,Lactococcus lactis,GCF_002563575.1,ncbi_download,literature_evidenced,train,504,0
+LL_38,Lactococcus lactis,GCF_002563535.1,ncbi_download,literature_evidenced,train,505,1
+LL_A12,Lactococcus lactis,GCF_000442845.1,ncbi_download,literature_evidenced,train,506,1
+LL_CAB701,Lactococcus lactis,GCF_030489665.1,ncbi_download,literature_evidenced,train,507,1
+LL_IBB109,Lactococcus lactis,GCF_023822185.1,ncbi_download,literature_evidenced,development_test,508,1
+LL_IBB417,Lactococcus lactis,GCF_023822205.1,ncbi_download,literature_evidenced,train,509,1
+LL_IL1403,Lactococcus lactis,GCF_003722275.1,ncbi_download,literature_evidenced,train,510,1
+LL_LL16,Lactococcus lactis,GCF_029912225.1,ncbi_download,literature_evidenced,train,511,1
+LL_Lac3,Lactococcus lactis,GCF_018320725.1,ncbi_download,literature_evidenced,development_test,512,1
+LL_NBRC_12007,Lactococcus lactis,GCF_006538925.1,ncbi_download,literature_evidenced,train,513,1
+LL_gh1,Lactococcus lactis,GCA_004795205.1,local_rar,literature_evidenced,train,514,1
+LL_ATCC_11454,Lactococcus lactis subsp. lactis,GCA_009885055.1,local_rar,literature_evidenced,train,515,1
+LL_ATCC_19435,Lactococcus lactis subsp. lactis,GCA_004354485.1,local_rar,literature_evidenced,train,516,1
+LL_G50,Lactococcus lactis subsp. lactis,GCA_002895225.1,local_rar,literature_evidenced,train,517,1
+LL_JCM_5805,Lactococcus lactis subsp. lactis,GCA_000835975.1,local_rar,literature_evidenced,development_test,518,1
+LL_NCDO_2118,Lactococcus lactis subsp. lactis,GCA_000478255.2,local_rar,literature_evidenced,train,519,1
+LC_KG_12-1,Latilactobacillus curvatus,GCF_030939505.1,ncbi_download,literature_evidenced,development_test,520,1
+LF_JCM_111249,Latilactobacillus fuchuensis,GCF_000615805.1,ncbi_download,literature_evidenced,train,521,1
+LS_23K,Latilactobacillus sakei,GCF_000026065.1,ncbi_download,literature_evidenced,train,522,1
+LS_AMBR8,Latilactobacillus sakei,GCF_901830485.1,ncbi_download,literature_evidenced,train,523,1
+LS_HEM_224,Latilactobacillus sakei,GCF_030144745.1,ncbi_download,literature_evidenced,development_test,524,1
+LS_JCM_1157,Latilactobacillus sakei,GCF_000615365.1,ncbi_download,literature_evidenced,development_test,525,1
+LS_LS_25,Latilactobacillus sakei,GCF_000478625.2,ncbi_download,literature_evidenced,train,526,1
+LS_LZ217,Latilactobacillus sakei,GCF_003627875.1,ncbi_download,literature_evidenced,development_test,527,1
+LS_NBRC_15893,Latilactobacillus sakei,GCF_007989165.1,ncbi_download,literature_evidenced,train,528,1
+LS_NBRC_3541,Latilactobacillus sakei,GCF_006538665.1,ncbi_download,literature_evidenced,train,529,1
+LP_NSMJ16,Lentilactobacillus parabuchneri,GCF_014905035.1,ncbi_download,literature_evidenced,train,530,1
+LG_LMG_18811,Leuconostoc gasicomitatum,GCF_000196855.1,ncbi_download,literature_evidenced,train,531,1
+LL_DMLL10,Leuconostoc lactis,GCF_030577875.1,ncbi_download,literature_evidenced,train,532,1
+LM_P45,Leuconostoc mesenteroides,GCF_000756355.1,ncbi_download,literature_evidenced,train,533,1
+LM_ATCC_8293,Leuconostoc mesenteroides subsp. mesenteroides,GCA_000014445.1,local_rar,literature_evidenced,development_test,534,0
+LS_F150,Leuconostoc suionicum,GCF_028401945.1,ncbi_download,literature_evidenced,train,535,0
+LS_F151,Leuconostoc suionicum,GCF_028402095.1,ncbi_download,literature_evidenced,train,536,1
+LS_F156,Leuconostoc suionicum,GCF_028402015.1,ncbi_download,literature_evidenced,train,537,0
+LB_ATCC_367,Levilactobacillus brevis,GCA_000014465.1,local_rar,literature_evidenced,train,538,1
+LB_D6,Levilactobacillus brevis,GCA_001541605.1,local_rar,literature_evidenced,train,539,1
+LB_KB290,Levilactobacillus brevis,GCA_000359625.1,local_rar,literature_evidenced,development_test,540,1
+LB_KU15176,Levilactobacillus brevis,GCF_051048205.1,local_rar,literature_evidenced,train,541,1
+LB_LAB_6,Levilactobacillus brevis,GCA_040567705.1,local_rar,literature_evidenced,train,542,1
+LB_Lbr-35,Levilactobacillus brevis,GCF_019693335.1,ncbi_download,literature_evidenced,train,543,1
+LB_NSMJ23,Levilactobacillus brevis,GCF_014905055.1,ncbi_download,literature_evidenced,development_test,544,1
+LB_ATCC_14869,Levilactobacillus brevis ATCC 14869 = DSM 20054,GCA_000469365.1,local_rar,literature_evidenced,train,545,1
+LR_SPM_0211,Ligilactobacillus ruminis,GCF_000217755.1,ncbi_download,literature_evidenced,train,546,1
+LS_01M14315,Ligilactobacillus salivarius,GCF_002079905.1,ncbi_download,literature_evidenced,train,547,1
+LS_AH4231,Ligilactobacillus salivarius,GCF_002079845.1,ncbi_download,literature_evidenced,train,548,1
+LS_AR809,Ligilactobacillus salivarius,GCF_020535185.1,ncbi_download,literature_evidenced,train,549,1
+LS_BF12,Ligilactobacillus salivarius,GCF_033344995.1,ncbi_download,literature_evidenced,train,550,1
+LS_C3,Ligilactobacillus salivarius,GCF_019593595.1,ncbi_download,literature_evidenced,train,551,1
+LS_CCUG38008,Ligilactobacillus salivarius,GCF_002079715.1,ncbi_download,literature_evidenced,train,552,1
+LS_CCUG44481,Ligilactobacillus salivarius,GCF_002079705.1,ncbi_download,literature_evidenced,train,553,1
+LS_CCUG45735,Ligilactobacillus salivarius,GCF_002079685.1,ncbi_download,literature_evidenced,train,554,1
+LS_CCUG47171,Ligilactobacillus salivarius,GCF_002079645.1,ncbi_download,literature_evidenced,train,555,1
+LS_CCUG47825,Ligilactobacillus salivarius,GCF_002079655.1,ncbi_download,literature_evidenced,train,556,1
+LS_CCUG47826,Ligilactobacillus salivarius,GCF_002079625.1,ncbi_download,literature_evidenced,development_test,557,1
+LS_CECT_5713,Ligilactobacillus salivarius,GCA_000143435.1,local_rar,literature_evidenced,train,558,1
+LS_CICC_23174,Ligilactobacillus salivarius,GCF_001723525.1,ncbi_download,literature_evidenced,train,559,1
+LS_DSM_20492,Ligilactobacillus salivarius,GCF_002079595.1,ncbi_download,literature_evidenced,train,560,1
+LS_DSM_20554,Ligilactobacillus salivarius,GCF_002079585.1,ncbi_download,literature_evidenced,train,561,1
+LS_DSM_20555,Ligilactobacillus salivarius,GCF_001435955.1,ncbi_download,literature_evidenced,train,562,1
+LS_F14,Ligilactobacillus salivarius,GCF_030263175.1,ncbi_download,literature_evidenced,train,563,1
+LS_FCQNA25M6,Ligilactobacillus salivarius,GCF_009863815.1,ncbi_download,literature_evidenced,development_test,564,1
+LS_FFIG124,Ligilactobacillus salivarius,GCA_013401905.1,ncbi_download,literature_evidenced,train,565,1
+LS_FFIG130,Ligilactobacillus salivarius,GCF_013401895.1,ncbi_download,literature_evidenced,train,566,1
+LS_FFIG23,Ligilactobacillus salivarius,GCF_013401955.1,ncbi_download,literature_evidenced,train,567,1
+LS_FFIG53,Ligilactobacillus salivarius,GCF_013401965.1,ncbi_download,literature_evidenced,train,568,1
+LS_FFIG58,Ligilactobacillus salivarius,GCF_013401855.1,ncbi_download,literature_evidenced,train,569,1
+LS_FFIG60,Ligilactobacillus salivarius,GCF_013402005.1,ncbi_download,literature_evidenced,development_test,570,1
+LS_FFIG63,Ligilactobacillus salivarius,GCA_013401865.1,ncbi_download,literature_evidenced,train,571,1
+LS_FFIG79,Ligilactobacillus salivarius,GCA_013401915.1,ncbi_download,literature_evidenced,development_test,572,1
+LS_FGSYC47M10,Ligilactobacillus salivarius,GCF_009863715.1,ncbi_download,literature_evidenced,development_test,573,1
+LS_FHNXY73M9,Ligilactobacillus salivarius,GCF_009863735.1,ncbi_download,literature_evidenced,train,574,1
+LS_FJLHD10M2,Ligilactobacillus salivarius,GCF_009863685.1,ncbi_download,literature_evidenced,train,575,1
+LS_FJLHD14M6,Ligilactobacillus salivarius,GCF_009863695.1,ncbi_download,literature_evidenced,development_test,576,1
+LS_FJLHD16M3,Ligilactobacillus salivarius,GCF_009863625.1,ncbi_download,literature_evidenced,development_test,577,1
+LS_FJLHD18M1,Ligilactobacillus salivarius,GCF_009863585.1,ncbi_download,literature_evidenced,development_test,578,1
+LS_FJLHD24M1,Ligilactobacillus salivarius,GCF_009863635.1,ncbi_download,literature_evidenced,train,579,1
+LS_FJLHD25M7,Ligilactobacillus salivarius,GCF_009863605.1,ncbi_download,literature_evidenced,development_test,580,1
+LS_FJLHD2M8,Ligilactobacillus salivarius,GCF_009863555.1,ncbi_download,literature_evidenced,development_test,581,1
+LS_FJLHD4M1,Ligilactobacillus salivarius,GCF_009870355.1,ncbi_download,literature_evidenced,development_test,582,1
+LS_FJLHD7M2,Ligilactobacillus salivarius,GCF_009863495.1,ncbi_download,literature_evidenced,train,583,1
+LS_FJLHD9M1,Ligilactobacillus salivarius,GCF_009863515.1,ncbi_download,literature_evidenced,development_test,584,1
+LS_FNXYC6M7,Ligilactobacillus salivarius,GCF_009863365.1,ncbi_download,literature_evidenced,train,585,1
+LS_FSDLZ17M12,Ligilactobacillus salivarius,GCF_009870285.1,ncbi_download,literature_evidenced,train,586,1
+LS_FXJCJ23M1,Ligilactobacillus salivarius,GCF_009870255.1,ncbi_download,literature_evidenced,train,587,1
+LS_FXJKS17M7,Ligilactobacillus salivarius,GCF_009870225.1,ncbi_download,literature_evidenced,train,588,1
+LS_FXJKS25M8,Ligilactobacillus salivarius,GCF_009866115.1,ncbi_download,literature_evidenced,train,589,1
+LS_FZJTZ10M2,Ligilactobacillus salivarius,GCF_009865995.1,ncbi_download,literature_evidenced,train,590,1
+LS_FZJTZ13M4,Ligilactobacillus salivarius,GCF_009865965.1,ncbi_download,literature_evidenced,development_test,591,0
+LS_FZJTZ1M1,Ligilactobacillus salivarius,GCF_009865905.1,ncbi_download,literature_evidenced,development_test,592,1
+LS_FZJTZ28M4,Ligilactobacillus salivarius,GCF_009869985.1,ncbi_download,literature_evidenced,train,593,1
+LS_FZJTZ64M3,Ligilactobacillus salivarius,GCF_009865895.1,ncbi_download,literature_evidenced,train,594,1
+LS_FZJTZ9M6,Ligilactobacillus salivarius,GCF_009865865.1,ncbi_download,literature_evidenced,train,595,1
+LS_JCM_1046,Ligilactobacillus salivarius,GCF_000758365.1,ncbi_download,literature_evidenced,train,596,1
+LS_JCM_1230,Ligilactobacillus salivarius,GCF_002079405.1,ncbi_download,literature_evidenced,development_test,597,1
+LS_L21,Ligilactobacillus salivarius,GCF_002079435.1,ncbi_download,literature_evidenced,train,598,1
+LS_LMG14476,Ligilactobacillus salivarius,GCF_002079385.1,ncbi_download,literature_evidenced,train,599,1
+LS_NCIMB_702343,Ligilactobacillus salivarius,GCF_002079325.1,ncbi_download,literature_evidenced,development_test,600,1
+LS_NCIMB_8816,Ligilactobacillus salivarius,GCF_002079365.1,ncbi_download,literature_evidenced,train,601,1
+LS_NCIMB_8817,Ligilactobacillus salivarius,GCF_002079925.1,ncbi_download,literature_evidenced,train,602,1
+LS_NCIMB_8818,Ligilactobacillus salivarius,GCF_002079335.1,ncbi_download,literature_evidenced,train,603,1
+LS_P1CEA3,Ligilactobacillus salivarius,GCF_029743055.1,ncbi_download,literature_evidenced,train,604,1
+LS_Ren,Ligilactobacillus salivarius,GCF_001011095.1,ncbi_download,literature_evidenced,train,605,1
+LS_S103,Ligilactobacillus salivarius,GCF_031557155.1,ncbi_download,literature_evidenced,train,606,1
+LS_S32,Ligilactobacillus salivarius,GCF_030062825.1,ncbi_download,literature_evidenced,train,607,1
+LS_S35,Ligilactobacillus salivarius,GCF_030062845.1,ncbi_download,literature_evidenced,train,608,1
+LS_S39,Ligilactobacillus salivarius,GCF_030062875.1,ncbi_download,literature_evidenced,development_test,609,1
+LS_S40,Ligilactobacillus salivarius,GCF_030062895.1,ncbi_download,literature_evidenced,train,610,1
+LS_S91,Ligilactobacillus salivarius,GCF_030062915.1,ncbi_download,literature_evidenced,train,611,1
+LS_S92,Ligilactobacillus salivarius,GCF_030062785.1,ncbi_download,literature_evidenced,development_test,612,1
+LS_S96,Ligilactobacillus salivarius,GCF_030062935.1,ncbi_download,literature_evidenced,train,613,1
+LS_S99,Ligilactobacillus salivarius,GCF_030062805.1,ncbi_download,literature_evidenced,development_test,614,1
+LS_SMXD51,Ligilactobacillus salivarius,GCF_000260335.1,ncbi_download,literature_evidenced,train,615,1
+LS_TUCO-L2,Ligilactobacillus salivarius,GCF_004405135.1,ncbi_download,literature_evidenced,train,616,1
+LS_UBLS-22,Ligilactobacillus salivarius,GCF_015159735.1,ncbi_download,literature_evidenced,train,617,1
+LS_UCC118,Ligilactobacillus salivarius,GCA_000008925.1,local_rar,literature_evidenced,train,618,1
+LS_ZK-88,Ligilactobacillus salivarius,GCF_030518315.1,ncbi_download,literature_evidenced,development_test,619,1
+LS_ATCC_11741,Ligilactobacillus salivarius DSM 20555 =,GCA_000159395.1,local_rar,literature_evidenced,train,620,1
+LF_3872,Limosilactobacillus fermentum,GCA_000466785.3,local_rar,literature_evidenced,development_test,621,1
+LF_ACA-DC_179,Limosilactobacillus fermentum,GCA_019890875.1,local_rar,literature_evidenced,train,622,1
+LF_AGA52,Limosilactobacillus fermentum,GCF_021582915.1,ncbi_download,literature_evidenced,development_test,623,1
+LF_ATCC_14931,Limosilactobacillus fermentum,GCA_000159215.1,local_rar,literature_evidenced,train,624,1
+LF_ATCC_23271,Limosilactobacillus fermentum,GCF_018398375.1,ncbi_download,literature_evidenced,development_test,625,1
+LF_CECT_5716,Limosilactobacillus fermentum,GCA_014488995.1,local_rar,literature_evidenced,train,626,1
+LF_CIRM-BIA2154,Limosilactobacillus fermentum,GCF_025191635.1,ncbi_download,literature_evidenced,train,627,1
+LF_CIRM-BIA2155,Limosilactobacillus fermentum,GCF_025191645.1,ncbi_download,literature_evidenced,train,628,1
+LF_CIRM-BIA2156,Limosilactobacillus fermentum,GCF_025191725.1,ncbi_download,literature_evidenced,train,629,1
+LF_CIRM-BIA697,Limosilactobacillus fermentum,GCF_025191705.1,ncbi_download,literature_evidenced,train,630,1
+LF_CRL1446,Limosilactobacillus fermentum,GCA_002899655.1,local_rar,literature_evidenced,train,631,1
+LF_DM072,Limosilactobacillus fermentum,GCF_024054255.2,ncbi_download,literature_evidenced,development_test,632,1
+LF_DM075,Limosilactobacillus fermentum,GCF_024204625.1,ncbi_download,literature_evidenced,train,633,0
+LF_DSM_20052,Limosilactobacillus fermentum,GCA_013394085.1,local_rar,literature_evidenced,development_test,634,1
+LF_FS-10,Limosilactobacillus fermentum,GCF_029606345.1,ncbi_download,literature_evidenced,train,635,1
+LF_IFO_3956,Limosilactobacillus fermentum,GCA_000010145.1,local_rar,literature_evidenced,train,636,0
+LF_L1,Limosilactobacillus fermentum,GCF_018866265.1,ncbi_download,literature_evidenced,development_test,637,1
+LF_L18,Limosilactobacillus fermentum,GCF_012070625.1,ncbi_download,literature_evidenced,train,638,0
+LF_L930BB,Limosilactobacillus fermentum,GCF_001039735.1,ncbi_download,literature_evidenced,train,639,1
+LF_LMG_6902,Limosilactobacillus fermentum,GCA_029823225.1,local_rar,literature_evidenced,train,640,1
+LF_Lf1,Limosilactobacillus fermentum,GCA_000472265.1,local_rar,literature_evidenced,train,641,1
+LF_LfQi6,Limosilactobacillus fermentum,GCA_000966835.2,local_rar,literature_evidenced,train,642,1
+LF_M4,Limosilactobacillus fermentum,GCA_023612195.1,local_rar,literature_evidenced,development_test,643,1
+LF_MTCC_5898,Limosilactobacillus fermentum,GCA_004208815.1,local_rar,literature_evidenced,train,644,1
+LF_N2,Limosilactobacillus fermentum,GCF_030939605.1,ncbi_download,literature_evidenced,train,645,1
+LF_NA_2-2,Limosilactobacillus fermentum,GCF_030939205.1,ncbi_download,literature_evidenced,train,646,1
+LF_NCDC_400,Limosilactobacillus fermentum,GCA_002798075.1,local_rar,literature_evidenced,train,647,1
+LF_N_4-5,Limosilactobacillus fermentum,GCF_030939615.1,ncbi_download,literature_evidenced,train,648,1
+LF_PCC,Limosilactobacillus fermentum,GCA_024665195.1,local_rar,literature_evidenced,development_test,649,1
+LF_Pom5,Limosilactobacillus fermentum,GCF_030851245.1,ncbi_download,literature_evidenced,train,650,1
+LF_S13,Limosilactobacillus fermentum,GCF_900163595.1,ncbi_download,literature_evidenced,development_test,651,1
+LF_S6,Limosilactobacillus fermentum,GCA_900163585.1,local_rar,literature_evidenced,train,652,1
+LF_SD7,Limosilactobacillus fermentum,GCF_037006085.1,ncbi_download,literature_evidenced,development_test,653,1
+LF_TC_3-11,Limosilactobacillus fermentum,GCF_030939465.1,ncbi_download,literature_evidenced,train,654,1
+LF_UBLF-31,Limosilactobacillus fermentum,GCF_015160755.1,ncbi_download,literature_evidenced,development_test,655,1
+LF_UCO-979C,Limosilactobacillus fermentum,GCA_001297905.1,local_rar,literature_evidenced,development_test,656,1
+LM_F1,Limosilactobacillus mucosae,GCF_028401995.1,ncbi_download,literature_evidenced,development_test,657,1
+LM_F108,Limosilactobacillus mucosae,GCF_028401985.1,ncbi_download,literature_evidenced,train,658,1
+LM_F146,Limosilactobacillus mucosae,GCF_028402065.1,ncbi_download,literature_evidenced,development_test,659,1
+LM_F17,Limosilactobacillus mucosae,GCF_028402165.1,ncbi_download,literature_evidenced,development_test,660,1
+LM_F2,Limosilactobacillus mucosae,GCF_028401865.1,ncbi_download,literature_evidenced,train,661,1
+LM_F20,Limosilactobacillus mucosae,GCF_028401905.1,ncbi_download,literature_evidenced,development_test,662,1
+LM_F4,Limosilactobacillus mucosae,GCF_028402005.1,ncbi_download,literature_evidenced,development_test,663,1
+LM_F45,Limosilactobacillus mucosae,GCF_028401785.1,ncbi_download,literature_evidenced,development_test,664,0
+LM_F7,Limosilactobacillus mucosae,GCF_028402135.1,ncbi_download,literature_evidenced,train,665,1
+LM_F88,Limosilactobacillus mucosae,GCF_028401825.1,ncbi_download,literature_evidenced,train,666,1
+LR_AN417,Limosilactobacillus reuteri,GCA_013348825.1,local_rar,literature_evidenced,train,667,1
+LR_ATCC_PTA_4659,Limosilactobacillus reuteri,GCA_030418275.1,local_rar,literature_evidenced,development_test,668,1
+LR_ATCC_PTA_5289,Limosilactobacillus reuteri,GCA_040962025.1,local_rar,literature_evidenced,train,669,1
+LR_CF48-3A,Limosilactobacillus reuteri,GCF_000159615.1,ncbi_download,literature_evidenced,development_test,670,1
+LR_CRL_1098,Limosilactobacillus reuteri,GCA_001657495.1,local_rar,literature_evidenced,train,671,1
+LR_D4,Limosilactobacillus reuteri,GCF_011009765.1,ncbi_download,literature_evidenced,train,672,1
+LR_DS0384,Limosilactobacillus reuteri,GCF_021398615.1,ncbi_download,literature_evidenced,development_test,673,1
+LR_E,Limosilactobacillus reuteri,GCA_019061135.1,local_rar,literature_evidenced,train,674,1
+LR_EFEL6901,Limosilactobacillus reuteri,GCF_023078415.1,ncbi_download,literature_evidenced,development_test,675,1
+LR_JCM_1081,Limosilactobacillus reuteri,GCA_002112225.1,local_rar,literature_evidenced,train,676,1
+LR_L8,Limosilactobacillus reuteri,GCF_022642805.1,ncbi_download,literature_evidenced,development_test,677,1
+LR_LMG_P-27481,Limosilactobacillus reuteri,GCA_011065435.1,local_rar,literature_evidenced,train,678,1
+LR_LR1,Limosilactobacillus reuteri,GCA_003175125.1,local_rar,literature_evidenced,train,679,1
+LR_LR11,Limosilactobacillus reuteri,GCF_003174995.1,ncbi_download,literature_evidenced,train,680,1
+LR_LR12,Limosilactobacillus reuteri,GCF_003175035.1,ncbi_download,literature_evidenced,train,681,1
+LR_LR19,Limosilactobacillus reuteri,GCF_003175025.1,ncbi_download,literature_evidenced,development_test,682,1
+LR_LR6_2,Limosilactobacillus reuteri,GCA_003175115.1,local_rar,literature_evidenced,development_test,683,1
+LR_LR9,Limosilactobacillus reuteri,GCF_003174865.1,ncbi_download,literature_evidenced,train,684,1
+LR_RC-14,Limosilactobacillus reuteri,GCA_002762415.1,local_rar,literature_evidenced,development_test,685,1
+LR_RGW1,Limosilactobacillus reuteri,GCF_033181025.1,ncbi_download,literature_evidenced,development_test,686,1
+LR_SD2112,Limosilactobacillus reuteri,GCA_000159455.2,local_rar,literature_evidenced,train,687,1
+LR_SR11,Limosilactobacillus reuteri,GCF_020785595.1,ncbi_download,literature_evidenced,train,688,1
+LR_SR14,Limosilactobacillus reuteri,GCF_020785545.1,ncbi_download,literature_evidenced,train,689,1
+LR_UBLRu-87,Limosilactobacillus reuteri,GCF_003719715.1,ncbi_download,literature_evidenced,train,690,1
+LR_ZJ617,Limosilactobacillus reuteri,GCA_047456375.1,local_rar,literature_evidenced,train,691,1
+LR_mm4-1a,Limosilactobacillus reuteri,GCF_000159475.2,ncbi_download,literature_evidenced,train,692,1
+LR_DSM_20016,Limosilactobacillus reuteri subsp. reuteri,GCA_000016825.1,local_rar,literature_evidenced,train,693,1
+LR_JCM_1112,Limosilactobacillus reuteri subsp. reuteri,GCA_000010005.1,local_rar,literature_evidenced,development_test,694,1
+LR_ATCC_53608,Limosilactobacillus reuteri subsp. suis,GCA_000236455.2,local_rar,literature_evidenced,train,695,1
+LV_BC17,Limosilactobacillus vaginalis,GCA_029866865.1,ncbi_download,literature_evidenced,development_test,696,1
+LN_AGA58,Liquorilactobacillus nagelii,GCF_020124705.2,ncbi_download,literature_evidenced,train,697,1
+LC_CECT_5711,Loigolactobacillus coryniformis,GCF_000283115.1,ncbi_download,literature_evidenced,development_test,698,1
+NS_ATCC_29256,Neisseria sicca,GCF_019334765.1,ncbi_download,literature_evidenced,train,699,1
+PP_ATCC_842,Paenibacillus polymyxa,GCF_022811565.1,ncbi_download,literature_evidenced,development_test,700,1
+PA_BF14,Pediococcus acidilactici,GCF_032842625.1,ncbi_download,literature_evidenced,train,701,1
+PA_BF9,Pediococcus acidilactici,GCF_032841555.1,ncbi_download,literature_evidenced,train,702,1
+PA_BYF20,Pediococcus acidilactici,GCF_032841575.1,ncbi_download,literature_evidenced,train,703,1
+PA_BYF26,Pediococcus acidilactici,GCF_032844065.1,ncbi_download,literature_evidenced,train,704,1
+PA_C3,Pediococcus acidilactici,GCF_016890175.1,ncbi_download,literature_evidenced,train,705,1
+PA_C6,Pediococcus acidilactici,GCF_016890125.1,ncbi_download,literature_evidenced,train,706,1
+PA_E24,Pediococcus acidilactici,GCF_011009695.1,ncbi_download,literature_evidenced,train,707,1
+PA_F7,Pediococcus acidilactici,GCF_011009715.1,ncbi_download,literature_evidenced,development_test,708,1
+PA_G11,Pediococcus acidilactici,GCF_016890165.1,ncbi_download,literature_evidenced,train,709,1
+PA_GLP06,Pediococcus acidilactici,GCF_028884855.1,ncbi_download,literature_evidenced,train,710,1
+PA_I32,Pediococcus acidilactici,GCF_011009675.1,ncbi_download,literature_evidenced,development_test,711,1
+PA_IRZ12B,Pediococcus acidilactici,GCF_013375165.1,ncbi_download,literature_evidenced,development_test,712,1
+PA_NCDC_252,Pediococcus acidilactici,GCA_009761085.1,ncbi_download,literature_evidenced,train,713,1
+PA_P1,Pediococcus acidilactici,GCF_022844645.1,ncbi_download,literature_evidenced,train,714,1
+PL_FS10,Pediococcus lolii,GCF_026222635.1,ncbi_download,literature_evidenced,development_test,715,0
+PP_2.6,Pediococcus parvulus,GCF_001640785.1,ncbi_download,literature_evidenced,train,716,1
+PP_ATCC_25745,Pediococcus pentosaceus,GCA_000014505.1,local_rar,literature_evidenced,train,717,1
+PP_B4,Pediococcus pentosaceus,GCF_011009615.1,ncbi_download,literature_evidenced,train,718,1
+PP_Chi8,Pediococcus pentosaceus,GCF_030984705.1,ncbi_download,literature_evidenced,train,719,1
+PP_GBRCKU,Pediococcus pentosaceus,GCF_023369775.1,ncbi_download,literature_evidenced,train,720,1
+PP_I44,Pediococcus pentosaceus,GCF_029070885.1,ncbi_download,literature_evidenced,development_test,721,1
+PP_KABP041,Pediococcus pentosaceus,GCF_024349305.1,ncbi_download,literature_evidenced,train,722,1
+PP_MZF16,Pediococcus pentosaceus,GCF_004353295.1,ncbi_download,literature_evidenced,train,723,1
+PI_DSM_17395,Phaeobacter inhibens,GCA_000154765.2,local_rar,literature_evidenced,train,724,1
+PP_S26,Phaeobacter piscinae,GCF_000826835.2,ncbi_download,literature_evidenced,train,725,1
+PD_YGMCC0564,Phocaeicola dorei,GCF_033099895.1,ncbi_download,literature_evidenced,development_test,726,1
+PM_MV30,Priestia megaterium,GCF_030767185.1,ncbi_download,literature_evidenced,train,727,0
+PF_CIRM-BIA118,Propionibacterium freudenreichii,GCF_900000035.1,ncbi_download,literature_evidenced,train,728,1
+PF_CIRM-BIA121,Propionibacterium freudenreichii,GCF_900000125.1,ncbi_download,literature_evidenced,train,729,1
+PF_CIRM-BIA134,Propionibacterium freudenreichii,GCF_900000085.1,ncbi_download,literature_evidenced,development_test,730,1
+PF_CIRM-BIA1399,Propionibacterium freudenreichii,GCF_025187915.1,ncbi_download,literature_evidenced,train,731,1
+PF_CIRM-BIA141,Propionibacterium freudenreichii,GCF_025188025.1,ncbi_download,literature_evidenced,development_test,732,1
+PF_CIRM-BIA1472,Propionibacterium freudenreichii,GCF_025187805.1,ncbi_download,literature_evidenced,train,733,1
+PF_CIRM-BIA1477,Propionibacterium freudenreichii,GCF_025187725.1,ncbi_download,literature_evidenced,train,734,1
+PF_CIRM-BIA508,Propionibacterium freudenreichii,GCF_001368955.1,ncbi_download,literature_evidenced,train,735,1
+PF_CIRM-BIA512,Propionibacterium freudenreichii,GCF_001368995.1,ncbi_download,literature_evidenced,train,736,1
+PF_CIRM-BIA515,Propionibacterium freudenreichii,GCF_025370995.1,ncbi_download,literature_evidenced,development_test,737,1
+PF_CIRM-BIA527,Propionibacterium freudenreichii,GCF_001368975.1,ncbi_download,literature_evidenced,development_test,738,1
+PF_CIRM-BIA689,Propionibacterium freudenreichii,GCF_025187835.1,ncbi_download,literature_evidenced,train,739,1
+PI_DSM_8251,Propioniferax innocua,GCF_006716235.1,ncbi_download,literature_evidenced,train,740,1
+PA_1,Pseudomonas aeruginosa,GCF_900497025.1,ncbi_download,literature_evidenced,train,741,1
+PA_13,Pseudomonas aeruginosa,GCF_033798385.1,ncbi_download,literature_evidenced,train,742,1
+PA_15,Pseudomonas aeruginosa,GCF_004370015.1,ncbi_download,literature_evidenced,train,743,1
+PA_26,Pseudomonas aeruginosa,GCF_033798125.1,ncbi_download,literature_evidenced,train,744,1
+PA_3,Pseudomonas aeruginosa,GCF_004370205.1,ncbi_download,literature_evidenced,train,745,1
+PA_5,Pseudomonas aeruginosa,GCF_004370145.1,ncbi_download,literature_evidenced,development_test,746,1
+PA_6,Pseudomonas aeruginosa,GCF_033797475.1,ncbi_download,literature_evidenced,train,747,1
+PA_8,Pseudomonas aeruginosa,GCF_004370095.1,ncbi_download,literature_evidenced,train,748,1
+PA_9,Pseudomonas aeruginosa,GCF_030376865.1,ncbi_download,literature_evidenced,train,749,1
+RA_GB24,Roseicella aerolata,GCF_020523605.1,ncbi_download,literature_evidenced,train,750,1
+SH_M1,Schleiferilactobacillus harbinensis,GCF_009217765.1,ncbi_download,literature_evidenced,train,751,1
+SC_ATCC_700160,Shouchella clausii,GCF_034479305.1,ncbi_download,literature_evidenced,train,752,1
+SC_A4,Sporosarcina cascadiensis,GCF_009650995.1,ncbi_download,literature_evidenced,train,753,1
+SO_A15,Sporosarcina obsidiansis,GCF_009651005.1,ncbi_download,literature_evidenced,train,754,1
+SG_FCW1,Staphylococcus gallinarum,GCF_020790155.1,ncbi_download,literature_evidenced,development_test,755,1
+SM_19AS,Streptococcus macedonicus,GCF_002735825.1,ncbi_download,literature_evidenced,development_test,756,1
+SM_211MA,Streptococcus macedonicus,GCF_002735805.1,ncbi_download,literature_evidenced,train,757,1
+SM_27MV,Streptococcus macedonicus,GCF_002735835.1,ncbi_download,literature_evidenced,train,758,1
+SM_33MO,Streptococcus macedonicus,GCF_000710665.1,ncbi_download,literature_evidenced,train,759,1
+SM_ACA-DC_198,Streptococcus macedonicus,GCF_000283635.1,ncbi_download,literature_evidenced,development_test,760,1
+SO_89a,Streptococcus oralis,GCF_001411485.1,ncbi_download,literature_evidenced,development_test,761,1
+SO_CECT_7746,Streptococcus oralis,GCF_000382805.1,ncbi_download,literature_evidenced,train,762,1
+SS_AMBR024,Streptococcus salivarius,GCF_905071825.1,ncbi_download,literature_evidenced,development_test,763,1
+SS_AMBR074,Streptococcus salivarius,GCF_905071895.1,ncbi_download,literature_evidenced,train,764,1
+SS_AMBR075,Streptococcus salivarius,GCF_905071855.1,ncbi_download,literature_evidenced,train,765,1
+SS_AMBR158,Streptococcus salivarius,GCF_905071905.1,ncbi_download,literature_evidenced,train,766,1
+SS_K12,Streptococcus salivarius,GCA_000286295.1,local_rar,literature_evidenced,development_test,767,1
+SS_LAB813,Streptococcus salivarius,GCF_008305695.1,ncbi_download,literature_evidenced,development_test,768,1
+SS_M18,Streptococcus salivarius,GCA_000225385.2,local_rar,literature_evidenced,development_test,769,1
+SS_NU10,Streptococcus salivarius,GCF_000714445.1,ncbi_download,literature_evidenced,train,770,1
+SS_YU10,Streptococcus salivarius,GCF_000714455.1,ncbi_download,literature_evidenced,train,771,1
+SS_D19,Streptococcus shenyangsis,GCF_006385785.1,ncbi_download,literature_evidenced,train,772,1
+ST_1F8CT,Streptococcus thermophilus,GCA_000836595.1,local_rar,literature_evidenced,development_test,773,0
+ST_ATCC_19258,Streptococcus thermophilus,GCA_010120595.1,local_rar,literature_evidenced,development_test,774,1
+ST_B-2,Streptococcus thermophilus,GCF_020829085.1,ncbi_download,literature_evidenced,development_test,775,0
+ST_B_1,Streptococcus thermophilus,GCF_020829125.1,ncbi_download,literature_evidenced,train,776,1
+ST_CIRM-BIA36,Streptococcus thermophilus,GCF_025187275.1,ncbi_download,literature_evidenced,development_test,777,1
+ST_CIRM-BIA_772,Streptococcus thermophilus,GCA_025187145.1,local_rar,literature_evidenced,development_test,778,1
+ST_DSM_20617,Streptococcus thermophilus,GCF_019972875.1,ncbi_download,literature_evidenced,train,779,1
+ST_FUA329,Streptococcus thermophilus,GCF_029983065.1,ncbi_download,literature_evidenced,train,780,1
+ST_IMAU20141,Streptococcus thermophilus,GCF_021297475.1,ncbi_download,literature_evidenced,train,781,0
+ST_KLDS_3.1003,Streptococcus thermophilus,GCA_001705585.1,local_rar,literature_evidenced,development_test,782,1
+ST_M17PTZA496,Streptococcus thermophilus,GCF_000521265.1,ncbi_download,literature_evidenced,train,783,1
+ST_MTH17CL396,Streptococcus thermophilus,GCA_000521325.1,local_rar,literature_evidenced,train,784,1
+ST_ST10,Streptococcus thermophilus,GCA_020404275.1,local_rar,literature_evidenced,train,785,1
+ST_ST109,Streptococcus thermophilus,GCF_003402855.1,ncbi_download,literature_evidenced,train,786,1
+ST_ST3,Streptococcus thermophilus,GCA_002286255.1,local_rar,literature_evidenced,train,787,1
+ST_ST4,Streptococcus thermophilus,GCA_020404265.1,local_rar,literature_evidenced,development_test,788,1
+ST_TH-4,Streptococcus thermophilus,GCA_024665315.1,local_rar,literature_evidenced,train,789,1
+ST_TH1435,Streptococcus thermophilus,GCA_000521285.1,local_rar,literature_evidenced,train,790,1
+ST_TH1436,Streptococcus thermophilus,GCA_000521305.1,local_rar,literature_evidenced,train,791,1
+ST_TH1477,Streptococcus thermophilus,GCA_000572095.1,local_rar,literature_evidenced,train,792,0
+ST_TH982,Streptococcus thermophilus,GCA_000572065.1,local_rar,literature_evidenced,train,793,1
+ST_TH985,Streptococcus thermophilus,GCA_000836675.1,local_rar,literature_evidenced,train,794,1
+ST_st1,Streptococcus thermophilus,GCF_020404305.1,ncbi_download,literature_evidenced,train,795,1
+ST_st2,Streptococcus thermophilus,GCF_002796705.1,ncbi_download,literature_evidenced,train,796,1
+ST_st5,Streptococcus thermophilus,GCF_002796625.1,ncbi_download,literature_evidenced,train,797,1
+ST_st6,Streptococcus thermophilus,GCF_002796655.1,ncbi_download,literature_evidenced,development_test,798,1
+ST_st9,Streptococcus thermophilus,GCF_002796635.1,ncbi_download,literature_evidenced,train,799,1
+WC_A23,Weissella cibaria,GCF_011009635.1,ncbi_download,literature_evidenced,train,800,1
+WC_CMS1,Weissella cibaria,GCF_002243305.1,ncbi_download,literature_evidenced,train,801,1
+WC_CMS2,Weissella cibaria,GCF_001932695.1,ncbi_download,literature_evidenced,train,802,1
+WC_CMS3,Weissella cibaria,GCF_001951095.1,ncbi_download,literature_evidenced,train,803,1
+WC_CMU,Weissella cibaria,GCF_001951075.2,ncbi_download,literature_evidenced,train,804,1
+WC_SP19,Weissella cibaria,GCF_004521955.1,ncbi_download,literature_evidenced,development_test,805,1
+WC_SP7,Weissella cibaria,GCF_004521965.1,ncbi_download,literature_evidenced,train,806,1
+WC_YRK005,Weissella cibaria,GCF_014061105.1,ncbi_download,literature_evidenced,train,807,1
+WC_AB3E41,Weissella confusa,GCF_900166935.1,ncbi_download,literature_evidenced,train,808,1
+WC_AG_2-6,Weissella confusa,GCF_030939515.1,ncbi_download,literature_evidenced,train,809,1
+WC_NN1,Weissella confusa,GCF_030939325.1,ncbi_download,literature_evidenced,train,810,1
+WK_SK,Weissella koreensis,GCF_014672875.1,ncbi_download,literature_evidenced,train,811,1
+WP_A37,Weissella paramesenteroides,GCF_011009625.1,ncbi_download,literature_evidenced,train,812,1
+WP_N43,Weissella paramesenteroides,GCF_011009575.1,ncbi_download,literature_evidenced,train,813,1
+WU_B18NM42,Weissella uvarum,GCF_023657405.1,ncbi_download,literature_evidenced,development_test,814,1
+WV_UCO-SMC3,Weissella viridescens,GCF_003862435.1,ncbi_download,literature_evidenced,train,815,1
+XB_DSM_16342,Xenorhabdus budapestensis,GCF_002632465.1,ncbi_download,literature_evidenced,train,816,1
+XI_DSM_16336,Xenorhabdus innexii,GCF_002632485.1,ncbi_download,literature_evidenced,development_test,817,1
+XS_DSM_16338,Xenorhabdus szentirmaii,GCF_002632585.1,ncbi_download,literature_evidenced,development_test,818,1
+BS_168G,Bacillus subtilis subsp. subtilis,GCA_001703495.1,local_rar,presumed_negative_pool,development_test,819,0
+BS_3NA,Bacillus subtilis subsp. subtilis,GCA_000827065.1,local_rar,presumed_negative_pool,development_test,820,0
+BS_6051-HGW,Bacillus subtilis subsp. subtilis,GCA_000344745.1,local_rar,presumed_negative_pool,train,821,0
+BS_BSD-2,Bacillus subtilis subsp. subtilis,GCA_001465815.1,local_rar,presumed_negative_pool,train,822,0
+BS_CU1050,Bacillus subtilis subsp. subtilis,GCA_001541905.1,local_rar,presumed_negative_pool,train,823,0
+BS_KCTC_3135,Bacillus subtilis subsp. subtilis,GCA_001697265.1,local_rar,presumed_negative_pool,train,824,0
+BS_QB5412,Bacillus subtilis subsp. subtilis,GCA_001750745.1,local_rar,presumed_negative_pool,train,825,0
+BS_SRCM100333,Bacillus subtilis subsp. subtilis,GCA_002201995.1,local_rar,presumed_negative_pool,train,826,0
+BS_SRCM100757,Bacillus subtilis subsp. subtilis,GCA_002173715.1,local_rar,presumed_negative_pool,train,827,0
+BS_SRCM100761,Bacillus subtilis subsp. subtilis,GCA_002201955.1,local_rar,presumed_negative_pool,train,828,0
+BS_SRCM101392,Bacillus subtilis subsp. subtilis,GCA_002202035.1,local_rar,presumed_negative_pool,development_test,829,0
+BS_SRCM101444,Bacillus subtilis subsp. subtilis,GCA_002173695.1,local_rar,presumed_negative_pool,development_test,830,0
+BS_delta6,Bacillus subtilis subsp. subtilis,GCA_001660525.1,local_rar,presumed_negative_pool,development_test,831,0
+BS_NCIB_3610,Bacillus subtilis subsp. subtilis NCIB 3610 = ATCC 6051 = DSM 10,GCA_000186085.1,local_rar,presumed_negative_pool,train,832,0
+BS_AG1839,Bacillus subtilis subsp. subtilis str.,GCA_000699525.1,local_rar,presumed_negative_pool,development_test,833,0
+BS_BAB-1,Bacillus subtilis subsp. subtilis str.,GCA_000349795.1,local_rar,presumed_negative_pool,development_test,834,0
+BS_BSP1,Bacillus subtilis subsp. subtilis str.,GCA_000321395.1,local_rar,presumed_negative_pool,development_test,835,0
+BS_JH642,Bacillus subtilis subsp. subtilis str.,GCA_000155355.1,local_rar,presumed_negative_pool,development_test,836,0
+BS_JH642_substr._AG174,Bacillus subtilis subsp. subtilis str.,GCA_000699465.1,local_rar,presumed_negative_pool,development_test,837,0
+BS_RO-NN-1,Bacillus subtilis subsp. subtilis str.,GCA_000227485.1,local_rar,presumed_negative_pool,development_test,838,0
+BS_SMY,Bacillus subtilis subsp. subtilis str.,GCA_000155375.1,local_rar,presumed_negative_pool,train,839,0
+BS_OH131.1,Bacillus subtilis subsp. subtilis str. OH 131.1,GCA_000706705.1,local_rar,presumed_negative_pool,train,840,0
+BF_NCTC_9343,Bacteroides fragilis,GCA_000025985.1,local_rar,presumed_negative_pool,development_test,841,0
+BA_150_Bifidobacterium_adolescentis_strain_150,Bifidobacterium adolescentis,GCA_001010915.1,local_rar,presumed_negative_pool,train,842,0
+BA_22L,Bifidobacterium adolescentis,GCA_000737885.1,local_rar,presumed_negative_pool,development_test,843,0
+BA_4月2日,Bifidobacterium adolescentis,GCA_019972965.1,local_rar,presumed_negative_pool,train,844,0
+BA_AF91-08b2A,Bifidobacterium adolescentis,GCA_027664925.1,local_rar,presumed_negative_pool,train,845,0
+BA_BB23,Bifidobacterium adolescentis,GCA_000817995.1,local_rar,presumed_negative_pool,train,846,0
+BA_DSM_20087,Bifidobacterium adolescentis,GCA_000702865.1,local_rar,presumed_negative_pool,development_test,847,0
+BA_HD17T2H,Bifidobacterium adolescentis,GCA_014524935.1,local_rar,presumed_negative_pool,development_test,848,0
+BA_L2-32,Bifidobacterium adolescentis,GCA_000154085.1,local_rar,presumed_negative_pool,train,849,0
+BA_LMG_10734,Bifidobacterium adolescentis,GCA_002107995.1,local_rar,presumed_negative_pool,train,850,0
+BA_P2P3,Bifidobacterium adolescentis,GCA_003856735.1,local_rar,presumed_negative_pool,train,851,0
+BA_PRL2019,Bifidobacterium adolescentis,GCA_017815835.1,local_rar,presumed_negative_pool,train,852,0
+BA_iVS-1,Bifidobacterium adolescentis,GCA_029855065.1,local_rar,presumed_negative_pool,train,853,0
+BA_01_Genome_sequencing,Bifidobacterium animalis,GCA_004135895.1,local_rar,presumed_negative_pool,train,854,0
+BA_A6,Bifidobacterium animalis,GCA_000817045.1,local_rar,presumed_negative_pool,train,855,0
+BA_B01,Bifidobacterium animalis,GCA_036227545.1,local_rar,presumed_negative_pool,train,856,0
+BA_BL3,Bifidobacterium animalis,GCA_002220485.1,local_rar,presumed_negative_pool,train,857,0
+BA_CHK146-540,Bifidobacterium animalis,GCA_020741545.1,local_rar,presumed_negative_pool,train,858,0
+BA_RH,Bifidobacterium animalis,GCA_000695895.1,local_rar,presumed_negative_pool,train,859,0
+BA_AD011,Bifidobacterium animalis subsp. lactis,GCA_000021425.1,local_rar,presumed_negative_pool,train,860,0
+BA_ATCC_27674,Bifidobacterium animalis subsp. lactis,GCA_001263985.1,local_rar,presumed_negative_pool,development_test,861,0
+BA_BB-69,Bifidobacterium animalis subsp. lactis,Bifidobacterium_animalis_subsp._lactis__BB-69,local_rar,presumed_negative_pool,train,862,0
+BA_BL-G101,Bifidobacterium animalis subsp. lactis,GCA_017963615.1,local_rar,presumed_negative_pool,train,863,0
+BA_BS_01,Bifidobacterium animalis subsp. lactis,GCA_018408975.1,local_rar,presumed_negative_pool,train,864,0
+BA_BS_05,Bifidobacterium animalis subsp. lactis,GCA_018408985.1,local_rar,presumed_negative_pool,train,865,0
+BA_Bbm-19,Bifidobacterium animalis subsp. lactis,Bifidobacterium_animalis_subsp._lactis__Bbm-19,local_rar,presumed_negative_pool,train,866,0
+BA_Bl12,Bifidobacterium animalis subsp. lactis,GCA_000414215.2,local_rar,presumed_negative_pool,development_test,867,0
+BA_CECT_8145,Bifidobacterium animalis subsp. lactis,GCF_054604265.1,local_rar,presumed_negative_pool,train,868,0
+BA_CECT_8145_2,Bifidobacterium animalis subsp. lactis,GCA_000612705.1,local_rar,presumed_negative_pool,development_test,869,0
+BA_CNCM_I-2494,Bifidobacterium animalis subsp. lactis,GCA_000220885.1,local_rar,presumed_negative_pool,train,870,0
+BA_MB_2409,Bifidobacterium animalis subsp. lactis,GCA_018409015.1,local_rar,presumed_negative_pool,train,871,0
+BA_ProSci-246,Bifidobacterium animalis subsp. lactis,Bifidobacterium_animalis_subsp._lactis_ProSci-246,local_rar,presumed_negative_pool,train,872,0
+BA_UBBLa_70,Bifidobacterium animalis subsp. lactis,GCA_003970855.1,local_rar,presumed_negative_pool,train,873,0
+BA_V9,Bifidobacterium animalis subsp. lactis,GCA_000092765.1,local_rar,presumed_negative_pool,train,874,0
+BA_KLDS_2.0603,Bifidobacterium animalis subsp. lactis KLDS2.0603,GCA_000816205.1,local_rar,presumed_negative_pool,train,875,0
+BA_PRL2011,Bifidobacterium asteroides,GCA_000304215.1,local_rar,presumed_negative_pool,train,876,0
+BB_85B,Bifidobacterium bifidum,GCA_001020355.1,local_rar,presumed_negative_pool,train,877,0
+BB_BB11,Bifidobacterium bifidum,GCA_033959405.1,local_rar,presumed_negative_pool,train,878,0
+BB_BF3,Bifidobacterium bifidum,GCA_001281345.1,local_rar,presumed_negative_pool,train,879,0
+BB_CNCM_I-4319,Bifidobacterium bifidum,GCA_017894325.1,local_rar,presumed_negative_pool,development_test,880,0
+BB_ICIS-202,Bifidobacterium bifidum,GCA_004799295.1,local_rar,presumed_negative_pool,train,881,0
+BB_JCM_1254,Bifidobacterium bifidum,GCF_055386965.1,local_rar,presumed_negative_pool,train,882,0
+BB_NCIMB_41171,Bifidobacterium bifidum,GCA_000155395.1,local_rar,presumed_negative_pool,train,883,0
+BB_PRI_1,Bifidobacterium bifidum,GCA_002845845.1,local_rar,presumed_negative_pool,train,884,0
+BB_PRL2010,Bifidobacterium bifidum,GCA_000165905.1,local_rar,presumed_negative_pool,train,885,0
+BB_TMC_3115,Bifidobacterium bifidum,GCA_003573895.1,local_rar,presumed_negative_pool,train,886,0
+BB_VA07-1AN,Bifidobacterium bifidum,GCA_011029205.1,local_rar,presumed_negative_pool,development_test,887,0
+BB_JCM_7004,Bifidobacterium bifidum LMG 13195,GCA_003573955.1,local_rar,presumed_negative_pool,train,888,0
+BB_2L,Bifidobacterium breve,GCA_000568895.1,local_rar,presumed_negative_pool,development_test,889,0
+BB_BB02,Bifidobacterium breve,GCA_002914865.1,local_rar,presumed_negative_pool,train,890,0
+BB_BIF195,Bifidobacterium breve,GCA_024665435.1,local_rar,presumed_negative_pool,train,891,0
+BB_BR3,Bifidobacterium breve,GCA_001281425.1,local_rar,presumed_negative_pool,train,892,0
+BB_BS2-PB3,Bifidobacterium breve,GCA_033567675.1,local_rar,presumed_negative_pool,train,893,0
+BB_BX-18,Bifidobacterium breve,Bifidobacterium_breve_BX-18,local_rar,presumed_negative_pool,train,894,0
+BB_Bif11,Bifidobacterium breve,GCA_030414125.1,local_rar,presumed_negative_pool,train,895,0
+BB_CECT7263,Bifidobacterium breve,GCA_002027265.1,local_rar,presumed_negative_pool,train,896,0
+BB_DPC_6330,Bifidobacterium breve,GCA_000226175.2,local_rar,presumed_negative_pool,train,897,0
+BB_DSM_32583,Bifidobacterium breve,GCA_030441965.1,local_rar,presumed_negative_pool,development_test,898,0
+BB_FJSWX38M7,Bifidobacterium breve,GCA_033487235.1,local_rar,presumed_negative_pool,train,899,0
+BB_IDCC4401,Bifidobacterium breve,GCA_009429085.1,local_rar,presumed_negative_pool,train,900,0
+BB_INIA_P734,Bifidobacterium breve,GCA_901980275.1,local_rar,presumed_negative_pool,train,901,0
+BB_JCM_7017,Bifidobacterium breve,GCA_000568975.1,local_rar,presumed_negative_pool,train,902,0
+BB_JKL2022,Bifidobacterium breve,GCA_047301025.1,local_rar,presumed_negative_pool,development_test,903,0
+BB_NCFB_2258,Bifidobacterium breve,GCA_000569035.1,local_rar,presumed_negative_pool,development_test,904,0
+BB_NRBB57,Bifidobacterium breve,GCA_002838345.1,local_rar,presumed_negative_pool,development_test,905,0
+BB_PRL2020,Bifidobacterium breve,GCA_016648955.1,local_rar,presumed_negative_pool,train,906,0
+BB_UBBR-01,Bifidobacterium breve,GCA_004802595.1,local_rar,presumed_negative_pool,development_test,907,0
+BC_JCM_1194,Bifidobacterium catenulatum DSM 16992 = JCM 1194 = LMG 11043,GCA_001025195.1,local_rar,presumed_negative_pool,train,908,0
+BD_ATCC_27679,Bifidobacterium dentium,GCA_000146775.1,local_rar,presumed_negative_pool,development_test,909,0
+BD_Bd1,Bifidobacterium dentium,GCA_000024445.1,local_rar,presumed_negative_pool,train,910,0
+BD_N8,Bifidobacterium dentium,GCA_017743195.1,local_rar,presumed_negative_pool,train,911,0
+BD_JCM_1195,Bifidobacterium dentium JCM 1195 = DSM 20436,GCA_001042595.1,local_rar,presumed_negative_pool,train,912,0
+BI_B8762,Bifidobacterium infantis,Bifidobacterium_infantis_B8762,local_rar,presumed_negative_pool,development_test,913,0
+BL_1,Bifidobacterium longum,GCA_900519135.1,local_rar,presumed_negative_pool,train,914,0
+BL_105-A,Bifidobacterium longum,GCA_000829295.1,local_rar,presumed_negative_pool,train,915,0
+BL_APC1472,Bifidobacterium longum,GCA_002833115.1,local_rar,presumed_negative_pool,train,916,0
+BL_CECT_7347,Bifidobacterium longum,GCF_054189165.1,local_rar,presumed_negative_pool,development_test,917,0
+BL_DD98,Bifidobacterium longum,GCF_054901215.1,local_rar,presumed_negative_pool,train,918,0
+BL_LC67,Bifidobacterium longum,GCA_014334375.1,local_rar,presumed_negative_pool,train,919,0
+BL_LTBL16,Bifidobacterium longum,GCA_009728915.1,local_rar,presumed_negative_pool,development_test,920,0
+BL_Map_122_014,Bifidobacterium longum,GCA_022738455.1,local_rar,presumed_negative_pool,train,921,0
+BL_157F,Bifidobacterium longum subsp. infantis,GCA_000196575.1,local_rar,presumed_negative_pool,train,922,0
+BL_B.longum_ssp_infantis_6,Bifidobacterium longum subsp. infantis,GCA_902167885.1,local_rar,presumed_negative_pool,train,923,0
+BL_BB-02_2,Bifidobacterium longum subsp. infantis,GCA_024665655.1,local_rar,presumed_negative_pool,train,924,0
+BL_BI-G201,Bifidobacterium longum subsp. infantis,GCA_013204895.1,local_rar,presumed_negative_pool,train,925,0
+BL_BIB1401242951,Bifidobacterium longum subsp. infantis,GCA_000825105.1,local_rar,presumed_negative_pool,train,926,0
+BL_BIB1401272845a,Bifidobacterium longum subsp. infantis,GCA_000825125.1,local_rar,presumed_negative_pool,train,927,0
+BL_BIB1401272845b,Bifidobacterium longum subsp. infantis,GCA_000825145.1,local_rar,presumed_negative_pool,development_test,928,0
+BL_BIC1401212621a,Bifidobacterium longum subsp. infantis,GCA_000825065.1,local_rar,presumed_negative_pool,train,929,0
+BL_BIC1401212621b,Bifidobacterium longum subsp. infantis,GCA_000825085.1,local_rar,presumed_negative_pool,train,930,0
+BL_BINF,Bifidobacterium longum subsp. infantis,GCA_018140675.1,local_rar,presumed_negative_pool,development_test,931,0
+BL_BIO5478,Bifidobacterium longum subsp. infantis,GCA_008868445.1,local_rar,presumed_negative_pool,train,932,0
+BL_BT1,Bifidobacterium longum subsp. infantis,GCA_001281305.1,local_rar,presumed_negative_pool,train,933,0
+BL_Bi-26,Bifidobacterium longum subsp. infantis,GCA_004919065.2,local_rar,presumed_negative_pool,development_test,934,0
+BL_EK3,Bifidobacterium longum subsp. infantis,GCA_000730125.1,local_rar,presumed_negative_pool,train,935,0
+BL_IM217,Bifidobacterium longum subsp. infantis,GCA_925297865.1,local_rar,presumed_negative_pool,train,936,0
+BL_JCM_7007,Bifidobacterium longum subsp. infantis,GCA_019660445.1,local_rar,presumed_negative_pool,development_test,937,0
+BL_NLS,Bifidobacterium longum subsp. infantis,GCA_023208135.1,local_rar,presumed_negative_pool,development_test,938,0
+BL_PI_002,Bifidobacterium longum subsp. infantis,GCA_023205835.1,local_rar,presumed_negative_pool,development_test,939,0
+BL_PI_003,Bifidobacterium longum subsp. infantis,GCA_023205815.1,local_rar,presumed_negative_pool,train,940,0
+BL_PI_004,Bifidobacterium longum subsp. infantis,GCA_023205795.1,local_rar,presumed_negative_pool,train,941,0
+BL_PI_005,Bifidobacterium longum subsp. infantis,GCA_023208115.1,local_rar,presumed_negative_pool,train,942,0
+BL_PI_006,Bifidobacterium longum subsp. infantis,GCA_023208155.1,local_rar,presumed_negative_pool,train,943,0
+BL_PI_007,Bifidobacterium longum subsp. infantis,GCA_023208095.1,local_rar,presumed_negative_pool,train,944,0
+BL_PI_008,Bifidobacterium longum subsp. infantis,GCA_023208075.1,local_rar,presumed_negative_pool,train,945,0
+BL_PI_009,Bifidobacterium longum subsp. infantis,GCA_023208055.1,local_rar,presumed_negative_pool,development_test,946,0
+BL_PI_010,Bifidobacterium longum subsp. infantis,GCA_023208035.1,local_rar,presumed_negative_pool,train,947,0
+BL_UBBI-01,Bifidobacterium longum subsp. infantis,GCA_004803425.1,local_rar,presumed_negative_pool,development_test,948,0
+BL_JCM_1222,Bifidobacterium longum subsp. infantis ATCC 15697 = JCM 1222 = DSM 20088,GCA_000269965.1,local_rar,presumed_negative_pool,train,949,0
+BL_7,Bifidobacterium longum subsp. longum,GCA_001447975.1,local_rar,presumed_negative_pool,development_test,950,0
+BL_9,Bifidobacterium longum subsp. longum,GCA_001447955.1,local_rar,presumed_negative_pool,development_test,951,0
+BL_AH1206,Bifidobacterium longum subsp. longum,GCA_001725985.1,local_rar,presumed_negative_pool,development_test,952,0
+BL_ATCC_55813,Bifidobacterium longum subsp. longum,GCA_000003135.1,local_rar,presumed_negative_pool,train,953,0
+BL_B3,Bifidobacterium longum subsp. longum,GCA_022643845.1,local_rar,presumed_negative_pool,train,954,0
+BL_BB-46,Bifidobacterium longum subsp. longum,GCA_021184065.1,local_rar,presumed_negative_pool,train,955,0
+BL_BB536,Bifidobacterium longum subsp. longum,GCF_055383495.1,local_rar,presumed_negative_pool,train,956,0
+BL_BBMN68,Bifidobacterium longum subsp. longum,GCA_000166315.1,local_rar,presumed_negative_pool,development_test,957,0
+BL_BCBL-583,Bifidobacterium longum subsp. longum,GCA_020008065.1,local_rar,presumed_negative_pool,development_test,958,0
+BL_BL_03,Bifidobacterium longum subsp. longum,GCA_018409185.1,local_rar,presumed_negative_pool,train,959,0
+BL_BORI,Bifidobacterium longum subsp. longum,GCA_003342655.1,local_rar,presumed_negative_pool,train,960,0
+BL_CCUG30698,Bifidobacterium longum subsp. longum,GCA_001446275.1,local_rar,presumed_negative_pool,development_test,961,0
+BL_CECT7894,Bifidobacterium longum subsp. longum,GCA_016634435.1,local_rar,presumed_negative_pool,development_test,962,0
+BL_CECT_7347_2,Bifidobacterium longum subsp. longum,GCA_001050555.1,local_rar,presumed_negative_pool,train,963,0
+BL_D2957,Bifidobacterium longum subsp. longum,GCA_000478525.1,local_rar,presumed_negative_pool,development_test,964,0
+BL_DLBL_07,Bifidobacterium longum subsp. longum,GCA_018409165.1,local_rar,presumed_negative_pool,train,965,0
+BL_DLBL_09,Bifidobacterium longum subsp. longum,GCA_018408965.1,local_rar,presumed_negative_pool,development_test,966,0
+BL_DS15_3,Bifidobacterium longum subsp. longum,GCA_003094855.1,local_rar,presumed_negative_pool,train,967,0
+BL_DS18_3,Bifidobacterium longum subsp. longum,GCA_003094935.1,local_rar,presumed_negative_pool,train,968,0
+BL_DS1_3,Bifidobacterium longum subsp. longum,GCA_003094955.1,local_rar,presumed_negative_pool,train,969,0
+BL_DS32_3,Bifidobacterium longum subsp. longum,GCA_003094995.1,local_rar,presumed_negative_pool,train,970,0
+BL_DS7_3,Bifidobacterium longum subsp. longum,GCA_003094975.1,local_rar,presumed_negative_pool,train,971,0
+BL_DS9_3,Bifidobacterium longum subsp. longum,GCA_003094635.1,local_rar,presumed_negative_pool,development_test,972,0
+BL_F8,Bifidobacterium longum subsp. longum,GCA_000210755.1,local_rar,presumed_negative_pool,train,973,0
+BL_IM810,Bifidobacterium longum subsp. longum,GCA_925297675.1,local_rar,presumed_negative_pool,train,974,0
+BL_JDM301,Bifidobacterium longum subsp. longum,GCA_000092325.1,local_rar,presumed_negative_pool,development_test,975,0
+BL_KACC_91563,Bifidobacterium longum subsp. longum,GCA_000219455.1,local_rar,presumed_negative_pool,train,976,0
+BL_VHProbi_Y08,Bifidobacterium longum subsp. longum,GCA_021228035.1,local_rar,presumed_negative_pool,train,977,0
+BP_Bi-OTA128,Bifidobacterium pseudocatenulatum,GCA_029541965.1,local_rar,presumed_negative_pool,train,978,0
+BP_Bif4,Bifidobacterium pseudocatenulatum,GCA_011008535.1,local_rar,presumed_negative_pool,development_test,979,0
+BP_CECT_7765,Bifidobacterium pseudocatenulatum,GCA_000940535.1,local_rar,presumed_negative_pool,development_test,980,0
+BP_IPLA36007,Bifidobacterium pseudocatenulatum,GCA_000708005.1,local_rar,presumed_negative_pool,train,981,0
+BP_MM0196,Bifidobacterium pseudocatenulatum,GCA_041357755.1,local_rar,presumed_negative_pool,development_test,982,0
+BP_DSM_20438,Bifidobacterium pseudocatenulatum DSM 20438 = JCM 1200 = LMG 10505,GCA_000771445.1,local_rar,presumed_negative_pool,train,983,0
+BP_NjM1,Bifidobacterium pseudolongum,GCA_024138855.1,local_rar,presumed_negative_pool,train,984,0
+BP_PV8-2,Bifidobacterium pseudolongum,GCA_000800475.2,local_rar,presumed_negative_pool,train,985,0
+BT_CCRC,Bifidobacterium thermophilum,GCF_050565525.1,local_rar,presumed_negative_pool,train,986,0
+BT_JCM_1207,Bifidobacterium thermophilum,GCA_000741495.1,local_rar,presumed_negative_pool,train,987,0
+CB_TOA,Clostridium butyricum,GCA_001646605.1,local_rar,presumed_negative_pool,train,988,0
+HC_HM-08,Heyndrickxia coagulans,GCA_000876545.1,local_rar,presumed_negative_pool,development_test,989,0
+HC_IDCC1201,Heyndrickxia coagulans,GCA_004114715.1,local_rar,presumed_negative_pool,train,990,0
+HC_LBSC_DSM_17654,Heyndrickxia coagulans,GCA_002786555.1,local_rar,presumed_negative_pool,train,991,0
+HC_R11,Heyndrickxia coagulans,GCA_002946455.1,local_rar,presumed_negative_pool,train,992,0
+HC_S-lac,Heyndrickxia coagulans,GCA_001039495.1,local_rar,presumed_negative_pool,train,993,0
+HC_ATCC_7050,Heyndrickxia coagulans DSM 1 =,GCA_000832905.1,local_rar,presumed_negative_pool,development_test,994,0
+LC_12A,Lacticaseibacillus casei,GCA_000309565.2,local_rar,presumed_negative_pool,development_test,995,0
+LC_174,Lacticaseibacillus casei,GCA_000736295.3,local_rar,presumed_negative_pool,train,997,0
+LC_816,Lacticaseibacillus casei,GCA_000736295.2,local_rar,presumed_negative_pool,train,997,0
+LC_A2-362,Lacticaseibacillus casei,GCA_000510825.1,local_rar,presumed_negative_pool,train,998,0
+LC_ATA-LTC-Lz160700,Lacticaseibacillus casei,GCA_037996585.1,local_rar,presumed_negative_pool,train,999,0
+LC_ATA-LTC_Lc200700,Lacticaseibacillus casei,GCA_040822565.1,local_rar,presumed_negative_pool,train,1000,0
+LC_B900021,Lacticaseibacillus casei,GCA_001940585.1,local_rar,presumed_negative_pool,train,1001,0
+LC_DS13_13,Lacticaseibacillus casei,GCA_003052855.1,local_rar,presumed_negative_pool,train,1002,0
+LC_GCRL_163,Lacticaseibacillus casei,GCA_002091995.1,local_rar,presumed_negative_pool,train,1003,0
+LC_HUL_12,Lacticaseibacillus casei,GCA_017573685.1,local_rar,presumed_negative_pool,train,1004,0
+LC_HUL_5,Lacticaseibacillus casei,GCA_017498335.1,local_rar,presumed_negative_pool,development_test,1005,0
+LC_LC5,Lacticaseibacillus casei,GCA_002192215.1,local_rar,presumed_negative_pool,train,1006,0
+LC_LMG_24099,Lacticaseibacillus casei,GCA_032466055.1,local_rar,presumed_negative_pool,train,1007,0
+LC_N87,Lacticaseibacillus casei,GCA_001013375.1,local_rar,presumed_negative_pool,train,1008,0
+LC_NBRC_101979,Lacticaseibacillus casei,GCA_007989685.1,local_rar,presumed_negative_pool,train,1009,0
+LC_THT_030401,Lacticaseibacillus casei,GCA_039654845.1,local_rar,presumed_negative_pool,train,1010,0
+LC_Z11,Lacticaseibacillus casei,GCA_001885295.1,local_rar,presumed_negative_pool,train,1011,0
+LP_B13,Lacticaseibacillus paracasei,GCA_039612675.1,local_rar,presumed_negative_pool,train,1012,0
+LP_CIRM-BIA_662,Lacticaseibacillus paracasei,GCA_025190745.1,local_rar,presumed_negative_pool,train,1013,0
+LP_DTA93,Lacticaseibacillus paracasei,GCA_008369945.1,local_rar,presumed_negative_pool,development_test,1014,0
+LP_DUP_13076,Lacticaseibacillus paracasei,GCA_002849575.1,local_rar,presumed_negative_pool,development_test,1015,0
+LP_FAM18149,Lacticaseibacillus paracasei,GCA_002442835.1,local_rar,presumed_negative_pool,train,1016,0
+LP_GM-080,Lacticaseibacillus paracasei,GCA_030061895.1,local_rar,presumed_negative_pool,train,1017,0
+LP_IIA,Lacticaseibacillus paracasei,GCA_002079285.1,local_rar,presumed_negative_pool,train,1018,0
+LP_LcA,Lacticaseibacillus paracasei,GCA_000400585.1,local_rar,presumed_negative_pool,train,1019,0
+LP_Lpc_yogurt_B6,Lacticaseibacillus paracasei,GCA_026967245.1,local_rar,presumed_negative_pool,train,1020,0
+LP_PC-01,Lacticaseibacillus paracasei,Lacticaseibacillus_paracasei_PC-01,local_rar,presumed_negative_pool,train,1021,0
+LP_TD_062,Lacticaseibacillus paracasei,GCA_009834405.1,local_rar,presumed_negative_pool,train,1022,0
+LP_TK1501,Lacticaseibacillus paracasei,GCA_002257625.1,local_rar,presumed_negative_pool,train,1023,0
+LP_W56,Lacticaseibacillus paracasei,GCA_000318035.1,local_rar,presumed_negative_pool,development_test,1024,0
+LP_Zhang,Lacticaseibacillus paracasei,GCA_000019245.3,local_rar,presumed_negative_pool,train,1025,0
+LP_1,Lacticaseibacillus paracasei subsp. paracasei,GCA_024665815.1,local_rar,presumed_negative_pool,train,1026,0
+LP_IBB3423,Lacticaseibacillus paracasei subsp. paracasei,GCA_009739485.1,local_rar,presumed_negative_pool,train,1027,0
+LP_JCM_8130,Lacticaseibacillus paracasei subsp. paracasei,GCA_000829035.1,local_rar,presumed_negative_pool,train,1028,0
+LP_K114,Lacticaseibacillus paracasei subsp. paracasei,GCA_015714835.1,local_rar,presumed_negative_pool,development_test,1029,0
+LP_NBRC_15889,Lacticaseibacillus paracasei subsp. paracasei,GCA_007989125.1,local_rar,presumed_negative_pool,development_test,1030,0
+LP_NTU_101_2,Lacticaseibacillus paracasei subsp. paracasei,GCA_002901165.3,local_rar,presumed_negative_pool,train,1031,0
+LP_TISTR_2593,Lacticaseibacillus paracasei subsp. paracasei,GCA_038419715.1,local_rar,presumed_negative_pool,train,1032,0
+LP_TMW_1.1434,Lacticaseibacillus paracasei subsp. paracasei,GCA_002813615.1,local_rar,presumed_negative_pool,train,1033,0
+LP_DSM_20258,Lacticaseibacillus paracasei subsp. tolerans,GCA_001436485.1,local_rar,presumed_negative_pool,train,1034,0
+LP_FX-6,Lacticaseibacillus paracasei subsp. tolerans,GCA_025946725.1,local_rar,presumed_negative_pool,train,1035,0
+LP_NBRC_15906,Lacticaseibacillus paracasei subsp. tolerans,GCA_007989185.1,local_rar,presumed_negative_pool,train,1036,0
+LR_1.032,Lacticaseibacillus rhamnosus,GCA_006151905.1,local_rar,presumed_negative_pool,train,1037,0
+LR_1001270st1_A4_2201SCRN_220225,Lacticaseibacillus rhamnosus,GCA_040924945.1,local_rar,presumed_negative_pool,train,1038,0
+LR_AMBV-0825,Lacticaseibacillus rhamnosus,GCA_978042475.1,local_rar,presumed_negative_pool,development_test,1039,0
+LR_AMC0721,Lacticaseibacillus rhamnosus,GCA_013425735.1,local_rar,presumed_negative_pool,train,1040,0
+LR_AMC143,Lacticaseibacillus rhamnosus,GCA_001982425.1,local_rar,presumed_negative_pool,development_test,1041,0
+LR_ASCC_3029,Lacticaseibacillus rhamnosus,GCA_001831235.1,local_rar,presumed_negative_pool,train,1042,0
+LR_B1,Lacticaseibacillus rhamnosus,GCA_002406705.1,local_rar,presumed_negative_pool,development_test,1043,0
+LR_CASL,Lacticaseibacillus rhamnosus,GCA_000226235.1,local_rar,presumed_negative_pool,train,1044,0
+LR_CIRM-BIA_2133,Lacticaseibacillus rhamnosus,GCA_025189525.1,local_rar,presumed_negative_pool,train,1045,0
+LR_DS18_11,Lacticaseibacillus rhamnosus,GCA_003052925.1,local_rar,presumed_negative_pool,train,1046,0
+LR_DSM_14870,Lacticaseibacillus rhamnosus,GCA_002287945.1,local_rar,presumed_negative_pool,train,1047,0
+LR_GG,Lacticaseibacillus rhamnosus,GCA_028475085.1,local_rar,presumed_negative_pool,train,1048,0
+LR_HA-R7970-28,Lacticaseibacillus rhamnosus,GCA_030339395.1,local_rar,presumed_negative_pool,train,1049,0
+LR_LR231,Lacticaseibacillus rhamnosus,GCA_000508405.1,local_rar,presumed_negative_pool,train,1050,0
+LR_Lr053,Lacticaseibacillus rhamnosus,GCA_001044085.1,local_rar,presumed_negative_pool,train,1051,0
+LR_P118,Lacticaseibacillus rhamnosus,GCA_023913535.1,local_rar,presumed_negative_pool,train,1052,0
+LR_SCT-10-10-60,Lacticaseibacillus rhamnosus,GCA_002960215.1,local_rar,presumed_negative_pool,development_test,1053,0
+LR_TOM.283,Lacticaseibacillus rhamnosus,GCA_030361185.1,local_rar,presumed_negative_pool,development_test,1054,0
+LR_UMB1351,Lacticaseibacillus rhamnosus,GCA_030224725.1,local_rar,presumed_negative_pool,train,1055,0
+LR_hsryfm_1301,Lacticaseibacillus rhamnosus,GCA_008727835.1,local_rar,presumed_negative_pool,development_test,1056,0
+LR_NBRC_3425,Lacticaseibacillus rhamnosus DSM 20021 = JCM 1136 =,GCA_007990855.1,local_rar,presumed_negative_pool,train,1057,0
+LR_JCM_1136,Lacticaseibacillus rhamnosus DSM 20021 = JCM 1136 = NBRC 3425,GCA_000615245.1,local_rar,presumed_negative_pool,train,1058,0
+LR_extra-SRR8581397.1_1677803355,Lacticaseibacillus rhamnosus DSM 20021 = JCM 1136 = NBRC 3425,GCA_949493175.1,local_rar,presumed_negative_pool,development_test,1059,0
+LR_ATCC_53103,Lacticaseibacillus rhamnosus GG,GCA_000011045.1,local_rar,presumed_negative_pool,train,1060,0
+LR_GG_ATCC_53103_2,Lacticaseibacillus rhamnosus GG,GCA_000026505.1,local_rar,presumed_negative_pool,train,1061,0
+LP_13A,Lactiplantibacillus plantarum,GCA_019390095.1,local_rar,presumed_negative_pool,development_test,1062,0
+LP_201_Genome_sequencing_and_assembly,Lactiplantibacillus plantarum,GCA_003347455.1,local_rar,presumed_negative_pool,train,1063,0
+LP_595,Lactiplantibacillus plantarum,GCA_000466905.1,local_rar,presumed_negative_pool,train,1064,0
+LP_7月24日,Lactiplantibacillus plantarum,GCA_028656165.1,local_rar,presumed_negative_pool,train,1065,0
+LP_90-TC-4,Lactiplantibacillus plantarum,GCA_050896535.2,local_rar,presumed_negative_pool,train,1066,0
+LP_90sk,Lactiplantibacillus plantarum,GCA_000830535.1,local_rar,presumed_negative_pool,train,1067,0
+LP_99_S6,Lactiplantibacillus plantarum,GCA_030457435.1,local_rar,presumed_negative_pool,train,1068,0
+LP_A3-1,Lactiplantibacillus plantarum,GCA_004301305.1,local_rar,presumed_negative_pool,development_test,1069,0
+LP_A6,Lactiplantibacillus plantarum,GCA_002249825.1,local_rar,presumed_negative_pool,train,1070,0
+LP_BS25,Lactiplantibacillus plantarum,GCA_031032805.1,local_rar,presumed_negative_pool,train,1071,0
+LP_C29,Lactiplantibacillus plantarum,GCA_003577505.1,local_rar,presumed_negative_pool,train,1072,0
+LP_CIRM-BIA_855,Lactiplantibacillus plantarum,GCA_025190015.1,local_rar,presumed_negative_pool,train,1073,0
+LP_CMPG5300,Lactiplantibacillus plantarum,GCA_000762955.1,local_rar,presumed_negative_pool,development_test,1074,0
+LP_D27,Lactiplantibacillus plantarum,GCA_034321885.1,local_rar,presumed_negative_pool,development_test,1075,0
+LP_DMDL_9010,Lactiplantibacillus plantarum,GCA_039725565.1,local_rar,presumed_negative_pool,train,1076,0
+LP_DR7,Lactiplantibacillus plantarum,GCA_003586485.1,local_rar,presumed_negative_pool,train,1077,0
+LP_FBL-3a,Lactiplantibacillus plantarum,GCA_003999275.1,local_rar,presumed_negative_pool,train,1078,0
+LP_FBR5,Lactiplantibacillus plantarum,GCA_001619265.1,local_rar,presumed_negative_pool,train,1079,0
+LP_FF5-E-CBA-01,Lactiplantibacillus plantarum,GCA_980648745.1,local_rar,presumed_negative_pool,train,1080,0
+LP_FI11576,Lactiplantibacillus plantarum,GCA_036430845.1,local_rar,presumed_negative_pool,development_test,1081,0
+LP_FLPL05,Lactiplantibacillus plantarum,GCA_027557615.1,local_rar,presumed_negative_pool,development_test,1082,0
+LP_FUA3590,Lactiplantibacillus plantarum,GCA_004683785.1,local_rar,presumed_negative_pool,train,1083,0
+LP_GB-LP1,Lactiplantibacillus plantarum,GCA_002220815.1,local_rar,presumed_negative_pool,train,1084,0
+LP_GMNL-661,Lactiplantibacillus plantarum,GCA_040719475.1,local_rar,presumed_negative_pool,train,1085,0
+LP_GUANKE,Lactiplantibacillus plantarum,GCA_021199095.1,local_rar,presumed_negative_pool,development_test,1086,0
+LP_GX17,Lactiplantibacillus plantarum,GCA_040435965.1,local_rar,presumed_negative_pool,development_test,1087,0
+LP_HH-LP56,Lactiplantibacillus plantarum,GCA_027854125.1,local_rar,presumed_negative_pool,train,1088,0
+LP_HK_11-4_1,Lactiplantibacillus plantarum,GCA_982235515.1,local_rar,presumed_negative_pool,train,1089,0
+LP_Heal19,Lactiplantibacillus plantarum,GCA_013367715.1,local_rar,presumed_negative_pool,train,1090,0
+LP_IMAU10124,Lactiplantibacillus plantarum,GCA_021894595.1,local_rar,presumed_negative_pool,development_test,1091,0
+LP_IMAU40082,Lactiplantibacillus plantarum,GCA_021892455.1,local_rar,presumed_negative_pool,train,1092,0
+LP_IMAU80038,Lactiplantibacillus plantarum,GCA_021892995.1,local_rar,presumed_negative_pool,train,1093,0
+LP_IMB19,Lactiplantibacillus plantarum,GCA_037113575.1,local_rar,presumed_negative_pool,train,1094,0
+LP_J26,Lactiplantibacillus plantarum,GCA_004771035.1,local_rar,presumed_negative_pool,development_test,1095,0
+LP_JY067,Lactiplantibacillus plantarum,GCA_041725645.1,local_rar,presumed_negative_pool,train,1096,0
+LP_KCTC_33133,Lactiplantibacillus plantarum,GCF_055809795.1,local_rar,presumed_negative_pool,development_test,1097,0
+LP_Kanjika2007,Lactiplantibacillus plantarum,GCA_001742965.1,local_rar,presumed_negative_pool,train,1098,0
+LP_LLY-606,Lactiplantibacillus plantarum,GCA_006770505.1,local_rar,presumed_negative_pool,development_test,1099,0
+LP_LMT1-48,Lactiplantibacillus plantarum,GCA_003813125.1,local_rar,presumed_negative_pool,development_test,1100,0
+LP_LP104,Lactiplantibacillus plantarum,GCA_046097075.1,local_rar,presumed_negative_pool,train,1101,0
+LP_LPBF_35,Lactiplantibacillus plantarum,GCA_016029535.1,local_rar,presumed_negative_pool,train,1102,0
+LP_LPL-1,Lactiplantibacillus plantarum,GCA_002205775.2,local_rar,presumed_negative_pool,train,1103,0
+LP_LZ227,Lactiplantibacillus plantarum,GCA_001660025.1,local_rar,presumed_negative_pool,development_test,1104,0
+LP_MPL16,Lactiplantibacillus plantarum,GCA_001660645.1,local_rar,presumed_negative_pool,train,1105,0
+LP_NCHBL-004,Lactiplantibacillus plantarum,GCA_035588615.1,local_rar,presumed_negative_pool,train,1106,0
+LP_NCU116,Lactiplantibacillus plantarum,GCA_001672035.1,local_rar,presumed_negative_pool,development_test,1107,0
+LP_NF92,Lactiplantibacillus plantarum,GCA_003709415.1,local_rar,presumed_negative_pool,development_test,1108,0
+LP_NG2-L2,Lactiplantibacillus plantarum,GCA_049524795.1,local_rar,presumed_negative_pool,train,1109,0
+LP_NS2301M,Lactiplantibacillus plantarum,GCA_041080595.1,local_rar,presumed_negative_pool,train,1110,0
+LP_O2T60C,Lactiplantibacillus plantarum,GCA_002165715.1,local_rar,presumed_negative_pool,train,1111,0
+LP_P9,Lactiplantibacillus plantarum,GCA_024181685.1,local_rar,presumed_negative_pool,train,1112,0
+LP_PC1-1,Lactiplantibacillus plantarum,GCA_023507555.1,local_rar,presumed_negative_pool,train,1113,0
+LP_PL0012,Lactiplantibacillus plantarum,GCA_053749075.1,local_rar,presumed_negative_pool,train,1114,0
+LP_Q180,Lactiplantibacillus plantarum,GCA_024732385.1,local_rar,presumed_negative_pool,train,1115,0
+LP_Q7,Lactiplantibacillus plantarum,GCA_003999605.1,local_rar,presumed_negative_pool,train,1116,0
+LP_RS20D,Lactiplantibacillus plantarum,GCA_030758995.1,local_rar,presumed_negative_pool,train,1117,0
+LP_SK151,Lactiplantibacillus plantarum,GCA_003269405.1,local_rar,presumed_negative_pool,train,1118,0
+LP_SN13T,Lactiplantibacillus plantarum,GCA_013394345.1,local_rar,presumed_negative_pool,train,1119,0
+LP_UNQLp11,Lactiplantibacillus plantarum,GCA_004730965.1,local_rar,presumed_negative_pool,train,1120,0
+LP_WJL,Lactiplantibacillus plantarum,GCA_001307325.1,local_rar,presumed_negative_pool,development_test,1121,0
+LP_WLPL04,Lactiplantibacillus plantarum,GCA_001331925.2,local_rar,presumed_negative_pool,train,1122,0
+LP_WLPL21,Lactiplantibacillus plantarum,GCA_029814785.1,local_rar,presumed_negative_pool,train,1123,0
+LP_X7022,Lactiplantibacillus plantarum,GCA_011022295.1,local_rar,presumed_negative_pool,development_test,1124,0
+LP_YW32,Lactiplantibacillus plantarum,GCA_004123035.1,local_rar,presumed_negative_pool,development_test,1125,0
+LP_ZDY04,Lactiplantibacillus plantarum,GCA_029834415.1,local_rar,presumed_negative_pool,train,1126,0
+LP_ZFM4,Lactiplantibacillus plantarum,GCA_003627355.1,local_rar,presumed_negative_pool,train,1127,0
+LP_ZJ316,Lactiplantibacillus plantarum,GCA_000338115.2,local_rar,presumed_negative_pool,train,1128,0
+LP_Zhang-LL,Lactiplantibacillus plantarum,GCA_001581895.1,local_rar,presumed_negative_pool,train,1129,0
+LP_b-2,Lactiplantibacillus plantarum,GCA_003352125.1,local_rar,presumed_negative_pool,train,1130,0
+LP_nF1,Lactiplantibacillus plantarum,GCA_003325395.1,local_rar,presumed_negative_pool,train,1131,0
+LP_s_Lactobacillus_fermentum_222_and,Lactiplantibacillus plantarum,GCA_001368775.1,local_rar,presumed_negative_pool,development_test,1132,0
+LP_CGMCC_1.557,Lactiplantibacillus plantarum subsp. plantarum,GCA_001272315.2,local_rar,presumed_negative_pool,development_test,1133,0
+LP_HF43,Lactiplantibacillus plantarum subsp. plantarum,GCA_022815785.1,local_rar,presumed_negative_pool,train,1134,0
+LP_K132,Lactiplantibacillus plantarum subsp. plantarum,GCA_015714775.1,local_rar,presumed_negative_pool,train,1135,0
+LP_Kita-3,Lactiplantibacillus plantarum subsp. plantarum,GCA_027568335.1,local_rar,presumed_negative_pool,train,1136,0
+LP_LB1-2,Lactiplantibacillus plantarum subsp. plantarum,GCA_002906875.1,local_rar,presumed_negative_pool,train,1137,0
+LP_NIAB_GJ009C10,Lactiplantibacillus plantarum subsp. plantarum,GCA_051550615.1,local_rar,presumed_negative_pool,train,1138,0
+LP_SST-9961,Lactiplantibacillus plantarum subsp. plantarum,GCA_051990715.1,local_rar,presumed_negative_pool,train,1139,0
+LP_T-3,Lactiplantibacillus plantarum subsp. plantarum,GCA_023111055.1,local_rar,presumed_negative_pool,train,1140,0
+LP_TS12,Lactiplantibacillus plantarum subsp. plantarum,GCA_001908455.1,local_rar,presumed_negative_pool,train,1141,0
+LP_plantarum,Lactiplantibacillus plantarum subsp. plantarum P-8,GCA_000392485.2,local_rar,presumed_negative_pool,train,1142,0
+LA_29-1_01,Lactobacillus acidophilus,GCA_046958455.1,local_rar,presumed_negative_pool,train,1143,0
+LA_6308_Genome_sequencing_and_assembly,Lactobacillus acidophilus,GCA_036281335.1,local_rar,presumed_negative_pool,train,1144,0
+LA_AM13-1,Lactobacillus acidophilus,GCA_027672405.1,local_rar,presumed_negative_pool,train,1145,0
+LA_ATA-LAP1201,Lactobacillus acidophilus,GCA_037996565.1,local_rar,presumed_negative_pool,train,1146,0
+LA_ATCC_53544,Lactobacillus acidophilus,GCA_002224305.1,local_rar,presumed_negative_pool,train,1147,0
+LA_ATCC_9224,Lactobacillus acidophilus,GCA_030520065.1,local_rar,presumed_negative_pool,development_test,1148,0
+LA_BCRC_14079,Lactobacillus acidophilus,GCA_017009475.1,local_rar,presumed_negative_pool,train,1149,0
+LA_CCFM-720,Lactobacillus acidophilus,GCF_051388695.1,local_rar,presumed_negative_pool,train,1150,0
+LA_CCFM137,Lactobacillus acidophilus,GCF_051388835.1,local_rar,presumed_negative_pool,development_test,1151,0
+LA_CFH,Lactobacillus acidophilus,GCA_000497795.1,local_rar,presumed_negative_pool,train,1152,0
+LA_CIRM-BIA_439,Lactobacillus acidophilus,GCA_025194865.1,local_rar,presumed_negative_pool,train,1153,0
+LA_CIRM-BIA_445,Lactobacillus acidophilus,GCA_025194925.1,local_rar,presumed_negative_pool,development_test,1154,0
+LA_CIRM-BIA_904,Lactobacillus acidophilus,GCA_025194725.1,local_rar,presumed_negative_pool,train,1155,0
+LA_DS1_1A,Lactobacillus acidophilus,GCA_003062045.1,local_rar,presumed_negative_pool,development_test,1156,0
+LA_DSM_9126,Lactobacillus acidophilus,GCA_000469745.1,local_rar,presumed_negative_pool,train,1157,0
+LA_FGSYC48L79,Lactobacillus acidophilus,GCA_051388735.1,local_rar,presumed_negative_pool,development_test,1158,0
+LA_FSHXBX32L130,Lactobacillus acidophilus,GCA_051388095.1,local_rar,presumed_negative_pool,train,1159,0
+LA_FSI4,Lactobacillus acidophilus,GCA_000934625.1,local_rar,presumed_negative_pool,development_test,1160,0
+LA_FZJTZ18L25,Lactobacillus acidophilus,GCA_051388815.1,local_rar,presumed_negative_pool,train,1161,0
+LA_L-55,Lactobacillus acidophilus,GCA_001950045.1,local_rar,presumed_negative_pool,train,1162,0
+LA_LA-06,Lactobacillus acidophilus,Lactobacillus_acidophilus_LA-06,local_rar,presumed_negative_pool,train,1163,0
+LA_LA-2,Lactobacillus acidophilus,GCA_024665075.1,local_rar,presumed_negative_pool,train,1164,0
+LA_LA85,Lactobacillus acidophilus,GCF_052747875.1,local_rar,presumed_negative_pool,train,1165,0
+LA_NCTC13721,Lactobacillus acidophilus,GCA_900452495.1,local_rar,presumed_negative_pool,train,1166,0
+LA_NCU402,Lactobacillus acidophilus,GCF_052907325.1,local_rar,presumed_negative_pool,train,1167,0
+LA_P42,Lactobacillus acidophilus,GCA_033569435.1,local_rar,presumed_negative_pool,train,1168,0
+LA_PNW3,Lactobacillus acidophilus,GCA_004348805.1,local_rar,presumed_negative_pool,development_test,1169,0
+LA_UBLA-34,Lactobacillus acidophilus,GCA_003641085.1,local_rar,presumed_negative_pool,train,1170,0
+LA_VKMV-2020D,Lactobacillus acidophilus,GCA_000708735.1,local_rar,presumed_negative_pool,train,1171,0
+LA_DSM_20079_2,Lactobacillus acidophilus DSM 20079 = JCM 1132 = NBRC 13951 = CIP 76.13,GCA_001433895.1,local_rar,presumed_negative_pool,train,1172,0
+LC_DSM_20584,Lactobacillus crispatus DSM 20584 = JCM 1185 = ATCC 33820,GCA_001434005.1,local_rar,presumed_negative_pool,train,1173,0
+LD_2038,Lactobacillus delbrueckii subsp. bulgaricus,GCA_000191165.1,local_rar,presumed_negative_pool,development_test,1174,0
+LD_ATCC_BAA-365,Lactobacillus delbrueckii subsp. bulgaricus,GCA_000014405.1,local_rar,presumed_negative_pool,train,1175,0
+LD_DSM_20080,Lactobacillus delbrueckii subsp. bulgaricus,GCA_001953135.1,local_rar,presumed_negative_pool,train,1176,0
+LD_MN-BM-F01,Lactobacillus delbrueckii subsp. bulgaricus,GCA_001469775.1,local_rar,presumed_negative_pool,train,1177,0
+LD_ND02,Lactobacillus delbrueckii subsp. bulgaricus,GCA_000182835.1,local_rar,presumed_negative_pool,development_test,1178,0
+LD_ND04,Lactobacillus delbrueckii subsp. bulgaricus,GCA_002000885.1,local_rar,presumed_negative_pool,train,1179,0
+LD_NCIMB_701437,Lactobacillus delbrueckii subsp. lactis,GCA_021134215.1,local_rar,presumed_negative_pool,train,1180,0
+LD_PR06,Lactobacillus delbrueckii subsp. lactis,GCA_048145425.1,local_rar,presumed_negative_pool,development_test,1181,0
+LG_AMBV-0026,Lactobacillus gasseri,GCA_978044305.1,local_rar,presumed_negative_pool,development_test,1182,0
+LG_DSM_14869,Lactobacillus gasseri,GCA_002287905.1,local_rar,presumed_negative_pool,train,1183,0
+LG_MHKL_MAG_00249,Lactobacillus gasseri,GCA_022757425.1,local_rar,presumed_negative_pool,train,1184,0
+LG_TCI943,Lactobacillus gasseri,GCA_040267755.1,local_rar,presumed_negative_pool,train,1185,0
+LG_UMB6827,Lactobacillus gasseri,GCA_033803995.1,local_rar,presumed_negative_pool,development_test,1186,0
+LH_CAUH18,Lactobacillus helveticus,GCA_001308285.1,local_rar,presumed_negative_pool,train,1187,0
+LH_CNRZ32,Lactobacillus helveticus,GCA_000422165.1,local_rar,presumed_negative_pool,development_test,1188,0
+LH_D75,Lactobacillus helveticus,GCA_001746265.2,local_rar,presumed_negative_pool,train,1189,0
+LH_D76,Lactobacillus helveticus,GCA_001702095.1,local_rar,presumed_negative_pool,train,1190,0
+LH_DPC_4571,Lactobacillus helveticus,GCA_000015385.1,local_rar,presumed_negative_pool,development_test,1191,0
+LH_FAM22155,Lactobacillus helveticus,GCA_002849955.1,local_rar,presumed_negative_pool,train,1192,0
+LH_FAM8105,Lactobacillus helveticus,GCA_002849935.1,local_rar,presumed_negative_pool,train,1193,0
+LH_FAM8627,Lactobacillus helveticus,GCA_002849915.1,local_rar,presumed_negative_pool,train,1194,0
+LH_H10,Lactobacillus helveticus,GCA_000189515.1,local_rar,presumed_negative_pool,development_test,1195,0
+LH_H9,Lactobacillus helveticus,GCA_000525715.1,local_rar,presumed_negative_pool,train,1196,0
+LH_MB2-1,Lactobacillus helveticus,GCA_001006025.1,local_rar,presumed_negative_pool,train,1197,0
+LH_NK,Lactobacillus helveticus,GCA_051488545.1,local_rar,presumed_negative_pool,development_test,1198,0
+LJ_MGBC111065,Lactobacillus johnsonii,GCA_949007965.1,local_rar,presumed_negative_pool,development_test,1199,0
+LJ_MGBC146582,Lactobacillus johnsonii,GCA_949084435.1,local_rar,presumed_negative_pool,development_test,1200,0
+LK_ZW3,Lactobacillus kefiranofaciens subsp. kefiranofaciens,GCA_000214785.1,local_rar,presumed_negative_pool,train,1201,0
+LC_158_Genome_sequencing_and_assembly,Lactococcus cremoris,GCA_002078375.4,local_rar,presumed_negative_pool,train,1202,0
+LC_JM1,Lactococcus cremoris,GCA_002078895.2,local_rar,presumed_negative_pool,development_test,1203,0
+LC_JM3,Lactococcus cremoris,GCA_002078935.2,local_rar,presumed_negative_pool,train,1204,0
+LC_JM4,Lactococcus cremoris,GCA_002078955.3,local_rar,presumed_negative_pool,development_test,1205,0
+LC_UC109,Lactococcus cremoris,GCA_002078765.3,local_rar,presumed_negative_pool,train,1206,0
+LC_A76,Lactococcus cremoris subsp. cremoris,GCA_000236475.1,local_rar,presumed_negative_pool,train,1207,0
+LC_IBB477,Lactococcus cremoris subsp. cremoris,GCA_001856165.1,local_rar,presumed_negative_pool,development_test,1208,0
+LC_KW2,Lactococcus cremoris subsp. cremoris,GCA_000468955.1,local_rar,presumed_negative_pool,development_test,1209,0
+LC_MG1363,Lactococcus cremoris subsp. cremoris,GCA_000009425.1,local_rar,presumed_negative_pool,development_test,1210,0
+LC_NZ9000,Lactococcus cremoris subsp. cremoris,GCA_000143205.1,local_rar,presumed_negative_pool,train,1211,0
+LC_SK11,Lactococcus cremoris subsp. cremoris,GCA_000014545.1,local_rar,presumed_negative_pool,development_test,1212,0
+LC_UC509.9,Lactococcus cremoris subsp. cremoris,GCA_000312685.1,local_rar,presumed_negative_pool,train,1213,0
+LL_14_S28,Lactococcus lactis,GCA_030451345.1,local_rar,presumed_negative_pool,train,1214,0
+LL_464,Lactococcus lactis,GCA_003841395.1,local_rar,presumed_negative_pool,train,1215,0
+LL_AH1,Lactococcus lactis,GCA_022670815.1,local_rar,presumed_negative_pool,train,1216,0
+LL_AOP14_B2_coeur_bin_3,Lactococcus lactis,GCA_052109995.1,local_rar,presumed_negative_pool,development_test,1217,0
+LL_BC-2,Lactococcus lactis,GCA_054879955.1,local_rar,presumed_negative_pool,train,1218,0
+LL_D53,Lactococcus lactis,GCA_012689205.1,local_rar,presumed_negative_pool,train,1219,0
+LL_EIP07A,Lactococcus lactis,GCA_022509735.1,local_rar,presumed_negative_pool,train,1220,0
+LL_ERR5094881_bin.2_metaWRAP_v1.3_MAG,Lactococcus lactis,GCA_947072755.1,local_rar,presumed_negative_pool,train,1221,0
+LL_KF140,Lactococcus lactis,GCA_023206755.1,local_rar,presumed_negative_pool,train,1222,0
+LL_MGBC161890,Lactococcus lactis,GCA_948482305.1,local_rar,presumed_negative_pool,train,1223,0
+LL_NCK401,Lactococcus lactis,GCA_033879915.1,local_rar,presumed_negative_pool,development_test,1224,0
+LL_UW_AWMP_STREP1_12,Lactococcus lactis,GCA_036452655.1,local_rar,presumed_negative_pool,development_test,1225,0
+LL_WG2,Lactococcus lactis,GCA_001645365.1,local_rar,presumed_negative_pool,train,1226,0
+LL_275_Genome_sequencing_and_assembly,Lactococcus lactis subsp. lactis,GCA_002078435.1,local_rar,presumed_negative_pool,development_test,1227,0
+LL_303_Genome_sequencing_and_assembly,Lactococcus lactis subsp. lactis,GCA_046237615.1,local_rar,presumed_negative_pool,train,1228,0
+LL_A12_2,Lactococcus lactis subsp. lactis,GCA_900088425.1,local_rar,presumed_negative_pool,train,1229,0
+LL_CV56,Lactococcus lactis subsp. lactis,GCA_000192705.1,local_rar,presumed_negative_pool,train,1230,0
+LL_DOME_6301,Lactococcus lactis subsp. lactis,GCA_038149605.1,local_rar,presumed_negative_pool,train,1231,0
+LL_E124,Lactococcus lactis subsp. lactis,GCA_015714805.1,local_rar,presumed_negative_pool,development_test,1232,0
+LL_EIP19F,Lactococcus lactis subsp. lactis,GCA_025128755.1,local_rar,presumed_negative_pool,train,1233,0
+LL_F44,Lactococcus lactis subsp. lactis,GCA_002804185.1,local_rar,presumed_negative_pool,train,1234,0
+LL_G121,Lactococcus lactis subsp. lactis,GCA_013395015.3,local_rar,presumed_negative_pool,train,1235,0
+LL_G423,Lactococcus lactis subsp. lactis,GCA_002804285.1,local_rar,presumed_negative_pool,train,1236,0
+LL_IL1403_2,Lactococcus lactis subsp. lactis,GCA_000006865.1,local_rar,presumed_negative_pool,development_test,1237,0
+LL_IO-1,Lactococcus lactis subsp. lactis,GCA_000344575.1,local_rar,presumed_negative_pool,train,1238,0
+LL_JCM_7638,Lactococcus lactis subsp. lactis,GCA_001311315.1,local_rar,presumed_negative_pool,train,1239,0
+LL_KF147,Lactococcus lactis subsp. lactis,GCA_000025045.1,local_rar,presumed_negative_pool,train,1240,0
+LL_KLDS_4.0325,Lactococcus lactis subsp. lactis,GCA_000479375.3,local_rar,presumed_negative_pool,development_test,1241,0
+LL_KMGR2-43,Lactococcus lactis subsp. lactis,GCA_030437975.1,local_rar,presumed_negative_pool,train,1242,0
+LL_S0,Lactococcus lactis subsp. lactis,GCA_000807375.1,local_rar,presumed_negative_pool,train,1243,0
+LL_UC06,Lactococcus lactis subsp. lactis,GCA_002078975.5,local_rar,presumed_negative_pool,train,1244,0
+LL_UC063,Lactococcus lactis subsp. lactis,GCA_002078495.2,local_rar,presumed_negative_pool,train,1245,0
+LL_UC08,Lactococcus lactis subsp. lactis,GCA_002078995.4,local_rar,presumed_negative_pool,train,1246,0
+LL_UC11,Lactococcus lactis subsp. lactis,GCA_002078475.4,local_rar,presumed_negative_pool,development_test,1247,0
+LL_UC77,Lactococcus lactis subsp. lactis,GCA_002078615.4,local_rar,presumed_negative_pool,development_test,1248,0
+LL_UL8,Lactococcus lactis subsp. lactis,GCA_002078855.1,local_rar,presumed_negative_pool,train,1249,0
+LL_BGBU1-4,Lactococcus lactis subsp. lactis bv. diacetylactis,GCA_008180075.1,local_rar,presumed_negative_pool,train,1250,0
+LL_FM03,Lactococcus lactis subsp. lactis bv. diacetylactis,GCA_002148215.1,local_rar,presumed_negative_pool,train,1251,0
+LC_WiKim38,Latilactobacillus curvatus,GCA_001723545.1,local_rar,presumed_negative_pool,train,1252,0
+LS_Probio65,Latilactobacillus sakei,GCA_002105575.1,local_rar,presumed_negative_pool,train,1253,0
+LB_12991,Levilactobacillus brevis,GCA_020741515.1,local_rar,presumed_negative_pool,development_test,1254,0
+LB_15f,Levilactobacillus brevis,GCA_000875905.1,local_rar,presumed_negative_pool,train,1255,0
+LB_30.2.29,Levilactobacillus brevis,GCA_021384615.1,local_rar,presumed_negative_pool,train,1256,0
+LB_3LB,Levilactobacillus brevis,GCA_053642955.1,local_rar,presumed_negative_pool,train,1257,0
+LB_3M004,Levilactobacillus brevis,GCA_002179515.1,local_rar,presumed_negative_pool,development_test,1258,0
+LB_47f,Levilactobacillus brevis,GCA_001010995.2,local_rar,presumed_negative_pool,train,1259,0
+LB_7.2.13,Levilactobacillus brevis,GCA_021384495.1,local_rar,presumed_negative_pool,development_test,1260,0
+LB_A156,Levilactobacillus brevis,GCA_045689685.1,local_rar,presumed_negative_pool,train,1261,0
+LB_A189,Levilactobacillus brevis,GCA_039566335.1,local_rar,presumed_negative_pool,development_test,1262,0
+LB_BSO_464,Levilactobacillus brevis,GCA_000807975.1,local_rar,presumed_negative_pool,development_test,1263,0
+LB_CD0817,Levilactobacillus brevis,GCA_003666485.1,local_rar,presumed_negative_pool,train,1264,0
+LB_CIP102806T,Levilactobacillus brevis,GCA_965136155.1,local_rar,presumed_negative_pool,train,1265,0
+LB_CIRM-BIA_2231,Levilactobacillus brevis,GCA_025194385.1,local_rar,presumed_negative_pool,train,1266,0
+LB_CRL_2013,Levilactobacillus brevis,GCA_002093065.1,local_rar,presumed_negative_pool,train,1267,0
+LB_D7,Levilactobacillus brevis,GCA_002318935.1,local_rar,presumed_negative_pool,train,1268,0
+LB_DM9218,Levilactobacillus brevis,GCA_003060705.1,local_rar,presumed_negative_pool,train,1269,0
+LB_DPC_6108,Levilactobacillus brevis,GCA_001722065.1,local_rar,presumed_negative_pool,train,1270,0
+LB_G101,Levilactobacillus brevis,GCA_002017995.1,local_rar,presumed_negative_pool,development_test,1271,0
+LB_Lb1595,Levilactobacillus brevis,GCA_001540905.1,local_rar,presumed_negative_pool,train,1272,0
+LB_NPS-QW-145,Levilactobacillus brevis,GCA_001676805.1,local_rar,presumed_negative_pool,train,1273,0
+LB_SF9B,Levilactobacillus brevis,GCA_002532245.1,local_rar,presumed_negative_pool,development_test,1274,0
+LB_SPC-SNU_70-2,Levilactobacillus brevis,GCA_018798865.1,local_rar,presumed_negative_pool,development_test,1275,0
+LB_TR052,Levilactobacillus brevis,GCA_006381935.1,local_rar,presumed_negative_pool,development_test,1276,0
+LB_TR055,Levilactobacillus brevis,GCA_006382065.1,local_rar,presumed_negative_pool,train,1277,0
+LB_UCCLB521,Levilactobacillus brevis,GCA_006228305.1,local_rar,presumed_negative_pool,development_test,1278,0
+LB_UCCLB95,Levilactobacillus brevis,GCA_006228265.1,local_rar,presumed_negative_pool,train,1279,0
+LB_WIKIM12,Levilactobacillus brevis,GCA_003345725.1,local_rar,presumed_negative_pool,development_test,1280,0
+LB_ZG1,Levilactobacillus brevis,GCA_002532185.1,local_rar,presumed_negative_pool,train,1281,0
+LB_DSM_20054,Levilactobacillus brevis ATCC 14869 =,GCA_001433855.1,local_rar,presumed_negative_pool,train,1282,0
+LF_279,Limosilactobacillus fermentum,GCA_002794275.1,local_rar,presumed_negative_pool,development_test,1283,0
+LF_311,Limosilactobacillus fermentum,GCA_002794315.1,local_rar,presumed_negative_pool,train,1284,0
+LF_39,Limosilactobacillus fermentum,GCA_001010185.1,local_rar,presumed_negative_pool,development_test,1285,0
+LF_790,Limosilactobacillus fermentum,GCA_025185985.1,local_rar,presumed_negative_pool,development_test,1286,0
+LF_90_TC-4,Limosilactobacillus fermentum,GCA_001010245.1,local_rar,presumed_negative_pool,train,1287,0
+LF_AGR1485,Limosilactobacillus fermentum,GCA_011032765.1,local_rar,presumed_negative_pool,train,1288,0
+LF_AGR1487,Limosilactobacillus fermentum,GCA_011032745.1,local_rar,presumed_negative_pool,development_test,1289,0
+LF_AMBV-1291,Limosilactobacillus fermentum,GCA_978043405.1,local_rar,presumed_negative_pool,train,1290,0
+LF_BE1101-8-5,Limosilactobacillus fermentum,GCA_051153655.1,local_rar,presumed_negative_pool,train,1291,0
+LF_BFE_6620,Limosilactobacillus fermentum,GCA_002204495.1,local_rar,presumed_negative_pool,train,1292,0
+LF_CIRM-BIA_893,Limosilactobacillus fermentum,GCA_025191785.1,local_rar,presumed_negative_pool,train,1293,0
+LF_CRL2085,Limosilactobacillus fermentum,GCF_053471705.1,local_rar,presumed_negative_pool,train,1294,0
+LF_CVM-347,Limosilactobacillus fermentum,GCA_011290755.1,local_rar,presumed_negative_pool,train,1295,0
+LF_D12,Limosilactobacillus fermentum,GCA_009914845.1,local_rar,presumed_negative_pool,train,1296,0
+LF_DR9,Limosilactobacillus fermentum,GCA_003710225.1,local_rar,presumed_negative_pool,train,1297,0
+LF_DRR127685_bin_14095,Limosilactobacillus fermentum,GCA_982400935.1,local_rar,presumed_negative_pool,train,1298,0
+LF_F-6,Limosilactobacillus fermentum,GCA_000397165.1,local_rar,presumed_negative_pool,development_test,1299,0
+LF_FTDC_8312,Limosilactobacillus fermentum,GCA_002119645.1,local_rar,presumed_negative_pool,development_test,1300,0
+LF_FUA3588,Limosilactobacillus fermentum,GCA_004683835.1,local_rar,presumed_negative_pool,train,1301,0
+LF_GBJ,Limosilactobacillus fermentum,GCA_036784755.1,local_rar,presumed_negative_pool,train,1302,0
+LF_HFD1,Limosilactobacillus fermentum,GCA_012273035.1,local_rar,presumed_negative_pool,train,1303,0
+LF_I2,Limosilactobacillus fermentum,GCA_009295755.1,local_rar,presumed_negative_pool,train,1304,0
+LF_IMDO_130101,Limosilactobacillus fermentum,GCA_900205745.1,local_rar,presumed_negative_pool,train,1305,0
+LF_J24,Limosilactobacillus fermentum,GCA_051949185.1,local_rar,presumed_negative_pool,train,1306,0
+LF_Jul-47,Limosilactobacillus fermentum,GCA_001854105.1,local_rar,presumed_negative_pool,train,1307,0
+LF_KMB_613,Limosilactobacillus fermentum,GCA_003346315.1,local_rar,presumed_negative_pool,train,1308,0
+LF_LAC_FRN-92,Limosilactobacillus fermentum,GCA_002192435.1,local_rar,presumed_negative_pool,development_test,1309,0
+LF_LF2,Limosilactobacillus fermentum,GCA_003261135.1,local_rar,presumed_negative_pool,train,1310,0
+LF_Lf5,Limosilactobacillus fermentum,GCF_053471085.1,local_rar,presumed_negative_pool,train,1311,0
+LF_MTCC_25067,Limosilactobacillus fermentum,GCA_002356135.1,local_rar,presumed_negative_pool,development_test,1312,0
+LF_MTCC_8711,Limosilactobacillus fermentum,GCA_000477515.1,local_rar,presumed_negative_pool,train,1313,0
+LF_NCC2970,Limosilactobacillus fermentum,GCA_001742205.1,local_rar,presumed_negative_pool,development_test,1314,0
+LF_NKN-51,Limosilactobacillus fermentum,GCA_016918895.1,local_rar,presumed_negative_pool,development_test,1315,0
+LF_RC4,Limosilactobacillus fermentum,GCA_030291755.1,local_rar,presumed_negative_pool,development_test,1316,0
+LF_SK152,Limosilactobacillus fermentum,GCA_002242615.1,local_rar,presumed_negative_pool,train,1317,0
+LF_SN4-1,Limosilactobacillus fermentum,GCA_041413225.1,local_rar,presumed_negative_pool,train,1318,0
+LF_SNUV175,Limosilactobacillus fermentum,GCA_001941785.1,local_rar,presumed_negative_pool,train,1319,0
+LF_UP-1,Limosilactobacillus fermentum,Limosilactobacillus_fermentum_UP-1,local_rar,presumed_negative_pool,train,1320,0
+LF_USM_8633,Limosilactobacillus fermentum,GCA_009676625.1,local_rar,presumed_negative_pool,train,1321,0
+LF_VRI-003,Limosilactobacillus fermentum,GCA_002072085.1,local_rar,presumed_negative_pool,train,1322,0
+LF_XJC42,Limosilactobacillus fermentum,GCA_049180515.1,local_rar,presumed_negative_pool,train,1323,0
+LF_YL-11,Limosilactobacillus fermentum,GCA_003860425.1,local_rar,presumed_negative_pool,train,1324,0
+LF_YLF016,Limosilactobacillus fermentum,GCA_018884205.1,local_rar,presumed_negative_pool,development_test,1325,0
+LF_ip-6,Limosilactobacillus fermentum,GCA_053901865.1,local_rar,presumed_negative_pool,train,1326,0
+LF_s_Lactobacillus_fermentum_222_and,Limosilactobacillus fermentum,GCA_001368755.1,local_rar,presumed_negative_pool,development_test,1327,0
+LM_LM1,Limosilactobacillus mucosae,GCA_000248095.3,local_rar,presumed_negative_pool,train,1328,0
+LR_100-93,Limosilactobacillus reuteri,GCA_009649105.1,local_rar,presumed_negative_pool,development_test,1329,0
+LR_121_Genome_sequencing_and_assembly,Limosilactobacillus reuteri,GCA_001889975.1,local_rar,presumed_negative_pool,development_test,1330,0
+LR_2010,Limosilactobacillus reuteri,GCA_003703885.1,local_rar,presumed_negative_pool,train,1331,0
+LR_3630,Limosilactobacillus reuteri,GCA_020978225.1,local_rar,presumed_negative_pool,train,1332,0
+LR_3632,Limosilactobacillus reuteri,GCA_020978285.1,local_rar,presumed_negative_pool,train,1333,0
+LR_BIO7251,Limosilactobacillus reuteri,GCA_030262475.1,local_rar,presumed_negative_pool,development_test,1334,0
+LR_Byun-re-01,Limosilactobacillus reuteri,GCA_003316895.1,local_rar,presumed_negative_pool,development_test,1335,0
+LR_C88,Limosilactobacillus reuteri,GCA_004349685.1,local_rar,presumed_negative_pool,train,1336,0
+LR_CML393,Limosilactobacillus reuteri,GCA_028369155.1,local_rar,presumed_negative_pool,development_test,1337,0
+LR_CTOTU7917,Limosilactobacillus reuteri,GCA_036728855.1,local_rar,presumed_negative_pool,train,1338,0
+LR_E81,Limosilactobacillus reuteri,GCA_003046135.1,local_rar,presumed_negative_pool,train,1339,0
+LR_FN041,Limosilactobacillus reuteri,GCA_024652885.1,local_rar,presumed_negative_pool,train,1340,0
+LR_I5007,Limosilactobacillus reuteri,GCA_000410995.1,local_rar,presumed_negative_pool,train,1341,0
+LR_IMAUJBR3,Limosilactobacillus reuteri,GCA_034259105.1,local_rar,presumed_negative_pool,train,1342,0
+LR_INIA_P572,Limosilactobacillus reuteri,GCA_901971765.1,local_rar,presumed_negative_pool,train,1343,0
+LR_KUB-AC5,Limosilactobacillus reuteri,GCA_044383485.1,local_rar,presumed_negative_pool,train,1344,0
+LR_LLR2,Limosilactobacillus reuteri,GCA_054106205.1,local_rar,presumed_negative_pool,development_test,1345,0
+LR_LR18,Limosilactobacillus reuteri,GCA_003174815.1,local_rar,presumed_negative_pool,train,1346,0
+LR_LR2,Limosilactobacillus reuteri,GCA_003175015.1,local_rar,presumed_negative_pool,train,1347,0
+LR_LR5A,Limosilactobacillus reuteri,GCA_003046055.1,local_rar,presumed_negative_pool,development_test,1348,0
+LR_LTH2584,Limosilactobacillus reuteri,GCA_000712555.1,local_rar,presumed_negative_pool,train,1349,0
+LR_LTH5448,Limosilactobacillus reuteri,GCA_000758185.1,local_rar,presumed_negative_pool,development_test,1350,0
+LR_MGBC101705,Limosilactobacillus reuteri,GCA_948918825.1,local_rar,presumed_negative_pool,development_test,1351,0
+LR_MGBC104153,Limosilactobacillus reuteri,GCA_948609125.1,local_rar,presumed_negative_pool,development_test,1352,0
+LR_MGBC111423,Limosilactobacillus reuteri,GCA_948583985.1,local_rar,presumed_negative_pool,train,1353,0
+LR_MGBC111503,Limosilactobacillus reuteri,GCA_948490115.1,local_rar,presumed_negative_pool,development_test,1354,0
+LR_MGBC133829,Limosilactobacillus reuteri,GCA_949105495.1,local_rar,presumed_negative_pool,train,1355,0
+LR_MGBC153684,Limosilactobacillus reuteri,GCA_948896075.1,local_rar,presumed_negative_pool,train,1356,0
+LR_MM2-3,Limosilactobacillus reuteri,GCA_000160715.1,local_rar,presumed_negative_pool,train,1357,0
+LR_MV4-1a,Limosilactobacillus reuteri,GCA_020785395.1,local_rar,presumed_negative_pool,development_test,1358,0
+LR_P43,Limosilactobacillus reuteri,GCA_033570435.1,local_rar,presumed_negative_pool,train,1359,0
+LR_PNW1,Limosilactobacillus reuteri,GCA_003790365.1,local_rar,presumed_negative_pool,train,1360,0
+LR_R2lc,Limosilactobacillus reuteri,GCA_003703875.1,local_rar,presumed_negative_pool,train,1361,0
+LR_RE225,Limosilactobacillus reuteri,GCA_030721705.1,local_rar,presumed_negative_pool,train,1362,0
+LR_TD1,Limosilactobacillus reuteri,GCA_000439275.1,local_rar,presumed_negative_pool,development_test,1363,0
+LR_TPC32,Limosilactobacillus reuteri,GCA_036903235.1,local_rar,presumed_negative_pool,train,1364,0
+LR_WHH1689,Limosilactobacillus reuteri,GCA_003072625.1,local_rar,presumed_negative_pool,train,1365,0
+LR_YSJL-12,Limosilactobacillus reuteri,GCA_006874665.1,local_rar,presumed_negative_pool,development_test,1366,0
+LR_ZLR003,Limosilactobacillus reuteri,GCA_001618905.1,local_rar,presumed_negative_pool,train,1367,0
+LR_BG-R46,Limosilactobacillus reuteri subsp. kinnaridis,GCA_041888795.1,local_rar,presumed_negative_pool,development_test,1368,0
+LR_DSM_17938,Limosilactobacillus reuteri subsp. kinnaridis,GCA_041888805.1,local_rar,presumed_negative_pool,train,1369,0
+LR_F_275,Limosilactobacillus reuteri subsp. reuteri,GCF_054729175.1,local_rar,presumed_negative_pool,train,1370,0
+LR_100-23,Limosilactobacillus reuteri subsp. rodentium,GCA_000168255.1,local_rar,presumed_negative_pool,train,1371,0
+LR_M770A,Limosilactobacillus reuteri subsp. suis,GCA_046938175.1,local_rar,presumed_negative_pool,train,1372,0
+PS_JDR-2,Paenibacillus sp.,GCA_000023585.1,local_rar,presumed_negative_pool,development_test,1373,0
+PA_ATCC_8042,Pediococcus acidilactici,GCA_004355265.1,local_rar,presumed_negative_pool,development_test,1374,0
+PP_SL4,Pediococcus pentosaceus,GCA_000496265.1,local_rar,presumed_negative_pool,train,1375,0
+PF_CIRM-B1AI,Propionibacterium freudenreichii subsp. shermanii CIRM-BIA1,GCA_000091725.1,local_rar,presumed_negative_pool,train,1376,0
+PA_PAO1,Pseudomonas aeruginosa,GCA_000006765.1,local_rar,presumed_negative_pool,train,1377,0
+PF_A506,Pseudomonas fluorescens,GCA_000262325.2,local_rar,presumed_negative_pool,train,1378,0
+SC_KSM-K16,Shouchella clausii,GCA_000009825.1,local_rar,presumed_negative_pool,train,1379,0
+ST_05-34,Streptococcus thermophilus,GCA_003130445.1,local_rar,presumed_negative_pool,development_test,1380,0
+ST_980,Streptococcus thermophilus,GCA_025127245.1,local_rar,presumed_negative_pool,train,1381,0
+ST_ACA-DC_2,Streptococcus thermophilus,GCA_900094135.1,local_rar,presumed_negative_pool,train,1382,0
+ST_APC151,Streptococcus thermophilus,GCA_002012365.1,local_rar,presumed_negative_pool,development_test,1383,0
+ST_ASCC_1275,Streptococcus thermophilus,GCA_000698885.1,local_rar,presumed_negative_pool,train,1384,0
+ST_B59671,Streptococcus thermophilus,GCA_002443035.1,local_rar,presumed_negative_pool,train,1385,0
+ST_C106,Streptococcus thermophilus,GCA_001306395.1,local_rar,presumed_negative_pool,development_test,1386,0
+ST_CH8,Streptococcus thermophilus,GCA_024334065.1,local_rar,presumed_negative_pool,train,1387,0
+ST_CIRM-BIA_2102,Streptococcus thermophilus,GCA_025186885.1,local_rar,presumed_negative_pool,development_test,1388,0
+ST_CNRZ1066,Streptococcus thermophilus,GCA_000011845.1,local_rar,presumed_negative_pool,train,1389,0
+ST_CNRZ302,Streptococcus thermophilus,GCA_039783625.1,local_rar,presumed_negative_pool,train,1390,0
+ST_CNRZ385,Streptococcus thermophilus,GCA_025948295.1,local_rar,presumed_negative_pool,development_test,1391,0
+ST_CS8,Streptococcus thermophilus,GCA_001685375.1,local_rar,presumed_negative_pool,train,1392,0
+ST_DGCC_7710,Streptococcus thermophilus,GCA_002843115.1,local_rar,presumed_negative_pool,train,1393,0
+ST_EPS,Streptococcus thermophilus,GCA_002846155.1,local_rar,presumed_negative_pool,train,1394,0
+ST_ERR14205042_bin_14999,Streptococcus thermophilus,GCA_982332205.1,local_rar,presumed_negative_pool,train,1395,0
+ST_GABA,Streptococcus thermophilus,GCA_002846075.1,local_rar,presumed_negative_pool,train,1396,0
+ST_IMAU20198,Streptococcus thermophilus,GCA_021297355.1,local_rar,presumed_negative_pool,development_test,1397,0
+ST_IMAU20479,Streptococcus thermophilus,GCA_021296595.1,local_rar,presumed_negative_pool,development_test,1398,0
+ST_IMAU20506,Streptococcus thermophilus,GCA_021294665.1,local_rar,presumed_negative_pool,development_test,1399,0
+ST_IMAU20556,Streptococcus thermophilus,GCA_021294375.1,local_rar,presumed_negative_pool,development_test,1400,0
+ST_IMAU20559,Streptococcus thermophilus,GCA_021294255.1,local_rar,presumed_negative_pool,development_test,1401,0
+ST_IMAU40133,Streptococcus thermophilus,GCA_021292855.1,local_rar,presumed_negative_pool,train,1402,0
+ST_IMAU80809,Streptococcus thermophilus,GCA_021297695.1,local_rar,presumed_negative_pool,train,1403,0
+ST_IMAU80842,Streptococcus thermophilus,GCA_021297595.1,local_rar,presumed_negative_pool,train,1404,0
+ST_JIM_8232,Streptococcus thermophilus,GCA_000253395.1,local_rar,presumed_negative_pool,train,1405,0
+ST_KLDS_SM,Streptococcus thermophilus,GCA_001663795.1,local_rar,presumed_negative_pool,train,1406,0
+ST_LMD-9,Streptococcus thermophilus,GCA_000014485.1,local_rar,presumed_negative_pool,train,1407,0
+ST_LMG_18311,Streptococcus thermophilus,GCA_000011825.1,local_rar,presumed_negative_pool,development_test,1408,0
+ST_MGB33_2,Streptococcus thermophilus,GCA_054852885.1,local_rar,presumed_negative_pool,development_test,1409,0
+ST_MN-BM-A01,Streptococcus thermophilus,GCA_001280285.1,local_rar,presumed_negative_pool,development_test,1410,0
+ST_MN-BM-A02,Streptococcus thermophilus,GCA_001008015.1,local_rar,presumed_negative_pool,development_test,1411,0
+ST_MN-ZLW-002,Streptococcus thermophilus,GCA_000262675.1,local_rar,presumed_negative_pool,development_test,1412,0
+ST_MTCC_5460,Streptococcus thermophilus,GCA_000335515.1,local_rar,presumed_negative_pool,train,1413,0
+ST_N4_139_007G1_dasN4_139_007G1_concoct_2,Streptococcus thermophilus,GCA_032477535.1,local_rar,presumed_negative_pool,train,1414,0
+ST_ND03,Streptococcus thermophilus,GCA_000182875.1,local_rar,presumed_negative_pool,train,1415,0
+ST_ND07,Streptococcus thermophilus,GCA_001855705.1,local_rar,presumed_negative_pool,train,1416,0
+ST_S9,Streptococcus thermophilus,GCA_001514435.1,local_rar,presumed_negative_pool,train,1417,0
+ST_SMQ-301,Streptococcus thermophilus,GCA_000971665.1,local_rar,presumed_negative_pool,development_test,1418,0
+ST_STMM3,Streptococcus thermophilus,GCA_047947225.1,local_rar,presumed_negative_pool,development_test,1419,0
+ST_gSpreadC_ID_1023,Streptococcus thermophilus,GCA_052284685.1,local_rar,presumed_negative_pool,train,1420,0
+WK_KACC_15510,Weissella koreensis,GCA_000219805.1,local_rar,presumed_negative_pool,development_test,1421,0

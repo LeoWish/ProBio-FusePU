@@ -1,0 +1,120 @@
+{
+  "Target": "real_score >= 1 (documented-evidence proxy)",
+  "OOF_Performance": [
+    {
+      "ROC-AUC": 0.782354154950377,
+      "PR-AUC": 0.810219751705651,
+      "Accuracy": 0.7218875502008032,
+      "Precision": 0.7358490566037735,
+      "Recall": 0.7400379506641366,
+      "F1": 0.7379375591296121,
+      "Specificity": 0.7014925373134329,
+      "MCC": 0.4416940338469188,
+      "TP": 390,
+      "FP": 140,
+      "TN": 329,
+      "FN": 137,
+      "EightGoalsStrict": true,
+      "Repeat": 1,
+      "LockedThreshold": 0.4710957705974579,
+      "PredictionStage": "TRAIN_ONLY_OOF"
+    },
+    {
+      "ROC-AUC": 0.7816258906066037,
+      "PR-AUC": 0.8165301417279449,
+      "Accuracy": 0.7038152610441767,
+      "Precision": 0.720532319391635,
+      "Recall": 0.7191650853889943,
+      "F1": 0.7198480531813866,
+      "Specificity": 0.6865671641791045,
+      "MCC": 0.4056854732728422,
+      "TP": 379,
+      "FP": 147,
+      "TN": 322,
+      "FN": 148,
+      "EightGoalsStrict": false,
+      "Repeat": 2,
+      "LockedThreshold": 0.4710957705974579,
+      "PredictionStage": "TRAIN_ONLY_OOF"
+    },
+    {
+      "ROC-AUC": 0.7810068659143966,
+      "PR-AUC": 0.8199312211433091,
+      "Accuracy": 0.7098393574297188,
+      "Precision": 0.7220149253731343,
+      "Recall": 0.7343453510436433,
+      "F1": 0.7281279397930386,
+      "Specificity": 0.6823027718550106,
+      "MCC": 0.41715729996502726,
+      "TP": 387,
+      "FP": 149,
+      "TN": 320,
+      "FN": 140,
+      "EightGoalsStrict": false,
+      "Repeat": 3,
+      "LockedThreshold": 0.4710957705974579,
+      "PredictionStage": "TRAIN_ONLY_OOF"
+    }
+  ],
+  "Selection": {
+    "Threshold": 0.4710957705974579,
+    "Policy": "sensitivity_guard",
+    "Calibration": {
+      "Calibration": "identity",
+      "OOF_RawBrier": 0.18778483562230208,
+      "OOF_RawLogLoss": 0.5526255143418684,
+      "OOF_PlattBrier": 0.18806810207296762,
+      "OOF_PlattLogLoss": 0.5533325630520963
+    },
+    "OOF_FullGoalRate": 0.3333333333333333,
+    "OOF_JointRecSpecRate": 0.3333333333333333
+  },
+  "SourceConfoundingTrainOnly": {
+    "Train_Source_Only_ROC_NOT_GENOMIC": 0.9498933901918977,
+    "Train_Source_Only_AP_NOT_GENOMIC": 0.9181184668989547,
+    "Total_Literature": 819,
+    "Total_Presumed_Pool": 603,
+    "Local_RAR": 861,
+    "NCBI_Download": 561
+  },
+  "RawLabelColumns": [
+    "ID",
+    "acid_resistance",
+    "bile_resistance",
+    "adhesion",
+    "antimicrobial",
+    "immunomodulatory",
+    "antioxidant",
+    "antiproliferative",
+    "acid_resistance_support",
+    "bile_resistance_support",
+    "adhesion_support",
+    "antimicrobial_support",
+    "immunomodulatory_support",
+    "antioxidant_support",
+    "antiproliferative_support",
+    "real_score",
+    "mixed_score",
+    "Species_Taxon",
+    "Strain_Name",
+    "Assembly_Accession",
+    "Assembly_Level",
+    "Strain_Class",
+    "Genome_Source",
+    "N_Contigs",
+    "Genome_Size_bp",
+    "genome_file"
+  ],
+  "DataSourceCounts": {
+    "local_rar": 861,
+    "ncbi_download": 561
+  },
+  "ModelWeights": {
+    "RandomForest_supervised_full": 0.225,
+    "ExtraTrees_cwPU_full": 0.225,
+    "GradientBoosting_supervised_full": 0.15,
+    "HistGradientBoosting_cwPU_full": 0.15,
+    "ExtraTrees_cwPU_pos115_kmer": 0.25
+  },
+  "Note": "OOF repeat folds reuse strains; estimates are not independent replicates."
+}
